@@ -439,7 +439,7 @@
     const list = filtered().sort(sortFn);
     document.getElementById("resultCount").textContent = `共 ${list.length} 条热点`;
     const dt = document.getElementById("dailyToggle");
-    if (dt) { const dn = EVENTS.filter((e) => (e.batch || "").startsWith("daily")).length; dt.textContent = "🔥 今日日报(" + dn + ")"; }
+    if (dt) { const day = (window.SITE_UPDATED || "").slice(0, 10); const prefix = "daily-" + day; const dn = day ? EVENTS.filter((e) => (e.batch || "") === prefix).length : 0; dt.textContent = "🔥 今日日报(" + dn + ")"; }
     document.getElementById("statMedia").textContent = list.filter((e) => e.hasMedia).length;
     document.getElementById("statLocal").textContent = list.filter((e) => e.localFlag).length;
     if (state.view === "grid") renderGrid(list);
