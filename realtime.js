@@ -1,7 +1,7 @@
 window.EVENTS_REALTIME = [
  {
   "id": "rt-18ea795ab6b9",
-  "titleCn": "Counter-Strike 2",
+  "titleCn": "反恐精英2",
   "titleOrig": "Counter-Strike 2",
   "catCn": "游戏热度",
   "cat": "gaming",
@@ -55,7 +55,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-a473143f25e3",
-  "titleCn": "Dota 2",
+  "titleCn": "刀塔2",
   "titleOrig": "Dota 2",
   "catCn": "游戏热度",
   "cat": "gaming",
@@ -109,7 +109,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-b3c0c1cdf265",
-  "titleCn": "PUBG: BATTLEGROUNDS",
+  "titleCn": "绝地求生：战场",
   "titleOrig": "PUBG: BATTLEGROUNDS",
   "catCn": "游戏热度",
   "cat": "gaming",
@@ -163,7 +163,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-eed916798990",
-  "titleCn": "Wallpaper Engine",
+  "titleCn": "壁纸引擎",
   "titleOrig": "Wallpaper Engine",
   "catCn": "游戏热度",
   "cat": "gaming",
@@ -217,7 +217,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-e2ab83e2c12c",
-  "titleCn": "Path of Exile 2",
+  "titleCn": "流放之路2",
   "titleOrig": "Path of Exile 2",
   "catCn": "游戏热度",
   "cat": "gaming",
@@ -271,7 +271,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-b9b94e12c8d2",
-  "titleCn": "ROB RUN",
+  "titleCn": "罗布跑",
   "titleOrig": "ROB RUN",
   "catCn": "游戏热度",
   "cat": "gaming",
@@ -325,7 +325,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-e6c45ee96346",
-  "titleCn": "Deadlock",
+  "titleCn": "僵局",
   "titleOrig": "Deadlock",
   "catCn": "游戏热度",
   "cat": "gaming",
@@ -379,7 +379,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-645f02e8b863",
-  "titleCn": "Apex Legends™",
+  "titleCn": "Apex 英雄™",
   "titleOrig": "Apex Legends™",
   "catCn": "游戏热度",
   "cat": "gaming",
@@ -433,7 +433,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-790778d62ede",
-  "titleCn": "Slay the Spire 2",
+  "titleCn": "杀戮尖塔2",
   "titleOrig": "Slay the Spire 2",
   "catCn": "游戏热度",
   "cat": "gaming",
@@ -487,13 +487,13 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-7f101c90023b",
-  "titleCn": "War Thunder",
+  "titleCn": "战争雷霆",
   "titleOrig": "War Thunder",
   "catCn": "游戏热度",
   "cat": "gaming",
   "country": "多市场",
   "stars": "🔥🔥🔥",
-  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798023459",
+  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798181521",
   "coverType": "remote",
   "credibilityScore": 88,
   "buzzIndex": 80,
@@ -530,7 +530,7 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798023459",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798181521",
     "source": "Steam 封面图",
     "caption": ""
    }
@@ -541,7 +541,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-aca4d90b317f",
-  "titleCn": "Tom Clancy's Rainbow Six Siege",
+  "titleCn": "汤姆克兰西的彩虹六号围攻",
   "titleOrig": "Tom Clancy's Rainbow Six Siege",
   "catCn": "游戏热度",
   "cat": "gaming",
@@ -595,13 +595,13 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-0dc4bca64aa9",
-  "titleCn": "Marvel Rivals",
+  "titleCn": "漫威对手",
   "titleOrig": "Marvel Rivals",
   "catCn": "游戏热度",
   "cat": "gaming",
   "country": "多市场",
   "stars": "🔥🔥",
-  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
+  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1798186226",
   "coverType": "remote",
   "credibilityScore": 88,
   "buzzIndex": 76,
@@ -638,7 +638,7 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1798186226",
     "source": "Steam 封面图",
     "caption": ""
    }
@@ -649,7 +649,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-3f8dd66e6648",
-  "titleCn": "ไม่ได้ตั้งตัว (Without Goodbye) - BLVCKHEART",
+  "titleCn": "没有再见（没有再见） - BLVCKHEART",
   "titleOrig": "ไม่ได้ตั้งตัว (Without Goodbye) - BLVCKHEART",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -703,7 +703,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-67b1d6749768",
-  "titleCn": "เมื่อไหร่จะมี (มีใจให้กัน) - BLVCKHEART",
+  "titleCn": "我们什么时候才能有（彼此有感情） - BLVCKHEART",
   "titleOrig": "เมื่อไหร่จะมี (มีใจให้กัน) - BLVCKHEART",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -757,7 +757,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-824ae1586099",
-  "titleCn": "ขึ้นใจ (3am call) [feat. BLVCKHEART] - Mirrr",
+  "titleCn": "振作起来（凌晨 3 点通话）[壮举。 BLVCKHEART] - 米尔",
   "titleOrig": "ขึ้นใจ (3am call) [feat. BLVCKHEART] - Mirrr",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -811,7 +811,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-fbb20ffceeeb",
-  "titleCn": "เขียว เหลือง แดง (Get high) - PUN & THE TOYS",
+  "titleCn": "绿色、黄色、红色（嗨起来） - PUN & THE TOYS",
   "titleOrig": "เขียว เหลือง แดง (Get high) - PUN & THE TOYS",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -865,7 +865,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-f0978eca3bfa",
-  "titleCn": "รอ SIS (TER) - DICEBLUE & DICE",
+  "titleCn": "等待 SIS (TER) - DICEBLUE & DICE",
   "titleOrig": "รอ SIS (TER) - DICEBLUE & DICE",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -919,7 +919,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-7e58d3b5b42c",
-  "titleCn": "วาสนา (feat. SPRITE, K6Y & The BESTS) - 1ST",
+  "titleCn": "Wasana（壮举。SPRITE、K6Y 和 The BESTS）- 第一名",
   "titleOrig": "วาสนา (feat. SPRITE, K6Y & The BESTS) - 1ST",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -973,7 +973,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-522e8d23aac5",
-  "titleCn": "อย่ามากกว่าฉันก็พอ (Jealous) [feat. Violette Wautier] - GAVIN:D",
+  "titleCn": "别超过我（嫉妒）[壮举。维奥莱特·沃蒂尔]-GAVIN:D",
   "titleOrig": "อย่ามากกว่าฉันก็พอ (Jealous) [feat. Violette Wautier] - GAVIN:D",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -1027,7 +1027,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-773f1237882c",
-  "titleCn": "ขอแค่นี้ (Forever n ever) - PUN",
+  "titleCn": "这就是我所要求的（永远永远）-双关语",
   "titleOrig": "ขอแค่นี้ (Forever n ever) - PUN",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -1081,7 +1081,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-816013a1d580",
-  "titleCn": "ได้แค่เดินมาส่ง (The Last Walk) [feat. BLVCKHEART] - GAVIN:D",
+  "titleCn": "只是步行并交付（最后的步行）[壮举。 BLVCKHEART] - 加文：D",
   "titleOrig": "ได้แค่เดินมาส่ง (The Last Walk) [feat. BLVCKHEART] - GAVIN:D",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -1135,7 +1135,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-e8b094025a18",
-  "titleCn": "Living Death - PUN",
+  "titleCn": "活死人 - 双关语",
   "titleOrig": "Living Death - PUN",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -1189,7 +1189,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-d872003e9b48",
-  "titleCn": "ดีใจที่ตรงนั้นไม่ใช่เรา - Only Monday",
+  "titleCn": "很高兴我们不在场 - 只有星期一",
   "titleOrig": "ดีใจที่ตรงนั้นไม่ใช่เรา - Only Monday",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -1242,60 +1242,6 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://music.apple.com/th/album/%E0%B8%94-%E0%B9%83%E0%B8%88%E0%B8%97-%E0%B8%95%E0%B8%A3%E0%B8%87%E0%B8%99-%E0%B8%99%E0%B9%84%E0%B8%A1-%E0%B9%83%E0%B8%8A-%E0%B9%80%E0%B8%A3%E0%B8%B2/6818144182?i=6818144183"
  },
  {
-  "id": "rt-94fc1132844d",
-  "titleCn": "One Of My Life (feat. K6Y) - BLVCKHEART",
-  "titleOrig": "One Of My Life (feat. K6Y) - BLVCKHEART",
-  "catCn": "音乐榜单",
-  "cat": "music",
-  "country": "泰国",
-  "stars": "🔥🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/25/e3/6925e350-8b5f-f593-4447-6d0daac59b84/cover.jpg/600x600bb.jpg",
-  "coverType": "remote",
-  "credibilityScore": 88,
-  "buzzIndex": 76,
-  "summary": "苹果音乐 泰国 热门歌曲第12：One Of My Life (feat. K6Y)（BLVCKHEART）",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "apple",
-    "name": "Apple Music 榜单",
-    "region": "泰国",
-    "credibility": 88,
-    "url": "https://music.apple.com/th/album/one-of-my-life-feat-k6y/1785191164?i=1785191170"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 5,
-  "imageSource": "Apple Music 专辑图",
-  "hasMedia": true,
-  "media": [
-   {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/25/e3/6925e350-8b5f-f593-4447-6d0daac59b84/cover.jpg/600x600bb.jpg",
-    "source": "Apple Music 专辑图",
-    "caption": ""
-   }
-  ],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/th/album/one-of-my-life-feat-k6y/1785191164?i=1785191170"
- },
- {
   "id": "rt-17d17a4445ce",
   "titleCn": "Hong Kong (feat. 王菲季候風) - The Weeknd",
   "titleOrig": "Hong Kong (feat. 王菲季候風) - The Weeknd",
@@ -1306,8 +1252,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/b2/81/0bb281a4-14af-a403-4af4-c39aa3f0d872/ticket.kusbehtm.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 74,
-  "summary": "苹果音乐 泰国 热门歌曲第13：Hong Kong (feat. 王菲季候風)（The Weeknd）",
+  "buzzIndex": 76,
+  "summary": "苹果音乐 泰国 热门歌曲第12：Hong Kong (feat. 王菲季候風)（The Weeknd）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -1350,18 +1296,18 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://music.apple.com/th/album/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6829122413?i=6829122414"
  },
  {
-  "id": "rt-903b1fb00587",
-  "titleCn": "เพลงของเรา - Tattoo Colour",
-  "titleOrig": "เพลงของเรา - Tattoo Colour",
+  "id": "rt-94fc1132844d",
+  "titleCn": "我的一生之一 (feat. K6Y) - BLVCKHEART",
+  "titleOrig": "One Of My Life (feat. K6Y) - BLVCKHEART",
   "catCn": "音乐榜单",
   "cat": "music",
   "country": "泰国",
   "stars": "🔥🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/71/92/c5719260-75b7-b01c-338c-fbf89d6bdfdd/cover.jpg/600x600bb.jpg",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/25/e3/6925e350-8b5f-f593-4447-6d0daac59b84/cover.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 72,
-  "summary": "苹果音乐 泰国 热门歌曲第14：เพลงของเรา（Tattoo Colour）",
+  "buzzIndex": 74,
+  "summary": "苹果音乐 泰国 热门歌曲第13：One Of My Life (feat. K6Y)（BLVCKHEART）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -1371,7 +1317,7 @@ window.EVENTS_REALTIME = [
     "name": "Apple Music 榜单",
     "region": "泰国",
     "credibility": 88,
-    "url": "https://music.apple.com/th/album/%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2/1221366662?i=1221366839"
+    "url": "https://music.apple.com/th/album/one-of-my-life-feat-k6y/1785191164?i=1785191170"
    }
   ],
   "sourceBreadth": {
@@ -1394,28 +1340,28 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/71/92/c5719260-75b7-b01c-338c-fbf89d6bdfdd/cover.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/25/e3/6925e350-8b5f-f593-4447-6d0daac59b84/cover.jpg/600x600bb.jpg",
     "source": "Apple Music 专辑图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/th/album/%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2/1221366662?i=1221366839"
+  "primaryUrl": "https://music.apple.com/th/album/one-of-my-life-feat-k6y/1785191164?i=1785191170"
  },
  {
-  "id": "rt-6761d6ad6067",
-  "titleCn": "Love Options - BESTie",
-  "titleOrig": "Love Options - BESTie",
+  "id": "rt-0b67c4112071",
+  "titleCn": "德-乔伊·普瓦西特",
+  "titleOrig": "เด๋อ - Joey Phuwasit",
   "catCn": "音乐榜单",
   "cat": "music",
   "country": "泰国",
   "stars": "🔥🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/3d/d6/3f/3dd63f74-ceba-a540-cb38-7de3f26f3628/KM0002907-_-0829.jpg/600x600bb.jpg",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/5f/df/b35fdff9-2fde-0c51-452e-15c28ca3e69d/888332880558.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 70,
-  "summary": "苹果音乐 泰国 热门歌曲第15：Love Options（BESTie）",
+  "buzzIndex": 72,
+  "summary": "苹果音乐 泰国 热门歌曲第14：เด๋อ（Joey Phuwasit）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -1425,7 +1371,7 @@ window.EVENTS_REALTIME = [
     "name": "Apple Music 榜单",
     "region": "泰国",
     "credibility": 88,
-    "url": "https://music.apple.com/th/album/love-options/913802950?i=913803072"
+    "url": "https://music.apple.com/th/album/%E0%B9%80%E0%B8%94-%E0%B8%AD/6821927560?i=6821927563"
    }
   ],
   "sourceBreadth": {
@@ -1443,23 +1389,23 @@ window.EVENTS_REALTIME = [
   ],
   "printType": "文字款",
   "risk": "低",
-  "hotDays": 3,
+  "hotDays": 5,
   "imageSource": "Apple Music 专辑图",
   "hasMedia": true,
   "media": [
    {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/3d/d6/3f/3dd63f74-ceba-a540-cb38-7de3f26f3628/KM0002907-_-0829.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/5f/df/b35fdff9-2fde-0c51-452e-15c28ca3e69d/888332880558.jpg/600x600bb.jpg",
     "source": "Apple Music 专辑图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/th/album/love-options/913802950?i=913803072"
+  "primaryUrl": "https://music.apple.com/th/album/%E0%B9%80%E0%B8%94-%E0%B8%AD/6821927560?i=6821927563"
  },
  {
   "id": "rt-9226c778dbe2",
-  "titleCn": "รักให้เธอได้รู้ (Proof.) - PUN",
+  "titleCn": "爱让你知道（证明）-PUN",
   "titleOrig": "รักให้เธอได้รู้ (Proof.) - PUN",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -1468,8 +1414,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/70/4a/a2704a1d-b9cf-bba5-bec3-80fbb5f75a99/26UMGIM34735.rgb.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 68,
-  "summary": "苹果音乐 泰国 热门歌曲第16：รักให้เธอได้รู้ (Proof.)（PUN）",
+  "buzzIndex": 70,
+  "summary": "苹果音乐 泰国 热门歌曲第15：รักให้เธอได้รู้ (Proof.)（PUN）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -1512,18 +1458,72 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://music.apple.com/th/album/%E0%B8%A3-%E0%B8%81%E0%B9%83%E0%B8%AB-%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%84%E0%B8%94-%E0%B8%A3-proof/1891261030?i=1891261032"
  },
  {
-  "id": "rt-0b67c4112071",
-  "titleCn": "เด๋อ - Joey Phuwasit",
-  "titleOrig": "เด๋อ - Joey Phuwasit",
+  "id": "rt-6761d6ad6067",
+  "titleCn": "爱情选择 - BESTie",
+  "titleOrig": "Love Options - BESTie",
   "catCn": "音乐榜单",
   "cat": "music",
   "country": "泰国",
   "stars": "🔥🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/5f/df/b35fdff9-2fde-0c51-452e-15c28ca3e69d/888332880558.jpg/600x600bb.jpg",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/3d/d6/3f/3dd63f74-ceba-a540-cb38-7de3f26f3628/KM0002907-_-0829.jpg/600x600bb.jpg",
+  "coverType": "remote",
+  "credibilityScore": 88,
+  "buzzIndex": 68,
+  "summary": "苹果音乐 泰国 热门歌曲第16：Love Options（BESTie）",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "apple",
+    "name": "Apple Music 榜单",
+    "region": "泰国",
+    "credibility": 88,
+    "url": "https://music.apple.com/th/album/love-options/913802950?i=913803072"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 3,
+  "imageSource": "Apple Music 专辑图",
+  "hasMedia": true,
+  "media": [
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/3d/d6/3f/3dd63f74-ceba-a540-cb38-7de3f26f3628/KM0002907-_-0829.jpg/600x600bb.jpg",
+    "source": "Apple Music 专辑图",
+    "caption": ""
+   }
+  ],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://music.apple.com/th/album/love-options/913802950?i=913803072"
+ },
+ {
+  "id": "rt-903b1fb00587",
+  "titleCn": "我们的歌 - 纹身颜色",
+  "titleOrig": "เพลงของเรา - Tattoo Colour",
+  "catCn": "音乐榜单",
+  "cat": "music",
+  "country": "泰国",
+  "stars": "🔥🔥",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/71/92/c5719260-75b7-b01c-338c-fbf89d6bdfdd/cover.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
   "buzzIndex": 66,
-  "summary": "苹果音乐 泰国 热门歌曲第17：เด๋อ（Joey Phuwasit）",
+  "summary": "苹果音乐 泰国 热门歌曲第17：เพลงของเรา（Tattoo Colour）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -1533,7 +1533,7 @@ window.EVENTS_REALTIME = [
     "name": "Apple Music 榜单",
     "region": "泰国",
     "credibility": 88,
-    "url": "https://music.apple.com/th/album/%E0%B9%80%E0%B8%94-%E0%B8%AD/6821927560?i=6821927563"
+    "url": "https://music.apple.com/th/album/%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2/1221366662?i=1221366839"
    }
   ],
   "sourceBreadth": {
@@ -1556,72 +1556,18 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/5f/df/b35fdff9-2fde-0c51-452e-15c28ca3e69d/888332880558.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/71/92/c5719260-75b7-b01c-338c-fbf89d6bdfdd/cover.jpg/600x600bb.jpg",
     "source": "Apple Music 专辑图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/th/album/%E0%B9%80%E0%B8%94-%E0%B8%AD/6821927560?i=6821927563"
- },
- {
-  "id": "rt-d59af351a8a6",
-  "titleCn": "ฟีโรโมน (feat. 2tflow) - BLVCKHEART",
-  "titleOrig": "ฟีโรโมน (feat. 2tflow) - BLVCKHEART",
-  "catCn": "音乐榜单",
-  "cat": "music",
-  "country": "泰国",
-  "stars": "🔥🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/88/70/a9/8870a9ce-9264-85c0-ab81-9c77bfe96bbe/cover.jpg/600x600bb.jpg",
-  "coverType": "remote",
-  "credibilityScore": 88,
-  "buzzIndex": 64,
-  "summary": "苹果音乐 泰国 热门歌曲第18：ฟีโรโมน (feat. 2tflow)（BLVCKHEART）",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "apple",
-    "name": "Apple Music 榜单",
-    "region": "泰国",
-    "credibility": 88,
-    "url": "https://music.apple.com/th/album/%E0%B8%9F-%E0%B9%82%E0%B8%A3%E0%B9%82%E0%B8%A1%E0%B8%99-feat-2tflow/1604151720?i=1604152220"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 3,
-  "imageSource": "Apple Music 专辑图",
-  "hasMedia": true,
-  "media": [
-   {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/88/70/a9/8870a9ce-9264-85c0-ab81-9c77bfe96bbe/cover.jpg/600x600bb.jpg",
-    "source": "Apple Music 专辑图",
-    "caption": ""
-   }
-  ],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/th/album/%E0%B8%9F-%E0%B9%82%E0%B8%A3%E0%B9%82%E0%B8%A1%E0%B8%99-feat-2tflow/1604151720?i=1604152220"
+  "primaryUrl": "https://music.apple.com/th/album/%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2/1221366662?i=1221366839"
  },
  {
   "id": "rt-3bad01e7ae55",
-  "titleCn": "ขี้แง (Boys Don't Cry) - PROXIE",
+  "titleCn": "男孩别哭 - PROXIE",
   "titleOrig": "ขี้แง (Boys Don't Cry) - PROXIE",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -1630,8 +1576,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/52/42/3952421c-6c1f-9636-22f1-5b89327f612b/cover.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 62,
-  "summary": "苹果音乐 泰国 热门歌曲第19：ขี้แง (Boys Don't Cry)（PROXIE）",
+  "buzzIndex": 64,
+  "summary": "苹果音乐 泰国 热门歌曲第18：ขี้แง (Boys Don't Cry)（PROXIE）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -1674,18 +1620,18 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://music.apple.com/th/album/%E0%B8%82-%E0%B9%81%E0%B8%87-boys-dont-cry/6776809222?i=6776809226"
  },
  {
-  "id": "rt-c467232bdd8b",
-  "titleCn": "Airdrop - BLVCKHEART",
-  "titleOrig": "Airdrop - BLVCKHEART",
+  "id": "rt-d59af351a8a6",
+  "titleCn": "信息素 (feat. 2tflow) - BLVCKHEART",
+  "titleOrig": "ฟีโรโมน (feat. 2tflow) - BLVCKHEART",
   "catCn": "音乐榜单",
   "cat": "music",
   "country": "泰国",
   "stars": "🔥🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/13/b3/7513b347-4cd0-944c-30f0-5117d26c8eb7/cover.jpg/600x600bb.jpg",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/88/70/a9/8870a9ce-9264-85c0-ab81-9c77bfe96bbe/cover.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 60,
-  "summary": "苹果音乐 泰国 热门歌曲第20：Airdrop（BLVCKHEART）",
+  "buzzIndex": 62,
+  "summary": "苹果音乐 泰国 热门歌曲第19：ฟีโรโมน (feat. 2tflow)（BLVCKHEART）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -1695,7 +1641,7 @@ window.EVENTS_REALTIME = [
     "name": "Apple Music 榜单",
     "region": "泰国",
     "credibility": 88,
-    "url": "https://music.apple.com/th/album/airdrop/1832474802?i=1832474807"
+    "url": "https://music.apple.com/th/album/%E0%B8%9F-%E0%B9%82%E0%B8%A3%E0%B9%82%E0%B8%A1%E0%B8%99-feat-2tflow/1604151720?i=1604152220"
    }
   ],
   "sourceBreadth": {
@@ -1713,33 +1659,33 @@ window.EVENTS_REALTIME = [
   ],
   "printType": "文字款",
   "risk": "低",
-  "hotDays": 2,
+  "hotDays": 3,
   "imageSource": "Apple Music 专辑图",
   "hasMedia": true,
   "media": [
    {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/13/b3/7513b347-4cd0-944c-30f0-5117d26c8eb7/cover.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/88/70/a9/8870a9ce-9264-85c0-ab81-9c77bfe96bbe/cover.jpg/600x600bb.jpg",
     "source": "Apple Music 专辑图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/th/album/airdrop/1832474802?i=1832474807"
+  "primaryUrl": "https://music.apple.com/th/album/%E0%B8%9F-%E0%B9%82%E0%B8%A3%E0%B9%82%E0%B8%A1%E0%B8%99-feat-2tflow/1604151720?i=1604152220"
  },
  {
   "id": "rt-6092fb1b5c9f",
-  "titleCn": "นาฬิกาทราย (sign) - BOWKYLION",
+  "titleCn": "沙漏（标志）-BOWKYLION",
   "titleOrig": "นาฬิกาทราย (sign) - BOWKYLION",
   "catCn": "音乐榜单",
   "cat": "music",
   "country": "泰国",
-  "stars": "🔥",
+  "stars": "🔥🔥",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/64/52/78645258-d0cb-05c4-eb75-12afdc7e5511/26UMGIM82670.rgb.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 58,
-  "summary": "苹果音乐 泰国 热门歌曲第21：นาฬิกาทราย (sign)（BOWKYLION）",
+  "buzzIndex": 60,
+  "summary": "苹果音乐 泰国 热门歌曲第20：นาฬิกาทราย (sign)（BOWKYLION）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -1782,18 +1728,18 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://music.apple.com/th/album/%E0%B8%99%E0%B8%B2%E0%B8%AC-%E0%B8%81%E0%B8%B2%E0%B8%97%E0%B8%A3%E0%B8%B2%E0%B8%A2-sign/6784132767?i=6784132784"
  },
  {
-  "id": "rt-83890aad574b",
-  "titleCn": "PLEASE - Atom Chanakan",
-  "titleOrig": "PLEASE - Atom Chanakan",
+  "id": "rt-c467232bdd8b",
+  "titleCn": "空投 - BLVCKHEART",
+  "titleOrig": "Airdrop - BLVCKHEART",
   "catCn": "音乐榜单",
   "cat": "music",
   "country": "泰国",
   "stars": "🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/0d/ba/e50dba9c-86f9-9ce7-8981-b62ab1e36951/888332937771.jpg/600x600bb.jpg",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/13/b3/7513b347-4cd0-944c-30f0-5117d26c8eb7/cover.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 56,
-  "summary": "苹果音乐 泰国 热门歌曲第22：PLEASE（Atom Chanakan）",
+  "buzzIndex": 58,
+  "summary": "苹果音乐 泰国 热门歌曲第21：Airdrop（BLVCKHEART）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -1803,7 +1749,7 @@ window.EVENTS_REALTIME = [
     "name": "Apple Music 榜单",
     "region": "泰国",
     "credibility": 88,
-    "url": "https://music.apple.com/th/album/please/1792752610?i=1792752613"
+    "url": "https://music.apple.com/th/album/airdrop/1832474802?i=1832474807"
    }
   ],
   "sourceBreadth": {
@@ -1826,18 +1772,72 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/0d/ba/e50dba9c-86f9-9ce7-8981-b62ab1e36951/888332937771.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/13/b3/7513b347-4cd0-944c-30f0-5117d26c8eb7/cover.jpg/600x600bb.jpg",
     "source": "Apple Music 专辑图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/th/album/please/1792752610?i=1792752613"
+  "primaryUrl": "https://music.apple.com/th/album/airdrop/1832474802?i=1832474807"
+ },
+ {
+  "id": "rt-50686b9f69f9",
+  "titleCn": "圣诞节我想要的就是你 - 玛丽亚·凯莉",
+  "titleOrig": "All I Want for Christmas Is You - Mariah Carey",
+  "catCn": "音乐榜单",
+  "cat": "music",
+  "country": "泰国",
+  "stars": "🔥",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/600x600bb.jpg",
+  "coverType": "remote",
+  "credibilityScore": 88,
+  "buzzIndex": 56,
+  "summary": "苹果音乐 泰国 热门歌曲第22：All I Want for Christmas Is You（Mariah Carey）",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "apple",
+    "name": "Apple Music 榜单",
+    "region": "泰国",
+    "credibility": 88,
+    "url": "https://music.apple.com/th/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 2,
+  "imageSource": "Apple Music 专辑图",
+  "hasMedia": true,
+  "media": [
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/600x600bb.jpg",
+    "source": "Apple Music 专辑图",
+    "caption": ""
+   }
+  ],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://music.apple.com/th/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
  },
  {
   "id": "rt-2756a61c2a8b",
-  "titleCn": "เพลงรักที่เธอไม่ฟัง - fellow fellow & Kakagoesbackhome",
+  "titleCn": "一首你不听的情歌 - 老乡&Kakagoesbackhome",
   "titleOrig": "เพลงรักที่เธอไม่ฟัง - fellow fellow & Kakagoesbackhome",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -1891,7 +1891,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-80613cd1b9fa",
-  "titleCn": "ใจฉันตามเธอไป - YOUNGOHM",
+  "titleCn": "我的心追随你 - YOUNGHM",
   "titleOrig": "ใจฉันตามเธอไป - YOUNGOHM",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -1944,18 +1944,18 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://music.apple.com/th/album/%E0%B9%83%E0%B8%88%E0%B8%89-%E0%B8%99%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%84%E0%B8%9B/1844797312?i=1844797800"
  },
  {
-  "id": "rt-4af7abcfff85",
-  "titleCn": "Reborn - Atom Chanakan",
-  "titleOrig": "Reborn - Atom Chanakan",
+  "id": "rt-83890aad574b",
+  "titleCn": "请 - Atom Chanakan",
+  "titleOrig": "PLEASE - Atom Chanakan",
   "catCn": "音乐榜单",
   "cat": "music",
   "country": "泰国",
   "stars": "🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/22/64/eb2264e7-7832-348c-9656-6128bb41fdfd/888332889544.jpg/600x600bb.jpg",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/0d/ba/e50dba9c-86f9-9ce7-8981-b62ab1e36951/888332937771.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
   "buzzIndex": 50,
-  "summary": "苹果音乐 泰国 热门歌曲第25：Reborn（Atom Chanakan）",
+  "summary": "苹果音乐 泰国 热门歌曲第25：PLEASE（Atom Chanakan）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -1965,7 +1965,7 @@ window.EVENTS_REALTIME = [
     "name": "Apple Music 榜单",
     "region": "泰国",
     "credibility": 88,
-    "url": "https://music.apple.com/th/album/reborn/1806633938?i=1806634193"
+    "url": "https://music.apple.com/th/album/please/1792752610?i=1792752613"
    }
   ],
   "sourceBreadth": {
@@ -1988,18 +1988,18 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/22/64/eb2264e7-7832-348c-9656-6128bb41fdfd/888332889544.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/0d/ba/e50dba9c-86f9-9ce7-8981-b62ab1e36951/888332937771.jpg/600x600bb.jpg",
     "source": "Apple Music 专辑图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/th/album/reborn/1806633938?i=1806634193"
+  "primaryUrl": "https://music.apple.com/th/album/please/1792752610?i=1792752613"
  },
  {
   "id": "rt-a225a563823b",
-  "titleCn": "The End Of The World (From “Avengers: Doomsday”) - SIENNA SPIRO",
+  "titleCn": "世界末日（摘自《复仇者联盟：世界末日》）- SIENNA SPIRO",
   "titleOrig": "The End Of The World (From “Avengers: Doomsday”) - SIENNA SPIRO",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -2053,7 +2053,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-f1e796f40080",
-  "titleCn": "Great Expectation - SIENNA SPIRO",
+  "titleCn": "远大的期望 - 西恩娜·斯皮罗",
   "titleOrig": "Great Expectation - SIENNA SPIRO",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -2107,7 +2107,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-93e79458e31f",
-  "titleCn": "Selesa - Hael Husaini",
+  "titleCn": "舒适 - Hael Husaini",
   "titleOrig": "Selesa - Hael Husaini",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -2116,8 +2116,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/82/19/31/821931c6-53c6-f01f-4851-d500e963a028/cover.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 92,
-  "summary": "苹果音乐 马来西亚 热门歌曲第4：Selesa（Hael Husaini）",
+  "buzzIndex": 90,
+  "summary": "苹果音乐 马来西亚 热门歌曲第5：Selesa（Hael Husaini）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -2160,72 +2160,18 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://music.apple.com/my/album/selesa/6826233174?i=6826233182"
  },
  {
-  "id": "rt-50686b9f69f9",
-  "titleCn": "All I Want for Christmas Is You - Mariah Carey",
-  "titleOrig": "All I Want for Christmas Is You - Mariah Carey",
+  "id": "rt-fc267e464bb0",
+  "titleCn": "绿茶-真诚",
+  "titleOrig": "Teh Hijau - Tulus",
   "catCn": "音乐榜单",
   "cat": "music",
   "country": "马来西亚",
   "stars": "🔥🔥🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/600x600bb.jpg",
-  "coverType": "remote",
-  "credibilityScore": 88,
-  "buzzIndex": 88,
-  "summary": "苹果音乐 马来西亚 热门歌曲第6：All I Want for Christmas Is You（Mariah Carey）",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "apple",
-    "name": "Apple Music 榜单",
-    "region": "马来西亚",
-    "credibility": 88,
-    "url": "https://music.apple.com/my/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 14,
-  "imageSource": "Apple Music 专辑图",
-  "hasMedia": true,
-  "media": [
-   {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/600x600bb.jpg",
-    "source": "Apple Music 专辑图",
-    "caption": ""
-   }
-  ],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/my/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
- },
- {
-  "id": "rt-a37d39da568d",
-  "titleCn": "the cure - Olivia Rodrigo",
-  "titleOrig": "the cure - Olivia Rodrigo",
-  "catCn": "音乐榜单",
-  "cat": "music",
-  "country": "马来西亚",
-  "stars": "🔥🔥🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/600x600bb.jpg",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/12/3e/bb123e64-7747-78f3-ce81-8b04bfe30e73/cover.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
   "buzzIndex": 86,
-  "summary": "苹果音乐 马来西亚 热门歌曲第7：the cure（Olivia Rodrigo）",
+  "summary": "苹果音乐 马来西亚 热门歌曲第7：Teh Hijau（Tulus）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -2235,7 +2181,7 @@ window.EVENTS_REALTIME = [
     "name": "Apple Music 榜单",
     "region": "马来西亚",
     "credibility": 88,
-    "url": "https://music.apple.com/my/album/the-cure/1889992111?i=1889992123"
+    "url": "https://music.apple.com/my/album/teh-hijau/6784585100?i=6784585105"
    }
   ],
   "sourceBreadth": {
@@ -2258,18 +2204,18 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/12/3e/bb123e64-7747-78f3-ce81-8b04bfe30e73/cover.jpg/600x600bb.jpg",
     "source": "Apple Music 专辑图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/my/album/the-cure/1889992111?i=1889992123"
+  "primaryUrl": "https://music.apple.com/my/album/teh-hijau/6784585100?i=6784585105"
  },
  {
   "id": "rt-0182e275b70c",
-  "titleCn": "UNETHICAL - Faouzia",
+  "titleCn": "不道德 - Faouzia",
   "titleOrig": "UNETHICAL - Faouzia",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -2322,18 +2268,18 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://music.apple.com/my/album/unethical/1826530260?i=1826530261"
  },
  {
-  "id": "rt-fc267e464bb0",
-  "titleCn": "Teh Hijau - Tulus",
-  "titleOrig": "Teh Hijau - Tulus",
+  "id": "rt-a37d39da568d",
+  "titleCn": "治愈之道——奥利维亚·罗德里戈",
+  "titleOrig": "the cure - Olivia Rodrigo",
   "catCn": "音乐榜单",
   "cat": "music",
   "country": "马来西亚",
   "stars": "🔥🔥🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/12/3e/bb123e64-7747-78f3-ce81-8b04bfe30e73/cover.jpg/600x600bb.jpg",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
   "buzzIndex": 82,
-  "summary": "苹果音乐 马来西亚 热门歌曲第9：Teh Hijau（Tulus）",
+  "summary": "苹果音乐 马来西亚 热门歌曲第9：the cure（Olivia Rodrigo）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -2343,7 +2289,7 @@ window.EVENTS_REALTIME = [
     "name": "Apple Music 榜单",
     "region": "马来西亚",
     "credibility": 88,
-    "url": "https://music.apple.com/my/album/teh-hijau/6784585100?i=6784585105"
+    "url": "https://music.apple.com/my/album/the-cure/1889992111?i=1889992123"
    }
   ],
   "sourceBreadth": {
@@ -2366,18 +2312,18 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/12/3e/bb123e64-7747-78f3-ce81-8b04bfe30e73/cover.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/600x600bb.jpg",
     "source": "Apple Music 专辑图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/my/album/teh-hijau/6784585100?i=6784585105"
+  "primaryUrl": "https://music.apple.com/my/album/the-cure/1889992111?i=1889992123"
  },
  {
   "id": "rt-e25a804efde4",
-  "titleCn": "Stop The Wedding! - Ashe",
+  "titleCn": "停止婚礼！ - 阿什",
   "titleOrig": "Stop The Wedding! - Ashe",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -2431,7 +2377,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-eebd36ce86b2",
-  "titleCn": "Coming Up Roses - Harry Styles",
+  "titleCn": "即将到来的玫瑰 - 哈利·斯泰尔斯",
   "titleOrig": "Coming Up Roses - Harry Styles",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -2484,8 +2430,62 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://music.apple.com/my/album/coming-up-roses/1870984032?i=1870984045"
  },
  {
+  "id": "rt-09d07e8bc990",
+  "titleCn": "铃儿响叮当摇滚 - 鲍比·赫尔姆斯",
+  "titleOrig": "Jingle Bell Rock - Bobby Helms",
+  "catCn": "音乐榜单",
+  "cat": "music",
+  "country": "马来西亚",
+  "stars": "🔥🔥",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/600x600bb.jpg",
+  "coverType": "remote",
+  "credibilityScore": 88,
+  "buzzIndex": 76,
+  "summary": "苹果音乐 马来西亚 热门歌曲第12：Jingle Bell Rock（Bobby Helms）",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "apple",
+    "name": "Apple Music 榜单",
+    "region": "马来西亚",
+    "credibility": 88,
+    "url": "https://music.apple.com/my/album/jingle-bell-rock/1358462130?i=1358462132"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 5,
+  "imageSource": "Apple Music 专辑图",
+  "hasMedia": true,
+  "media": [
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/600x600bb.jpg",
+    "source": "Apple Music 专辑图",
+    "caption": ""
+   }
+  ],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://music.apple.com/my/album/jingle-bell-rock/1358462130?i=1358462132"
+ },
+ {
   "id": "rt-dd9965b99755",
-  "titleCn": "hate that i made you love me - Ariana Grande",
+  "titleCn": "讨厌我让你爱我 - Ariana Grande",
   "titleOrig": "hate that i made you love me - Ariana Grande",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -2494,8 +2494,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/e6/82/7ee682bd-1b17-6adc-be63-b5af1bdff369/26UMGIM51126.rgb.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 76,
-  "summary": "苹果音乐 马来西亚 热门歌曲第12：hate that i made you love me（Ariana Grande）",
+  "buzzIndex": 74,
+  "summary": "苹果音乐 马来西亚 热门歌曲第13：hate that i made you love me（Ariana Grande）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -2539,7 +2539,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-93f4aad8efec",
-  "titleCn": "WILDFLOWER - Billie Eilish",
+  "titleCn": "野花——比莉·艾利什",
   "titleOrig": "WILDFLOWER - Billie Eilish",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -2548,8 +2548,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/9f/69/929f69f1-9977-3a44-d674-11f70c852d1b/24UMGIM36186.rgb.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 74,
-  "summary": "苹果音乐 马来西亚 热门歌曲第13：WILDFLOWER（Billie Eilish）",
+  "buzzIndex": 72,
+  "summary": "苹果音乐 马来西亚 热门歌曲第14：WILDFLOWER（Billie Eilish）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -2593,7 +2593,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-3e2191b97176",
-  "titleCn": "Die On This Hill - SIENNA SPIRO",
+  "titleCn": "死在这座山上 - 西恩娜·斯皮罗",
   "titleOrig": "Die On This Hill - SIENNA SPIRO",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -2602,8 +2602,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/53/d1/f053d15c-e4b0-7577-dc4d-2ab7d192e1b9/25UM1IM42518.rgb.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 72,
-  "summary": "苹果音乐 马来西亚 热门歌曲第14：Die On This Hill（SIENNA SPIRO）",
+  "buzzIndex": 70,
+  "summary": "苹果音乐 马来西亚 热门歌曲第15：Die On This Hill（SIENNA SPIRO）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -2631,7 +2631,7 @@ window.EVENTS_REALTIME = [
   ],
   "printType": "文字款",
   "risk": "低",
-  "hotDays": 5,
+  "hotDays": 3,
   "imageSource": "Apple Music 专辑图",
   "hasMedia": true,
   "media": [
@@ -2647,7 +2647,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-771c10bf68d0",
-  "titleCn": "SWIM - BTS",
+  "titleCn": "游泳 - 轻轨",
   "titleOrig": "SWIM - BTS",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -2656,8 +2656,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 70,
-  "summary": "苹果音乐 马来西亚 热门歌曲第15：SWIM（BTS）",
+  "buzzIndex": 68,
+  "summary": "苹果音乐 马来西亚 热门歌曲第16：SWIM（BTS）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -2701,7 +2701,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-6bf077d09226",
-  "titleCn": "Stuck with U - Ariana Grande & Justin Bieber",
+  "titleCn": "Stuck with U - 阿丽亚娜·格兰德 & 贾斯汀·比伯",
   "titleOrig": "Stuck with U - Ariana Grande & Justin Bieber",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -2710,8 +2710,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/56/ee/ec/56eeecfb-a5f3-ced0-fa69-4eda0e474aec/20UMGIM34924.rgb.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 68,
-  "summary": "苹果音乐 马来西亚 热门歌曲第16：Stuck with U（Ariana Grande & Justin Bieber）",
+  "buzzIndex": 66,
+  "summary": "苹果音乐 马来西亚 热门歌曲第17：Stuck with U（Ariana Grande & Justin Bieber）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -2755,7 +2755,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-72619d29066e",
-  "titleCn": "stupid song - Olivia Rodrigo",
+  "titleCn": "愚蠢的歌 - 奥利维亚·罗德里戈",
   "titleOrig": "stupid song - Olivia Rodrigo",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -2764,8 +2764,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 66,
-  "summary": "苹果音乐 马来西亚 热门歌曲第17：stupid song（Olivia Rodrigo）",
+  "buzzIndex": 64,
+  "summary": "苹果音乐 马来西亚 热门歌曲第18：stupid song（Olivia Rodrigo）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -2809,7 +2809,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-f8c146765352",
-  "titleCn": "Percuma - Mahalini",
+  "titleCn": "免费 - 喜欢它",
   "titleOrig": "Percuma - Mahalini",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -2818,8 +2818,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/dd/66/bbdd66d0-f0f4-bad8-b15b-ef0b8754da5b/cover.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 64,
-  "summary": "苹果音乐 马来西亚 热门歌曲第18：Percuma（Mahalini）",
+  "buzzIndex": 62,
+  "summary": "苹果音乐 马来西亚 热门歌曲第19：Percuma（Mahalini）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -2862,126 +2862,18 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://music.apple.com/my/album/percuma/6803859610?i=6803859613"
  },
  {
-  "id": "rt-0a9717e7de50",
-  "titleCn": "Ain't In LA - ADÉLA",
-  "titleOrig": "Ain't In LA - ADÉLA",
-  "catCn": "音乐榜单",
-  "cat": "music",
-  "country": "马来西亚",
-  "stars": "🔥🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/600x600bb.jpg",
-  "coverType": "remote",
-  "credibilityScore": 88,
-  "buzzIndex": 62,
-  "summary": "苹果音乐 马来西亚 热门歌曲第19：Ain't In LA（ADÉLA）",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "apple",
-    "name": "Apple Music 榜单",
-    "region": "马来西亚",
-    "credibility": 88,
-    "url": "https://music.apple.com/my/album/aint-in-la/6792883860?i=6792884101"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 3,
-  "imageSource": "Apple Music 专辑图",
-  "hasMedia": true,
-  "media": [
-   {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/600x600bb.jpg",
-    "source": "Apple Music 专辑图",
-    "caption": ""
-   }
-  ],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/my/album/aint-in-la/6792883860?i=6792884101"
- },
- {
-  "id": "rt-05d323fa4a75",
-  "titleCn": "Sesi Potret - eńau & Ari Lesmana",
-  "titleOrig": "Sesi Potret - eńau & Ari Lesmana",
-  "catCn": "音乐榜单",
-  "cat": "music",
-  "country": "马来西亚",
-  "stars": "🔥🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/e1/41/3de14120-ccc4-3cb4-0d93-541b551bd1c5/26UMGIM01710.rgb.jpg/600x600bb.jpg",
-  "coverType": "remote",
-  "credibilityScore": 88,
-  "buzzIndex": 60,
-  "summary": "苹果音乐 马来西亚 热门歌曲第20：Sesi Potret（eńau & Ari Lesmana）",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "apple",
-    "name": "Apple Music 榜单",
-    "region": "马来西亚",
-    "credibility": 88,
-    "url": "https://music.apple.com/my/album/sesi-potret/1868326919?i=1868326920"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 2,
-  "imageSource": "Apple Music 专辑图",
-  "hasMedia": true,
-  "media": [
-   {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/e1/41/3de14120-ccc4-3cb4-0d93-541b551bd1c5/26UMGIM01710.rgb.jpg/600x600bb.jpg",
-    "source": "Apple Music 专辑图",
-    "caption": ""
-   }
-  ],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/my/album/sesi-potret/1868326919?i=1868326920"
- },
- {
   "id": "rt-45142c9de3df",
-  "titleCn": "Iqro' - Raim Laode",
+  "titleCn": "Iqro'——Raim Laode",
   "titleOrig": "Iqro' - Raim Laode",
   "catCn": "音乐榜单",
   "cat": "music",
   "country": "马来西亚",
-  "stars": "🔥",
+  "stars": "🔥🔥",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/99/3a/ca/993aca2e-32b9-0304-4446-a23da44a13d7/326772.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 58,
-  "summary": "苹果音乐 马来西亚 热门歌曲第21：Iqro'（Raim Laode）",
+  "buzzIndex": 60,
+  "summary": "苹果音乐 马来西亚 热门歌曲第20：Iqro'（Raim Laode）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -3024,8 +2916,116 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://music.apple.com/my/album/iqro/1875871277?i=1875871278"
  },
  {
+  "id": "rt-0a9717e7de50",
+  "titleCn": "不在洛杉矶 - ADÉLA",
+  "titleOrig": "Ain't In LA - ADÉLA",
+  "catCn": "音乐榜单",
+  "cat": "music",
+  "country": "马来西亚",
+  "stars": "🔥",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/600x600bb.jpg",
+  "coverType": "remote",
+  "credibilityScore": 88,
+  "buzzIndex": 58,
+  "summary": "苹果音乐 马来西亚 热门歌曲第21：Ain't In LA（ADÉLA）",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "apple",
+    "name": "Apple Music 榜单",
+    "region": "马来西亚",
+    "credibility": 88,
+    "url": "https://music.apple.com/my/album/aint-in-la/6792883860?i=6792884101"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 2,
+  "imageSource": "Apple Music 专辑图",
+  "hasMedia": true,
+  "media": [
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/600x600bb.jpg",
+    "source": "Apple Music 专辑图",
+    "caption": ""
+   }
+  ],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://music.apple.com/my/album/aint-in-la/6792883860?i=6792884101"
+ },
+ {
+  "id": "rt-05d323fa4a75",
+  "titleCn": "肖像会议 - eñau 和 Ari Lesmana",
+  "titleOrig": "Sesi Potret - eńau & Ari Lesmana",
+  "catCn": "音乐榜单",
+  "cat": "music",
+  "country": "马来西亚",
+  "stars": "🔥",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/e1/41/3de14120-ccc4-3cb4-0d93-541b551bd1c5/26UMGIM01710.rgb.jpg/600x600bb.jpg",
+  "coverType": "remote",
+  "credibilityScore": 88,
+  "buzzIndex": 56,
+  "summary": "苹果音乐 马来西亚 热门歌曲第22：Sesi Potret（eńau & Ari Lesmana）",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "apple",
+    "name": "Apple Music 榜单",
+    "region": "马来西亚",
+    "credibility": 88,
+    "url": "https://music.apple.com/my/album/sesi-potret/1868326919?i=1868326920"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 2,
+  "imageSource": "Apple Music 专辑图",
+  "hasMedia": true,
+  "media": [
+   {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/e1/41/3de14120-ccc4-3cb4-0d93-541b551bd1c5/26UMGIM01710.rgb.jpg/600x600bb.jpg",
+    "source": "Apple Music 专辑图",
+    "caption": ""
+   }
+  ],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://music.apple.com/my/album/sesi-potret/1868326919?i=1868326920"
+ },
+ {
   "id": "rt-b257e2b23820",
-  "titleCn": "Risk It All - Bruno Mars",
+  "titleCn": "冒一切风险 - 布鲁诺·马尔斯",
   "titleOrig": "Risk It All - Bruno Mars",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -3034,8 +3034,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/46/bf/ed46bf4e-7cb9-965a-54f3-03059977fe6c/075679589293.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 56,
-  "summary": "苹果音乐 马来西亚 热门歌曲第22：Risk It All（Bruno Mars）",
+  "buzzIndex": 54,
+  "summary": "苹果音乐 马来西亚 热门歌曲第23：Risk It All（Bruno Mars）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -3078,62 +3078,8 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://music.apple.com/my/album/risk-it-all/1866732792?i=1866732797"
  },
  {
-  "id": "rt-09d07e8bc990",
-  "titleCn": "Jingle Bell Rock - Bobby Helms",
-  "titleOrig": "Jingle Bell Rock - Bobby Helms",
-  "catCn": "音乐榜单",
-  "cat": "music",
-  "country": "马来西亚",
-  "stars": "🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/600x600bb.jpg",
-  "coverType": "remote",
-  "credibilityScore": 88,
-  "buzzIndex": 54,
-  "summary": "苹果音乐 马来西亚 热门歌曲第23：Jingle Bell Rock（Bobby Helms）",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "apple",
-    "name": "Apple Music 榜单",
-    "region": "马来西亚",
-    "credibility": 88,
-    "url": "https://music.apple.com/my/album/jingle-bell-rock/1358462130?i=1358462132"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 2,
-  "imageSource": "Apple Music 专辑图",
-  "hasMedia": true,
-  "media": [
-   {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/600x600bb.jpg",
-    "source": "Apple Music 专辑图",
-    "caption": ""
-   }
-  ],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/my/album/jingle-bell-rock/1358462130?i=1358462132"
- },
- {
   "id": "rt-fbe025866bc5",
-  "titleCn": "Beauty and a Beat (feat. Nicki Minaj) - Justin Bieber",
+  "titleCn": "Beauty and a Beat (feat. Nicki Minaj) - 贾斯汀·比伯",
   "titleOrig": "Beauty and a Beat (feat. Nicki Minaj) - Justin Bieber",
   "catCn": "音乐榜单",
   "cat": "music",
@@ -3186,18 +3132,18 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://music.apple.com/my/album/beauty-and-a-beat-feat-nicki-minaj/1440650852?i=1440650961"
  },
  {
-  "id": "rt-42fc12dfdd6a",
-  "titleCn": "7 rings - Ariana Grande",
-  "titleOrig": "7 rings - Ariana Grande",
+  "id": "rt-a738a4f2303f",
+  "titleCn": "树下——凯莉·克拉克森",
+  "titleOrig": "Underneath the Tree - Kelly Clarkson",
   "catCn": "音乐榜单",
   "cat": "music",
   "country": "马来西亚",
   "stars": "🔥",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e4/06/d3/e406d3d8-2507-e585-c919-60bc5446985c/19UMGIM03689.rgb.jpg/600x600bb.jpg",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/600x600bb.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
   "buzzIndex": 50,
-  "summary": "苹果音乐 马来西亚 热门歌曲第25：7 rings（Ariana Grande）",
+  "summary": "苹果音乐 马来西亚 热门歌曲第25：Underneath the Tree（Kelly Clarkson）",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -3207,7 +3153,7 @@ window.EVENTS_REALTIME = [
     "name": "Apple Music 榜单",
     "region": "马来西亚",
     "credibility": 88,
-    "url": "https://music.apple.com/my/album/7-rings/1450330588?i=1450330685"
+    "url": "https://music.apple.com/my/album/underneath-the-tree/1537216364?i=1537216368"
    }
   ],
   "sourceBreadth": {
@@ -3230,171 +3176,14 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e4/06/d3/e406d3d8-2507-e585-c919-60bc5446985c/19UMGIM03689.rgb.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/600x600bb.jpg",
     "source": "Apple Music 专辑图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://music.apple.com/my/album/7-rings/1450330588?i=1450330685"
- },
- {
-  "id": "rt-1a68bc3300d8",
-  "titleCn": "#ไม่เคยอิจฉาจูนณัณณิริณ",
-  "titleOrig": "#ไม่เคยอิจฉาจูนณัณณิริณ",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "泰国",
-  "stars": "🔥🔥🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 80,
-  "buzzIndex": 88,
-  "summary": "泰国 Twitter/X 今日热搜：#ไม่เคยอิจฉาจูนณัณณิริณ",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "泰国",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=%23%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%84%E0%B8%A2%E0%B8%AD%E0%B8%B4%E0%B8%88%E0%B8%89%E0%B8%B2%E0%B8%88%E0%B8%B9%E0%B8%99%E0%B8%93%E0%B8%B1%E0%B8%93%E0%B8%93%E0%B8%B4%E0%B8%A3%E0%B8%B4%E0%B8%93"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 14,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=%23%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%84%E0%B8%A2%E0%B8%AD%E0%B8%B4%E0%B8%88%E0%B8%89%E0%B8%B2%E0%B8%88%E0%B8%B9%E0%B8%99%E0%B8%93%E0%B8%B1%E0%B8%93%E0%B8%93%E0%B8%B4%E0%B8%A3%E0%B8%B4%E0%B8%93"
- },
- {
-  "id": "rt-659c10cb80f9",
-  "titleCn": "Ho Ho Ho",
-  "titleOrig": "Ho Ho Ho",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "泰国",
-  "stars": "🔥",
-  "cover": "https://live.staticflickr.com/3080/3084871433_149bd68281_b.jpg",
-  "coverType": "remote",
-  "credibilityScore": 80,
-  "buzzIndex": 56,
-  "summary": "泰国 Twitter/X 今日热搜：Ho Ho Ho",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "泰国",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=Ho%20Ho%20Ho"
-   },
-   {
-    "type": "openverse",
-    "name": "Openverse 共享图库",
-    "region": "泰国",
-    "credibility": 82,
-    "url": ""
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 2,
-  "imageSource": "Openverse 共享图库",
-  "hasMedia": true,
-  "media": [
-   {
-    "url": "https://live.staticflickr.com/3080/3084871433_149bd68281_b.jpg",
-    "source": "Openverse 共享图库",
-    "caption": ""
-   }
-  ],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=Ho%20Ho%20Ho"
- },
- {
-  "id": "rt-240c1b4e4251",
-  "titleCn": "#ฟรีนเบค",
-  "titleOrig": "#ฟรีนเบค",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "泰国",
-  "stars": "🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 80,
-  "buzzIndex": 52,
-  "summary": "泰国 Twitter/X 今日热搜：#ฟรีนเบค",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "泰国",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=%23%E0%B8%9F%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B9%80%E0%B8%9A%E0%B8%84"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 2,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=%23%E0%B8%9F%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B9%80%E0%B8%9A%E0%B8%84"
+  "primaryUrl": "https://music.apple.com/my/album/underneath-the-tree/1537216364?i=1537216368"
  },
  {
   "id": "rt-0b6755600eab",
@@ -3833,66 +3622,18 @@ window.EVENTS_REALTIME = [
   "primaryUrl": ""
  },
  {
-  "id": "rt-c24681244094",
-  "titleCn": "กกต. ปรับใหม่ รายงานผลผ่านแดชบอร์ด 100% ชวนลุ้นนับคะแนนออนไลน์ เลือกตั้งซ่อมสระแก้ว - มติชนออนไลน์",
-  "titleOrig": "กกต. ปรับใหม่ รายงานผลผ่านแดชบอร์ด 100% ชวนลุ้นนับคะแนนออนไลน์ เลือกตั้งซ่อมสระแก้ว - มติชนออนไลน์",
-  "catCn": "政党选举",
-  "cat": "politics",
-  "country": "泰国",
-  "stars": "🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 88,
-  "buzzIndex": 60,
-  "summary": "泰国政党选举：กกต. ปรับใหม่ รายงานผลผ่านแดชบอร์ด 100% ชวนลุ้นนับคะแนนออนไลน์ เลือกตั้งซ่อมสระแก้ว - มติชนออนไลน์",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "gnews",
-    "name": "Google 新闻",
-    "region": "泰国",
-    "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZbzJ5eWQ5bUw5UGFSZDJ1bTEySDc2V1NzR2c1N1NERWRPU2wyWmJBb1JySnlnWFpoYlZ1UTRqanZ2ZzhlRTZqb1pFeXE5RWF4d0tyN0JDWVZyREZs?oc=5"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "",
-  "risk": "低",
-  "hotDays": 2,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZbzJ5eWQ5bUw5UGFSZDJ1bTEySDc2V1NzR2c1N1NERWRPU2wyWmJBb1JySnlnWFpoYlZ1UTRqanZ2ZzhlRTZqb1pFeXE5RWF4d0tyN0JDWVZyREZs?oc=5"
- },
- {
-  "id": "rt-1b03b911cf81",
-  "titleCn": "Merry Christmas",
-  "titleOrig": "Merry Christmas",
+  "id": "rt-e9f9df9e2cba",
+  "titleCn": "#HappyXMASwithTeeTeePor",
+  "titleOrig": "#HappyXMASwithTeeTeePor",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
   "stars": "🔥🔥🔥🔥🔥",
-  "cover": "https://live.staticflickr.com/7309/11535301765_611e66934d_b.jpg",
+  "cover": "https://live.staticflickr.com/2775/5746989996_f7a48f190b_b.jpg",
   "coverType": "remote",
   "credibilityScore": 80,
   "buzzIndex": 98,
-  "summary": "泰国 Twitter/X 今日热搜：Merry Christmas",
+  "summary": "泰国 Twitter/X 今日热搜：#HappyXMASwithTeeTeePor",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -3902,7 +3643,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=Merry%20Christmas"
+    "url": "https://twitter.com/search?q=%23HappyXMASwithTeeTeePor"
    },
    {
     "type": "openverse",
@@ -3932,28 +3673,28 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://live.staticflickr.com/7309/11535301765_611e66934d_b.jpg",
+    "url": "https://live.staticflickr.com/2775/5746989996_f7a48f190b_b.jpg",
     "source": "Openverse 共享图库",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=Merry%20Christmas"
+  "primaryUrl": "https://twitter.com/search?q=%23HappyXMASwithTeeTeePor"
  },
  {
-  "id": "rt-bbfd4bdce5f2",
-  "titleCn": "#FatfriesNowOpen",
-  "titleOrig": "#FatfriesNowOpen",
+  "id": "rt-b9e5cabdbcdd",
+  "titleCn": "#EsplanadeChristmasXKNPOhAe",
+  "titleOrig": "#EsplanadeChristmasXKNPOhAe",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
   "stars": "🔥🔥🔥🔥🔥",
-  "cover": "https://live.staticflickr.com/2020/2095409903_c1cb3aa3c5.jpg",
+  "cover": "https://live.staticflickr.com/3027/2434172872_8e94824ba3.jpg",
   "coverType": "remote",
   "credibilityScore": 80,
   "buzzIndex": 96,
-  "summary": "泰国 Twitter/X 今日热搜：#FatfriesNowOpen",
+  "summary": "泰国 Twitter/X 今日热搜：#EsplanadeChristmasXKNPOhAe",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -3963,7 +3704,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=%23FatfriesNowOpen"
+    "url": "https://twitter.com/search?q=%23EsplanadeChristmasXKNPOhAe"
    },
    {
     "type": "openverse",
@@ -3993,28 +3734,28 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://live.staticflickr.com/2020/2095409903_c1cb3aa3c5.jpg",
+    "url": "https://live.staticflickr.com/3027/2434172872_8e94824ba3.jpg",
     "source": "Openverse 共享图库",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=%23FatfriesNowOpen"
+  "primaryUrl": "https://twitter.com/search?q=%23EsplanadeChristmasXKNPOhAe"
  },
  {
-  "id": "rt-a7f5647aabf3",
-  "titleCn": "#CTWxTeddyxNongZon",
-  "titleOrig": "#CTWxTeddyxNongZon",
+  "id": "rt-837d832e13b6",
+  "titleCn": "#情人和黑帮EP9",
+  "titleOrig": "#LoversAndGangstersEP9",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
   "stars": "🔥🔥🔥🔥",
-  "cover": "https://upload.wikimedia.org/wikipedia/commons/8/8a/CTB-CTW_Port_of_Hamburg-Waltershof.jpg",
+  "cover": "https://live.staticflickr.com/3506/4080102452_13e985783d_b.jpg",
   "coverType": "remote",
   "credibilityScore": 80,
   "buzzIndex": 94,
-  "summary": "泰国 Twitter/X 今日热搜：#CTWxTeddyxNongZon",
+  "summary": "泰国 Twitter/X 今日热搜：#LoversAndGangstersEP9",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4024,7 +3765,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=%23CTWxTeddyxNongZon"
+    "url": "https://twitter.com/search?q=%23LoversAndGangstersEP9"
    },
    {
     "type": "openverse",
@@ -4054,19 +3795,19 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/CTB-CTW_Port_of_Hamburg-Waltershof.jpg",
+    "url": "https://live.staticflickr.com/3506/4080102452_13e985783d_b.jpg",
     "source": "Openverse 共享图库",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=%23CTWxTeddyxNongZon"
+  "primaryUrl": "https://twitter.com/search?q=%23LoversAndGangstersEP9"
  },
  {
-  "id": "rt-4a7b53b5e2d3",
-  "titleCn": "#Xmas2026xFreenBecky",
-  "titleOrig": "#Xmas2026xFreenBecky",
+  "id": "rt-b885fbff56a2",
+  "titleCn": "FORCEBOOK 创建 EP9",
+  "titleOrig": "FORCEBOOK LAG EP9",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
@@ -4075,7 +3816,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 92,
-  "summary": "泰国 Twitter/X 今日热搜：#Xmas2026xFreenBecky",
+  "summary": "泰国 Twitter/X 今日热搜：FORCEBOOK LAG EP9",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4085,7 +3826,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=%23Xmas2026xFreenBecky"
+    "url": "https://twitter.com/search?q=FORCEBOOK%20LAG%20EP9"
    }
   ],
   "sourceBreadth": {
@@ -4109,12 +3850,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=%23Xmas2026xFreenBecky"
+  "primaryUrl": "https://twitter.com/search?q=FORCEBOOK%20LAG%20EP9"
  },
  {
-  "id": "rt-8f578b242845",
-  "titleCn": "XMAS SECRET X ZEENUNEW",
-  "titleOrig": "XMAS SECRET X ZEENUNEW",
+  "id": "rt-9105fb270b46",
+  "titleCn": "#8per7ByFirstOne",
+  "titleOrig": "#8per7ByFirstOne",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
@@ -4123,7 +3864,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 90,
-  "summary": "泰国 Twitter/X 今日热搜：XMAS SECRET X ZEENUNEW",
+  "summary": "泰国 Twitter/X 今日热搜：#8per7ByFirstOne",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4133,7 +3874,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=XMAS%20SECRET%20X%20ZEENUNEW"
+    "url": "https://twitter.com/search?q=%238per7ByFirstOne"
    }
   ],
   "sourceBreadth": {
@@ -4157,12 +3898,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=XMAS%20SECRET%20X%20ZEENUNEW"
+  "primaryUrl": "https://twitter.com/search?q=%238per7ByFirstOne"
  },
  {
-  "id": "rt-1a6e403a76c6",
-  "titleCn": "JUNE NNR IM SO LUCKY",
-  "titleOrig": "JUNE NNR IM SO LUCKY",
+  "id": "rt-e0a624a04ffb",
+  "titleCn": "#AIOnlineDealxNuNew",
+  "titleOrig": "#AISOnlineDealxNuNew",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
@@ -4170,8 +3911,8 @@ window.EVENTS_REALTIME = [
   "cover": "",
   "coverType": "placeholder",
   "credibilityScore": 80,
-  "buzzIndex": 86,
-  "summary": "泰国 Twitter/X 今日热搜：JUNE NNR IM SO LUCKY",
+  "buzzIndex": 88,
+  "summary": "泰国 Twitter/X 今日热搜：#AISOnlineDealxNuNew",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4181,7 +3922,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=JUNE%20NNR%20IM%20SO%20LUCKY"
+    "url": "https://twitter.com/search?q=%23AISOnlineDealxNuNew"
    }
   ],
   "sourceBreadth": {
@@ -4199,27 +3940,27 @@ window.EVENTS_REALTIME = [
   ],
   "printType": "文字款",
   "risk": "低",
-  "hotDays": 7,
+  "hotDays": 14,
   "imageSource": "分类占位图（无自然配图）",
   "hasMedia": false,
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=JUNE%20NNR%20IM%20SO%20LUCKY"
+  "primaryUrl": "https://twitter.com/search?q=%23AISOnlineDealxNuNew"
  },
  {
-  "id": "rt-bd85fc1a95a1",
-  "titleCn": "CTW Mascot Countdown Club",
-  "titleOrig": "CTW Mascot Countdown Club",
+  "id": "rt-9fa60c0bd711",
+  "titleCn": "EST 1ST 主持人现场直播",
+  "titleOrig": "EST 1ST PRESENTER LIVE",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
   "stars": "🔥🔥🔥",
-  "cover": "https://upload.wikimedia.org/wikipedia/commons/8/8a/CTB-CTW_Port_of_Hamburg-Waltershof.jpg",
+  "cover": "https://live.staticflickr.com/3012/3042789836_f6118432fc.jpg",
   "coverType": "remote",
   "credibilityScore": 80,
-  "buzzIndex": 84,
-  "summary": "泰国 Twitter/X 今日热搜：CTW Mascot Countdown Club",
+  "buzzIndex": 86,
+  "summary": "泰国 Twitter/X 今日热搜：EST 1ST PRESENTER LIVE",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4229,11 +3970,11 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=CTW%20Mascot%20Countdown%20Club"
+    "url": "https://twitter.com/search?q=EST%201ST%20PRESENTER%20LIVE"
    },
    {
     "type": "openverse",
-    "name": "Openverse 共享图库",
+    "name": "Openverse(IVE)",
     "region": "泰国",
     "credibility": 82,
     "url": ""
@@ -4255,23 +3996,84 @@ window.EVENTS_REALTIME = [
   "printType": "文字款",
   "risk": "低",
   "hotDays": 7,
-  "imageSource": "Openverse 共享图库",
+  "imageSource": "Openverse(IVE)",
   "hasMedia": true,
   "media": [
    {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/CTB-CTW_Port_of_Hamburg-Waltershof.jpg",
-    "source": "Openverse 共享图库",
+    "url": "https://live.staticflickr.com/3012/3042789836_f6118432fc.jpg",
+    "source": "Openverse(IVE)",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=CTW%20Mascot%20Countdown%20Club"
+  "primaryUrl": "https://twitter.com/search?q=EST%201ST%20PRESENTER%20LIVE"
  },
  {
-  "id": "rt-f1ef96337c4e",
-  "titleCn": "#SFxJimmySeaAvocean",
-  "titleOrig": "#SFxJimmySeaAvocean",
+  "id": "rt-7fd19ff09e20",
+  "titleCn": "AIS 与 NUNEW 一起生活",
+  "titleOrig": "AIS LIVE WITH NUNEW",
+  "catCn": "平台热搜",
+  "cat": "platform_search",
+  "country": "泰国",
+  "stars": "🔥🔥🔥",
+  "cover": "https://live.staticflickr.com/3012/3042789836_f6118432fc.jpg",
+  "coverType": "remote",
+  "credibilityScore": 80,
+  "buzzIndex": 84,
+  "summary": "泰国 Twitter/X 今日热搜：AIS LIVE WITH NUNEW",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "trends24",
+    "name": "Twitter/X 热搜榜",
+    "region": "泰国",
+    "credibility": 80,
+    "url": "https://twitter.com/search?q=AIS%20LIVE%20WITH%20NUNEW"
+   },
+   {
+    "type": "openverse",
+    "name": "Openverse(IVE)",
+    "region": "泰国",
+    "credibility": 82,
+    "url": ""
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": true
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 7,
+  "imageSource": "Openverse(IVE)",
+  "hasMedia": true,
+  "media": [
+   {
+    "url": "https://live.staticflickr.com/3012/3042789836_f6118432fc.jpg",
+    "source": "Openverse(IVE)",
+    "caption": ""
+   }
+  ],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://twitter.com/search?q=AIS%20LIVE%20WITH%20NUNEW"
+ },
+ {
+  "id": "rt-f755d8b28a80",
+  "titleCn": "与科普特银行站在一起",
+  "titleOrig": "STAND WITH COPTERBANK",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
@@ -4280,7 +4082,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 82,
-  "summary": "泰国 Twitter/X 今日热搜：#SFxJimmySeaAvocean",
+  "summary": "泰国 Twitter/X 今日热搜：STAND WITH COPTERBANK",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4290,7 +4092,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=%23SFxJimmySeaAvocean"
+    "url": "https://twitter.com/search?q=STAND%20WITH%20COPTERBANK"
    }
   ],
   "sourceBreadth": {
@@ -4314,12 +4116,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=%23SFxJimmySeaAvocean"
+  "primaryUrl": "https://twitter.com/search?q=STAND%20WITH%20COPTERBANK"
  },
  {
-  "id": "rt-d7c7614f0864",
-  "titleCn": "HUG NONGZON AT CENTRAL",
-  "titleOrig": "HUG NONGZON AT CENTRAL",
+  "id": "rt-fdd8a470b7dd",
+  "titleCn": "温馨圣诞",
+  "titleOrig": "TWNPICH COZY XMAS",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
@@ -4328,7 +4130,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 80,
-  "summary": "泰国 Twitter/X 今日热搜：HUG NONGZON AT CENTRAL",
+  "summary": "泰国 Twitter/X 今日热搜：TWNPICH COZY XMAS",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4338,7 +4140,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=HUG%20NONGZON%20AT%20CENTRAL"
+    "url": "https://twitter.com/search?q=TWNPICH%20COZY%20XMAS"
    }
   ],
   "sourceBreadth": {
@@ -4362,12 +4164,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=HUG%20NONGZON%20AT%20CENTRAL"
+  "primaryUrl": "https://twitter.com/search?q=TWNPICH%20COZY%20XMAS"
  },
  {
-  "id": "rt-ea2b7483fb90",
-  "titleCn": "JSCEAN FAM DOOMSDAY",
-  "titleOrig": "JSCEAN FAM DOOMSDAY",
+  "id": "rt-ea77576fcf17",
+  "titleCn": "tlefirstone x 哈达拉博",
+  "titleOrig": "tlefirstone x hada labo",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
@@ -4376,6 +4178,198 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 78,
+  "summary": "泰国 Twitter/X 今日热搜：tlefirstone x hada labo",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "trends24",
+    "name": "Twitter/X 热搜榜",
+    "region": "泰国",
+    "credibility": 80,
+    "url": "https://twitter.com/search?q=tlefirstone%20x%20hada%20labo"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": true
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 5,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://twitter.com/search?q=tlefirstone%20x%20hada%20labo"
+ },
+ {
+  "id": "rt-a3759eaa1467",
+  "titleCn": "FORCEBOOK MAFOX BONCHON 圣诞节",
+  "titleOrig": "FORCEBOOK MAFOX BONCHON XMAS",
+  "catCn": "平台热搜",
+  "cat": "platform_search",
+  "country": "泰国",
+  "stars": "🔥🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 80,
+  "buzzIndex": 76,
+  "summary": "泰国 Twitter/X 今日热搜：FORCEBOOK MAFOX BONCHON XMAS",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "trends24",
+    "name": "Twitter/X 热搜榜",
+    "region": "泰国",
+    "credibility": 80,
+    "url": "https://twitter.com/search?q=FORCEBOOK%20MAFOX%20BONCHON%20XMAS"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": true
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 5,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://twitter.com/search?q=FORCEBOOK%20MAFOX%20BONCHON%20XMAS"
+ },
+ {
+  "id": "rt-b377862d3474",
+  "titleCn": "海洋圣诞魔法",
+  "titleOrig": "XMAS MAGIC WITH SEA",
+  "catCn": "平台热搜",
+  "cat": "platform_search",
+  "country": "泰国",
+  "stars": "🔥🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 80,
+  "buzzIndex": 74,
+  "summary": "泰国 Twitter/X 今日热搜：XMAS MAGIC WITH SEA",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "trends24",
+    "name": "Twitter/X 热搜榜",
+    "region": "泰国",
+    "credibility": 80,
+    "url": "https://twitter.com/search?q=XMAS%20MAGIC%20WITH%20SEA"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": true
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 5,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://twitter.com/search?q=XMAS%20MAGIC%20WITH%20SEA"
+ },
+ {
+  "id": "rt-1ad1c6881fee",
+  "titleCn": "NKO X MAS 特别节目",
+  "titleOrig": "NKO X MAS SPECIAL",
+  "catCn": "平台热搜",
+  "cat": "platform_search",
+  "country": "泰国",
+  "stars": "🔥🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 80,
+  "buzzIndex": 72,
+  "summary": "泰国 Twitter/X 今日热搜：NKO X MAS SPECIAL",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "trends24",
+    "name": "Twitter/X 热搜榜",
+    "region": "泰国",
+    "credibility": 80,
+    "url": "https://twitter.com/search?q=NKO%20X%20MAS%20SPECIAL"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": true
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 5,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://twitter.com/search?q=NKO%20X%20MAS%20SPECIAL"
+ },
+ {
+  "id": "rt-ea2b7483fb90",
+  "titleCn": "JSCEAN FAM 末日",
+  "titleOrig": "JSCEAN FAM DOOMSDAY",
+  "catCn": "平台热搜",
+  "cat": "platform_search",
+  "country": "泰国",
+  "stars": "🔥🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 80,
+  "buzzIndex": 70,
   "summary": "泰国 Twitter/X 今日热搜：JSCEAN FAM DOOMSDAY",
   "tags": [],
   "timeRel": "",
@@ -4404,7 +4398,7 @@ window.EVENTS_REALTIME = [
   ],
   "printType": "文字款",
   "risk": "低",
-  "hotDays": 5,
+  "hotDays": 3,
   "imageSource": "分类占位图（无自然配图）",
   "hasMedia": false,
   "media": [],
@@ -4413,201 +4407,9 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://twitter.com/search?q=JSCEAN%20FAM%20DOOMSDAY"
  },
  {
-  "id": "rt-102c18697208",
-  "titleCn": "Merry X&#39;mas",
-  "titleOrig": "Merry X&#39;mas",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "泰国",
-  "stars": "🔥🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 80,
-  "buzzIndex": 76,
-  "summary": "泰国 Twitter/X 今日热搜：Merry X&#39;mas",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "泰国",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=Merry%20X&#39;mas"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 5,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=Merry%20X&#39;mas"
- },
- {
-  "id": "rt-aaf9835b1182",
-  "titleCn": "APASRA ALDO ICONSIAM",
-  "titleOrig": "APASRA ALDO ICONSIAM",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "泰国",
-  "stars": "🔥🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 80,
-  "buzzIndex": 74,
-  "summary": "泰国 Twitter/X 今日热搜：APASRA ALDO ICONSIAM",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "泰国",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=APASRA%20ALDO%20ICONSIAM"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 5,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=APASRA%20ALDO%20ICONSIAM"
- },
- {
-  "id": "rt-0de029bb223c",
-  "titleCn": "TLE WIN W3 TPOP",
-  "titleOrig": "TLE WIN W3 TPOP",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "泰国",
-  "stars": "🔥🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 80,
-  "buzzIndex": 72,
-  "summary": "泰国 Twitter/X 今日热搜：TLE WIN W3 TPOP",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "泰国",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=TLE%20WIN%20W3%20TPOP"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 5,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=TLE%20WIN%20W3%20TPOP"
- },
- {
-  "id": "rt-203512e6c085",
-  "titleCn": "TESHOWPING XMAS 1Y1M",
-  "titleOrig": "TESHOWPING XMAS 1Y1M",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "泰国",
-  "stars": "🔥🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 80,
-  "buzzIndex": 70,
-  "summary": "泰国 Twitter/X 今日热搜：TESHOWPING XMAS 1Y1M",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "泰国",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=TESHOWPING%20XMAS%201Y1M"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 3,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=TESHOWPING%20XMAS%201Y1M"
- },
- {
-  "id": "rt-74d8902b654c",
-  "titleCn": "HAPPY BIRTHDAY BIBLE",
-  "titleOrig": "HAPPY BIRTHDAY BIBLE",
+  "id": "rt-7a234ae002e6",
+  "titleCn": "圣诞节与 T 恤",
+  "titleOrig": "Christmas With Tee",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
@@ -4616,7 +4418,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 68,
-  "summary": "泰国 Twitter/X 今日热搜：HAPPY BIRTHDAY BIBLE",
+  "summary": "泰国 Twitter/X 今日热搜：Christmas With Tee",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4626,7 +4428,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=HAPPY%20BIRTHDAY%20BIBLE"
+    "url": "https://twitter.com/search?q=Christmas%20With%20Tee"
    }
   ],
   "sourceBreadth": {
@@ -4650,12 +4452,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=HAPPY%20BIRTHDAY%20BIBLE"
+  "primaryUrl": "https://twitter.com/search?q=Christmas%20With%20Tee"
  },
  {
-  "id": "rt-09095512bcc9",
-  "titleCn": "FIRST XMAS WiTH HEARTFAM",
-  "titleOrig": "FIRST XMAS WiTH HEARTFAM",
+  "id": "rt-fe39b5042422",
+  "titleCn": "伟大的光明滞后EP9",
+  "titleOrig": "GREATBRIGHT LAG EP9",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
@@ -4664,7 +4466,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 66,
-  "summary": "泰国 Twitter/X 今日热搜：FIRST XMAS WiTH HEARTFAM",
+  "summary": "泰国 Twitter/X 今日热搜：GREATBRIGHT LAG EP9",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4674,7 +4476,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=FIRST%20XMAS%20WiTH%20HEARTFAM"
+    "url": "https://twitter.com/search?q=GREATBRIGHT%20LAG%20EP9"
    }
   ],
   "sourceBreadth": {
@@ -4698,12 +4500,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=FIRST%20XMAS%20WiTH%20HEARTFAM"
+  "primaryUrl": "https://twitter.com/search?q=GREATBRIGHT%20LAG%20EP9"
  },
  {
-  "id": "rt-29a8d576d90f",
-  "titleCn": "PEARLPEAK PEOPLE XMAS 2026",
-  "titleOrig": "PEARLPEAK PEOPLE XMAS 2026",
+  "id": "rt-1aa632775c8e",
+  "titleCn": "与 POR 一起珍惜时光",
+  "titleOrig": "TREASURE MOMENT WITH POR",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
@@ -4712,7 +4514,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 64,
-  "summary": "泰国 Twitter/X 今日热搜：PEARLPEAK PEOPLE XMAS 2026",
+  "summary": "泰国 Twitter/X 今日热搜：TREASURE MOMENT WITH POR",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4722,7 +4524,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=PEARLPEAK%20PEOPLE%20XMAS%202026"
+    "url": "https://twitter.com/search?q=TREASURE%20MOMENT%20WITH%20POR"
    }
   ],
   "sourceBreadth": {
@@ -4746,12 +4548,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=PEARLPEAK%20PEOPLE%20XMAS%202026"
+  "primaryUrl": "https://twitter.com/search?q=TREASURE%20MOMENT%20WITH%20POR"
  },
  {
-  "id": "rt-c5805dc5806e",
-  "titleCn": "MUVMUV 1ST SINGLE 1M",
-  "titleOrig": "MUVMUV 1ST SINGLE 1M",
+  "id": "rt-2be5ab90ac1d",
+  "titleCn": "JUMMO BEAUTRIUM 新分店",
+  "titleOrig": "JUMMO BEAUTRIUM NEW BRANCH",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
@@ -4760,7 +4562,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 62,
-  "summary": "泰国 Twitter/X 今日热搜：MUVMUV 1ST SINGLE 1M",
+  "summary": "泰国 Twitter/X 今日热搜：JUMMO BEAUTRIUM NEW BRANCH",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4770,7 +4572,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=MUVMUV%201ST%20SINGLE%201M"
+    "url": "https://twitter.com/search?q=JUMMO%20BEAUTRIUM%20NEW%20BRANCH"
    }
   ],
   "sourceBreadth": {
@@ -4794,12 +4596,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=MUVMUV%201ST%20SINGLE%201M"
+  "primaryUrl": "https://twitter.com/search?q=JUMMO%20BEAUTRIUM%20NEW%20BRANCH"
  },
  {
-  "id": "rt-63ef8e8182ff",
-  "titleCn": "ENGFA HAPPINESS SEASON25",
-  "titleOrig": "ENGFA HAPPINESS SEASON25",
+  "id": "rt-845bc2b4d513",
+  "titleCn": "聆听派对",
+  "titleOrig": "Listening Party",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
@@ -4808,7 +4610,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 60,
-  "summary": "泰国 Twitter/X 今日热搜：ENGFA HAPPINESS SEASON25",
+  "summary": "泰国 Twitter/X 今日热搜：Listening Party",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4818,7 +4620,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=ENGFA%20HAPPINESS%20SEASON25"
+    "url": "https://twitter.com/search?q=Listening%20Party"
    }
   ],
   "sourceBreadth": {
@@ -4842,12 +4644,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=ENGFA%20HAPPINESS%20SEASON25"
+  "primaryUrl": "https://twitter.com/search?q=Listening%20Party"
  },
  {
-  "id": "rt-f9ee06b1fe2c",
-  "titleCn": "RADIANT WISHES CHARLOTTE25",
-  "titleOrig": "RADIANT WISHES CHARLOTTE25",
+  "id": "rt-fe6ea5fa0a64",
+  "titleCn": "GINJAY BLISS 新闻发布会",
+  "titleOrig": "GINJAY BLISS PRESS TOUR",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
@@ -4856,7 +4658,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 58,
-  "summary": "泰国 Twitter/X 今日热搜：RADIANT WISHES CHARLOTTE25",
+  "summary": "泰国 Twitter/X 今日热搜：GINJAY BLISS PRESS TOUR",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4866,7 +4668,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=RADIANT%20WISHES%20CHARLOTTE25"
+    "url": "https://twitter.com/search?q=GINJAY%20BLISS%20PRESS%20TOUR"
    }
   ],
   "sourceBreadth": {
@@ -4890,12 +4692,60 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=RADIANT%20WISHES%20CHARLOTTE25"
+  "primaryUrl": "https://twitter.com/search?q=GINJAY%20BLISS%20PRESS%20TOUR"
  },
  {
-  "id": "rt-f4ccc4182c15",
-  "titleCn": "GINJAY AT EFM",
-  "titleOrig": "GINJAY AT EFM",
+  "id": "rt-909cb72a6058",
+  "titleCn": "Impact 先生 FANBOY 音乐会",
+  "titleOrig": "MR FANBOY CONCERT AT IMPACT",
+  "catCn": "平台热搜",
+  "cat": "platform_search",
+  "country": "泰国",
+  "stars": "🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 80,
+  "buzzIndex": 56,
+  "summary": "泰国 Twitter/X 今日热搜：MR FANBOY CONCERT AT IMPACT",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "trends24",
+    "name": "Twitter/X 热搜榜",
+    "region": "泰国",
+    "credibility": 80,
+    "url": "https://twitter.com/search?q=MR%20FANBOY%20CONCERT%20AT%20IMPACT"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": true
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 2,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://twitter.com/search?q=MR%20FANBOY%20CONCERT%20AT%20IMPACT"
+ },
+ {
+  "id": "rt-dbbaa3685b40",
+  "titleCn": "CTW 吉祥物倒计时俱乐部",
+  "titleOrig": "CTW MASCOT COUNTDOWN CLUB",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
@@ -4904,7 +4754,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 54,
-  "summary": "泰国 Twitter/X 今日热搜：GINJAY AT EFM",
+  "summary": "泰国 Twitter/X 今日热搜：CTW MASCOT COUNTDOWN CLUB",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4914,7 +4764,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=GINJAY%20AT%20EFM"
+    "url": "https://twitter.com/search?q=CTW%20MASCOT%20COUNTDOWN%20CLUB"
    }
   ],
   "sourceBreadth": {
@@ -4938,12 +4788,60 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=GINJAY%20AT%20EFM"
+  "primaryUrl": "https://twitter.com/search?q=CTW%20MASCOT%20COUNTDOWN%20CLUB"
  },
  {
-  "id": "rt-3a78807e23db",
-  "titleCn": "#D7xNamping",
-  "titleOrig": "#D7xNamping",
+  "id": "rt-1a6e403a76c6",
+  "titleCn": "六月 NNR 我很幸运",
+  "titleOrig": "JUNE NNR IM SO LUCKY",
+  "catCn": "平台热搜",
+  "cat": "platform_search",
+  "country": "泰国",
+  "stars": "🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 80,
+  "buzzIndex": 52,
+  "summary": "泰国 Twitter/X 今日热搜：JUNE NNR IM SO LUCKY",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "trends24",
+    "name": "Twitter/X 热搜榜",
+    "region": "泰国",
+    "credibility": 80,
+    "url": "https://twitter.com/search?q=JUNE%20NNR%20IM%20SO%20LUCKY"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": true
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 2,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://twitter.com/search?q=JUNE%20NNR%20IM%20SO%20LUCKY"
+ },
+ {
+  "id": "rt-3baaa2271c8a",
+  "titleCn": "OFFGUNBABII 世界末日",
+  "titleOrig": "OFFGUNBABII DOOMSDAY",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "泰国",
@@ -4952,7 +4850,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 50,
-  "summary": "泰国 Twitter/X 今日热搜：#D7xNamping",
+  "summary": "泰国 Twitter/X 今日热搜：OFFGUNBABII DOOMSDAY",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -4962,7 +4860,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "泰国",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=%23D7xNamping"
+    "url": "https://twitter.com/search?q=OFFGUNBABII%20DOOMSDAY"
    }
   ],
   "sourceBreadth": {
@@ -4986,11 +4884,11 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=%23D7xNamping"
+  "primaryUrl": "https://twitter.com/search?q=OFFGUNBABII%20DOOMSDAY"
  },
  {
   "id": "rt-e100c8a30478",
-  "titleCn": "Christmas",
+  "titleCn": "圣诞节",
   "titleOrig": "Christmas",
   "catCn": "平台热搜",
   "cat": "platform_search",
@@ -5037,9 +4935,9 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://twitter.com/search?q=Christmas"
  },
  {
-  "id": "rt-312874994bae",
-  "titleCn": "Merry Xmas",
-  "titleOrig": "Merry Xmas",
+  "id": "rt-0bc0b2c67be6",
+  "titleCn": "希尼",
+  "titleOrig": "SHINee",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "马来西亚",
@@ -5048,6 +4946,54 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 96,
+  "summary": "马来西亚 Twitter/X 今日热搜：SHINee",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "trends24",
+    "name": "Twitter/X 热搜榜",
+    "region": "马来西亚",
+    "credibility": 80,
+    "url": "https://twitter.com/search?q=SHINee"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": true
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 14,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://twitter.com/search?q=SHINee"
+ },
+ {
+  "id": "rt-312874994bae",
+  "titleCn": "圣诞快乐",
+  "titleOrig": "Merry Xmas",
+  "catCn": "平台热搜",
+  "cat": "platform_search",
+  "country": "马来西亚",
+  "stars": "🔥🔥🔥🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 80,
+  "buzzIndex": 94,
   "summary": "马来西亚 Twitter/X 今日热搜：Merry Xmas",
   "tags": [],
   "timeRel": "",
@@ -5086,7 +5032,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-87a29562ac98",
-  "titleCn": "Lila",
+  "titleCn": "莉拉",
   "titleOrig": "Lila",
   "catCn": "平台热搜",
   "cat": "platform_search",
@@ -5095,7 +5041,7 @@ window.EVENTS_REALTIME = [
   "cover": "",
   "coverType": "placeholder",
   "credibilityScore": 80,
-  "buzzIndex": 94,
+  "buzzIndex": 92,
   "summary": "马来西亚 Twitter/X 今日热搜：Lila",
   "tags": [],
   "timeRel": "",
@@ -5133,57 +5079,9 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://twitter.com/search?q=Lila"
  },
  {
-  "id": "rt-7d98ff1ce0a0",
-  "titleCn": "Happy Holidays",
-  "titleOrig": "Happy Holidays",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "马来西亚",
-  "stars": "🔥🔥🔥🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 80,
-  "buzzIndex": 92,
-  "summary": "马来西亚 Twitter/X 今日热搜：Happy Holidays",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "马来西亚",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=Happy%20Holidays"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 14,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=Happy%20Holidays"
- },
- {
-  "id": "rt-5d74e8a1e9dd",
-  "titleCn": "#BOYNEXTDOOR",
-  "titleOrig": "#BOYNEXTDOOR",
+  "id": "rt-549aec366428",
+  "titleCn": "#4U2xESTLiveDay1",
+  "titleOrig": "#4U2xESTLiveDay1",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "马来西亚",
@@ -5192,7 +5090,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 90,
-  "summary": "马来西亚 Twitter/X 今日热搜：#BOYNEXTDOOR",
+  "summary": "马来西亚 Twitter/X 今日热搜：#4U2xESTLiveDay1",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -5202,7 +5100,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "马来西亚",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=%23BOYNEXTDOOR"
+    "url": "https://twitter.com/search?q=%234U2xESTLiveDay1"
    }
   ],
   "sourceBreadth": {
@@ -5226,12 +5124,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=%23BOYNEXTDOOR"
+  "primaryUrl": "https://twitter.com/search?q=%234U2xESTLiveDay1"
  },
  {
-  "id": "rt-85e366c23eae",
-  "titleCn": "#3rdAnniversaryWishes",
-  "titleOrig": "#3rdAnniversaryWishes",
+  "id": "rt-4b5a2c3a994c",
+  "titleCn": "圣诞老人",
+  "titleOrig": "Santa",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "马来西亚",
@@ -5240,7 +5138,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 88,
-  "summary": "马来西亚 Twitter/X 今日热搜：#3rdAnniversaryWishes",
+  "summary": "马来西亚 Twitter/X 今日热搜：Santa",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -5250,7 +5148,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "马来西亚",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=%233rdAnniversaryWishes"
+    "url": "https://twitter.com/search?q=Santa"
    }
   ],
   "sourceBreadth": {
@@ -5274,116 +5172,7 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=%233rdAnniversaryWishes"
- },
- {
-  "id": "rt-928d22dda44d",
-  "titleCn": "#MyOneDoor",
-  "titleOrig": "#MyOneDoor",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "马来西亚",
-  "stars": "🔥🔥🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 80,
-  "buzzIndex": 86,
-  "summary": "马来西亚 Twitter/X 今日热搜：#MyOneDoor",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "马来西亚",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=%23MyOneDoor"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 7,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=%23MyOneDoor"
- },
- {
-  "id": "rt-9a7cccd9d1c6",
-  "titleCn": "#btsbestband",
-  "titleOrig": "#btsbestband",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "马来西亚",
-  "stars": "🔥🔥🔥",
-  "cover": "https://upload.wikimedia.org/wikipedia/commons/7/75/BTS_for_Dispatch_2017.jpg",
-  "coverType": "remote",
-  "credibilityScore": 80,
-  "buzzIndex": 84,
-  "summary": "马来西亚 Twitter/X 今日热搜：#btsbestband",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "马来西亚",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=%23btsbestband"
-   },
-   {
-    "type": "fallback",
-    "name": "备用图(BTS)",
-    "region": "马来西亚",
-    "credibility": 82,
-    "url": ""
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 7,
-  "imageSource": "备用图(BTS)",
-  "hasMedia": true,
-  "media": [
-   {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/BTS_for_Dispatch_2017.jpg",
-    "source": "备用图(BTS)",
-    "caption": ""
-   }
-  ],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=%23btsbestband"
+  "primaryUrl": "https://twitter.com/search?q=Santa"
  },
  {
   "id": "rt-bfa0ec17d012",
@@ -5396,7 +5185,7 @@ window.EVENTS_REALTIME = [
   "cover": "",
   "coverType": "placeholder",
   "credibilityScore": 80,
-  "buzzIndex": 82,
+  "buzzIndex": 84,
   "summary": "马来西亚 Twitter/X 今日热搜：#BNDinKL",
   "tags": [],
   "timeRel": "",
@@ -5434,9 +5223,9 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://twitter.com/search?q=%23BNDinKL"
  },
  {
-  "id": "rt-4b5a2c3a994c",
-  "titleCn": "Santa",
-  "titleOrig": "Santa",
+  "id": "rt-7d98ff1ce0a0",
+  "titleCn": "节日快乐",
+  "titleOrig": "Happy Holidays",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "马来西亚",
@@ -5444,8 +5233,8 @@ window.EVENTS_REALTIME = [
   "cover": "",
   "coverType": "placeholder",
   "credibilityScore": 80,
-  "buzzIndex": 80,
-  "summary": "马来西亚 Twitter/X 今日热搜：Santa",
+  "buzzIndex": 82,
+  "summary": "马来西亚 Twitter/X 今日热搜：Happy Holidays",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -5455,7 +5244,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "马来西亚",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=Santa"
+    "url": "https://twitter.com/search?q=Happy%20Holidays"
    }
   ],
   "sourceBreadth": {
@@ -5479,12 +5268,60 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=Santa"
+  "primaryUrl": "https://twitter.com/search?q=Happy%20Holidays"
  },
  {
-  "id": "rt-0cfe1dedcd4c",
-  "titleCn": "Clara",
-  "titleOrig": "Clara",
+  "id": "rt-5d74e8a1e9dd",
+  "titleCn": "#隔壁男孩",
+  "titleOrig": "#BOYNEXTDOOR",
+  "catCn": "平台热搜",
+  "cat": "platform_search",
+  "country": "马来西亚",
+  "stars": "🔥🔥🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 80,
+  "buzzIndex": 80,
+  "summary": "马来西亚 Twitter/X 今日热搜：#BOYNEXTDOOR",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "trends24",
+    "name": "Twitter/X 热搜榜",
+    "region": "马来西亚",
+    "credibility": 80,
+    "url": "https://twitter.com/search?q=%23BOYNEXTDOOR"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": true
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 7,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://twitter.com/search?q=%23BOYNEXTDOOR"
+ },
+ {
+  "id": "rt-4a7b53b5e2d3",
+  "titleCn": "#Xmas2026xFreenBecky",
+  "titleOrig": "#Xmas2026xFreenBecky",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "马来西亚",
@@ -5493,6 +5330,102 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 78,
+  "summary": "马来西亚 Twitter/X 今日热搜：#Xmas2026xFreenBecky",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "trends24",
+    "name": "Twitter/X 热搜榜",
+    "region": "马来西亚",
+    "credibility": 80,
+    "url": "https://twitter.com/search?q=%23Xmas2026xFreenBecky"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": true
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 5,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://twitter.com/search?q=%23Xmas2026xFreenBecky"
+ },
+ {
+  "id": "rt-80c3423a4d3a",
+  "titleCn": "#KeepShiningCopterbank",
+  "titleOrig": "#KeepShiningCopterbank",
+  "catCn": "平台热搜",
+  "cat": "platform_search",
+  "country": "马来西亚",
+  "stars": "🔥🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 80,
+  "buzzIndex": 76,
+  "summary": "马来西亚 Twitter/X 今日热搜：#KeepShiningCopterbank",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "trends24",
+    "name": "Twitter/X 热搜榜",
+    "region": "马来西亚",
+    "credibility": 80,
+    "url": "https://twitter.com/search?q=%23KeepShiningCopterbank"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": true
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 5,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://twitter.com/search?q=%23KeepShiningCopterbank"
+ },
+ {
+  "id": "rt-0cfe1dedcd4c",
+  "titleCn": "克拉拉",
+  "titleOrig": "Clara",
+  "catCn": "平台热搜",
+  "cat": "platform_search",
+  "country": "马来西亚",
+  "stars": "🔥🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 80,
+  "buzzIndex": 74,
   "summary": "马来西亚 Twitter/X 今日热搜：Clara",
   "tags": [],
   "timeRel": "",
@@ -5530,8 +5463,104 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://twitter.com/search?q=Clara"
  },
  {
+  "id": "rt-8880bde1223a",
+  "titleCn": "马茨",
+  "titleOrig": "MATZ",
+  "catCn": "平台热搜",
+  "cat": "platform_search",
+  "country": "马来西亚",
+  "stars": "🔥🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 80,
+  "buzzIndex": 72,
+  "summary": "马来西亚 Twitter/X 今日热搜：MATZ",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "trends24",
+    "name": "Twitter/X 热搜榜",
+    "region": "马来西亚",
+    "credibility": 80,
+    "url": "https://twitter.com/search?q=MATZ"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": true
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 5,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://twitter.com/search?q=MATZ"
+ },
+ {
+  "id": "rt-40318f76a60c",
+  "titleCn": "恩静",
+  "titleOrig": "eunjung",
+  "catCn": "平台热搜",
+  "cat": "platform_search",
+  "country": "马来西亚",
+  "stars": "🔥🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 80,
+  "buzzIndex": 70,
+  "summary": "马来西亚 Twitter/X 今日热搜：eunjung",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "trends24",
+    "name": "Twitter/X 热搜榜",
+    "region": "马来西亚",
+    "credibility": 80,
+    "url": "https://twitter.com/search?q=eunjung"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": true
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 3,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://twitter.com/search?q=eunjung"
+ },
+ {
   "id": "rt-5f071d600721",
-  "titleCn": "Sabah",
+  "titleCn": "沙巴",
   "titleOrig": "Sabah",
   "catCn": "平台热搜",
   "cat": "platform_search",
@@ -5540,7 +5569,7 @@ window.EVENTS_REALTIME = [
   "cover": "",
   "coverType": "placeholder",
   "credibilityScore": 80,
-  "buzzIndex": 76,
+  "buzzIndex": 66,
   "summary": "马来西亚 Twitter/X 今日热搜：Sabah",
   "tags": [],
   "timeRel": "",
@@ -5569,7 +5598,7 @@ window.EVENTS_REALTIME = [
   ],
   "printType": "文字款",
   "risk": "低",
-  "hotDays": 5,
+  "hotDays": 3,
   "imageSource": "分类占位图（无自然配图）",
   "hasMedia": false,
   "media": [],
@@ -5578,9 +5607,9 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://twitter.com/search?q=Sabah"
  },
  {
-  "id": "rt-02583b7b987b",
-  "titleCn": "DEXX 4TH SINGLE EX",
-  "titleOrig": "DEXX 4TH SINGLE EX",
+  "id": "rt-a57709192a4a",
+  "titleCn": "哈利·波特",
+  "titleOrig": "Harry Potter",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "马来西亚",
@@ -5588,8 +5617,8 @@ window.EVENTS_REALTIME = [
   "cover": "",
   "coverType": "placeholder",
   "credibilityScore": 80,
-  "buzzIndex": 74,
-  "summary": "马来西亚 Twitter/X 今日热搜：DEXX 4TH SINGLE EX",
+  "buzzIndex": 64,
+  "summary": "马来西亚 Twitter/X 今日热搜：Harry Potter",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -5599,7 +5628,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "马来西亚",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=DEXX%204TH%20SINGLE%20EX"
+    "url": "https://twitter.com/search?q=Harry%20Potter"
    }
   ],
   "sourceBreadth": {
@@ -5617,65 +5646,17 @@ window.EVENTS_REALTIME = [
   ],
   "printType": "文字款",
   "risk": "低",
-  "hotDays": 5,
+  "hotDays": 3,
   "imageSource": "分类占位图（无自然配图）",
   "hasMedia": false,
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=DEXX%204TH%20SINGLE%20EX"
- },
- {
-  "id": "rt-6d58192d12bd",
-  "titleCn": "yujin queen of gayo daejeon",
-  "titleOrig": "yujin queen of gayo daejeon",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "马来西亚",
-  "stars": "🔥🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 80,
-  "buzzIndex": 72,
-  "summary": "马来西亚 Twitter/X 今日热搜：yujin queen of gayo daejeon",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "马来西亚",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=yujin%20queen%20of%20gayo%20daejeon"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 5,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=yujin%20queen%20of%20gayo%20daejeon"
+  "primaryUrl": "https://twitter.com/search?q=Harry%20Potter"
  },
  {
   "id": "rt-03520829efbd",
-  "titleCn": "PPW MAGICAL PARAGON",
+  "titleCn": "PPW 魔法典范",
   "titleOrig": "PPW MAGICAL PARAGON",
   "catCn": "平台热搜",
   "cat": "platform_search",
@@ -5684,7 +5665,7 @@ window.EVENTS_REALTIME = [
   "cover": "",
   "coverType": "placeholder",
   "credibilityScore": 80,
-  "buzzIndex": 70,
+  "buzzIndex": 60,
   "summary": "马来西亚 Twitter/X 今日热搜：PPW MAGICAL PARAGON",
   "tags": [],
   "timeRel": "",
@@ -5713,7 +5694,7 @@ window.EVENTS_REALTIME = [
   ],
   "printType": "文字款",
   "risk": "低",
-  "hotDays": 3,
+  "hotDays": 2,
   "imageSource": "分类占位图（无自然配图）",
   "hasMedia": false,
   "media": [],
@@ -5722,201 +5703,9 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://twitter.com/search?q=PPW%20MAGICAL%20PARAGON"
  },
  {
-  "id": "rt-ffab2322490a",
-  "titleCn": "Philippines",
-  "titleOrig": "Philippines",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "马来西亚",
-  "stars": "🔥🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 80,
-  "buzzIndex": 68,
-  "summary": "马来西亚 Twitter/X 今日热搜：Philippines",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "马来西亚",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=Philippines"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 3,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=Philippines"
- },
- {
-  "id": "rt-284e2ba7e939",
-  "titleCn": "in2it x freen",
-  "titleOrig": "in2it x freen",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "马来西亚",
-  "stars": "🔥🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 80,
-  "buzzIndex": 66,
-  "summary": "马来西亚 Twitter/X 今日热搜：in2it x freen",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "马来西亚",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=in2it%20x%20freen"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 3,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=in2it%20x%20freen"
- },
- {
-  "id": "rt-2618baeb3b2b",
-  "titleCn": "TIPRACHA LUNAR X DOOMSDAY",
-  "titleOrig": "TIPRACHA LUNAR X DOOMSDAY",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "马来西亚",
-  "stars": "🔥🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 80,
-  "buzzIndex": 64,
-  "summary": "马来西亚 Twitter/X 今日热搜：TIPRACHA LUNAR X DOOMSDAY",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "马来西亚",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=TIPRACHA%20LUNAR%20X%20DOOMSDAY"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 3,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=TIPRACHA%20LUNAR%20X%20DOOMSDAY"
- },
- {
-  "id": "rt-624f79580ee7",
-  "titleCn": "healthy glow with lena",
-  "titleOrig": "healthy glow with lena",
-  "catCn": "平台热搜",
-  "cat": "platform_search",
-  "country": "马来西亚",
-  "stars": "🔥🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 80,
-  "buzzIndex": 62,
-  "summary": "马来西亚 Twitter/X 今日热搜：healthy glow with lena",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "trends24",
-    "name": "Twitter/X 热搜榜",
-    "region": "马来西亚",
-    "credibility": 80,
-    "url": "https://twitter.com/search?q=healthy%20glow%20with%20lena"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": true
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 3,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=healthy%20glow%20with%20lena"
- },
- {
-  "id": "rt-2086e9208df9",
-  "titleCn": "UMNO",
-  "titleOrig": "UMNO",
+  "id": "rt-0541e224cffa",
+  "titleCn": "T-ARA",
+  "titleOrig": "T-ARA",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "马来西亚",
@@ -5925,7 +5714,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 58,
-  "summary": "马来西亚 Twitter/X 今日热搜：UMNO",
+  "summary": "马来西亚 Twitter/X 今日热搜：T-ARA",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -5935,7 +5724,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "马来西亚",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=UMNO"
+    "url": "https://twitter.com/search?q=T-ARA"
    }
   ],
   "sourceBreadth": {
@@ -5959,11 +5748,11 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=UMNO"
+  "primaryUrl": "https://twitter.com/search?q=T-ARA"
  },
  {
   "id": "rt-e47e43e8ac64",
-  "titleCn": "Happy New Year",
+  "titleCn": "新年快乐",
   "titleOrig": "Happy New Year",
   "catCn": "平台热搜",
   "cat": "platform_search",
@@ -6010,9 +5799,9 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://twitter.com/search?q=Happy%20New%20Year"
  },
  {
-  "id": "rt-02f850c95f16",
-  "titleCn": "Sulu",
-  "titleOrig": "Sulu",
+  "id": "rt-2618baeb3b2b",
+  "titleCn": "蒂普拉查月球 X 世界末日",
+  "titleOrig": "TIPRACHA LUNAR X DOOMSDAY",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "马来西亚",
@@ -6021,7 +5810,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 54,
-  "summary": "马来西亚 Twitter/X 今日热搜：Sulu",
+  "summary": "马来西亚 Twitter/X 今日热搜：TIPRACHA LUNAR X DOOMSDAY",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -6031,7 +5820,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "马来西亚",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=Sulu"
+    "url": "https://twitter.com/search?q=TIPRACHA%20LUNAR%20X%20DOOMSDAY"
    }
   ],
   "sourceBreadth": {
@@ -6055,12 +5844,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=Sulu"
+  "primaryUrl": "https://twitter.com/search?q=TIPRACHA%20LUNAR%20X%20DOOMSDAY"
  },
  {
-  "id": "rt-d56c0de31d08",
-  "titleCn": "WINTER PRINCE ANXIN",
-  "titleOrig": "WINTER PRINCE ANXIN",
+  "id": "rt-f4ccc4182c15",
+  "titleCn": "GINJAY 在 EFM",
+  "titleOrig": "GINJAY AT EFM",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "马来西亚",
@@ -6069,7 +5858,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 52,
-  "summary": "马来西亚 Twitter/X 今日热搜：WINTER PRINCE ANXIN",
+  "summary": "马来西亚 Twitter/X 今日热搜：GINJAY AT EFM",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -6079,7 +5868,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "马来西亚",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=WINTER%20PRINCE%20ANXIN"
+    "url": "https://twitter.com/search?q=GINJAY%20AT%20EFM"
    }
   ],
   "sourceBreadth": {
@@ -6103,12 +5892,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=WINTER%20PRINCE%20ANXIN"
+  "primaryUrl": "https://twitter.com/search?q=GINJAY%20AT%20EFM"
  },
  {
-  "id": "rt-71c570514103",
-  "titleCn": "Yura",
-  "titleOrig": "Yura",
+  "id": "rt-ffab2322490a",
+  "titleCn": "菲律宾",
+  "titleOrig": "Philippines",
   "catCn": "平台热搜",
   "cat": "platform_search",
   "country": "马来西亚",
@@ -6117,7 +5906,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 80,
   "buzzIndex": 50,
-  "summary": "马来西亚 Twitter/X 今日热搜：Yura",
+  "summary": "马来西亚 Twitter/X 今日热搜：Philippines",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -6127,7 +5916,7 @@ window.EVENTS_REALTIME = [
     "name": "Twitter/X 热搜榜",
     "region": "马来西亚",
     "credibility": 80,
-    "url": "https://twitter.com/search?q=Yura"
+    "url": "https://twitter.com/search?q=Philippines"
    }
   ],
   "sourceBreadth": {
@@ -6151,11 +5940,11 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://twitter.com/search?q=Yura"
+  "primaryUrl": "https://twitter.com/search?q=Philippines"
  },
  {
   "id": "rt-5fd93cb1a288",
-  "titleCn": "The Ramparts of Ice Season 2",
+  "titleCn": "冰之壁垒第二季",
   "titleOrig": "The Ramparts of Ice Season 2",
   "catCn": "动漫热度",
   "cat": "film_tv",
@@ -6209,7 +5998,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-d56e98fcd717",
-  "titleCn": "The Exiled Heavy Knight Knows How to Game the System",
+  "titleCn": "流放的重装骑士知道如何玩弄系统",
   "titleOrig": "The Exiled Heavy Knight Knows How to Game the System",
   "catCn": "动漫热度",
   "cat": "film_tv",
@@ -6262,62 +6051,8 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://anilist.co/anime/180136"
  },
  {
-  "id": "rt-f1394752fca9",
-  "titleCn": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-  "titleOrig": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-  "catCn": "动漫热度",
-  "cat": "film_tv",
-  "country": "多市场",
-  "stars": "🔥🔥🔥🔥",
-  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
-  "coverType": "remote",
-  "credibilityScore": 88,
-  "buzzIndex": 94,
-  "summary": "AniList 人气动漫第3：The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "anilist",
-    "name": "AniList 动漫榜",
-    "region": "多市场",
-    "credibility": 88,
-    "url": "https://anilist.co/anime/207329"
-   }
-  ],
-  "sourceBreadth": {
-   "local": false,
-   "global": true,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 14,
-  "imageSource": "AniList 封面图",
-  "hasMedia": true,
-  "media": [
-   {
-    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
-    "source": "AniList 封面图",
-    "caption": ""
-   }
-  ],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://anilist.co/anime/207329"
- },
- {
   "id": "rt-c4edf1b7e015",
-  "titleCn": "ONE PIECE",
+  "titleCn": "海贼王",
   "titleOrig": "ONE PIECE",
   "catCn": "动漫热度",
   "cat": "film_tv",
@@ -6326,8 +6061,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 92,
-  "summary": "AniList 人气动漫第4：ONE PIECE",
+  "buzzIndex": 94,
+  "summary": "AniList 人气动漫第3：ONE PIECE",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -6370,18 +6105,18 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://anilist.co/anime/21"
  },
  {
-  "id": "rt-0da4f7368ff0",
-  "titleCn": "Overgeared",
-  "titleOrig": "Overgeared",
+  "id": "rt-f1394752fca9",
+  "titleCn": "下岗的作弊法师享受第二次生命租赁",
+  "titleOrig": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
   "catCn": "动漫热度",
   "cat": "film_tv",
   "country": "多市场",
   "stars": "🔥🔥🔥🔥",
-  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212888-NhyvqPt5aIuJ.jpg",
+  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 90,
-  "summary": "AniList 人气动漫第5：Overgeared",
+  "buzzIndex": 92,
+  "summary": "AniList 人气动漫第4：The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -6391,7 +6126,7 @@ window.EVENTS_REALTIME = [
     "name": "AniList 动漫榜",
     "region": "多市场",
     "credibility": 88,
-    "url": "https://anilist.co/anime/212888"
+    "url": "https://anilist.co/anime/207329"
    }
   ],
   "sourceBreadth": {
@@ -6414,28 +6149,82 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212888-NhyvqPt5aIuJ.jpg",
+    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
     "source": "AniList 封面图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://anilist.co/anime/212888"
+  "primaryUrl": "https://anilist.co/anime/207329"
  },
  {
-  "id": "rt-48fc78773ada",
-  "titleCn": "The Iceblade Sorcerer Shall Rule the World II",
-  "titleOrig": "The Iceblade Sorcerer Shall Rule the World II",
+  "id": "rt-4972d7bda2f1",
+  "titleCn": "黑色四叶草 第二季",
+  "titleOrig": "Black Clover Season 2",
+  "catCn": "动漫热度",
+  "cat": "film_tv",
+  "country": "多市场",
+  "stars": "🔥🔥🔥🔥",
+  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+  "coverType": "remote",
+  "credibilityScore": 88,
+  "buzzIndex": 90,
+  "summary": "AniList 人气动漫第5：Black Clover Season 2",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "anilist",
+    "name": "AniList 动漫榜",
+    "region": "多市场",
+    "credibility": 88,
+    "url": "https://anilist.co/anime/195604"
+   }
+  ],
+  "sourceBreadth": {
+   "local": false,
+   "global": true,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 14,
+  "imageSource": "AniList 封面图",
+  "hasMedia": true,
+  "media": [
+   {
+    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+    "source": "AniList 封面图",
+    "caption": ""
+   }
+  ],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://anilist.co/anime/195604"
+ },
+ {
+  "id": "rt-5024067eb71e",
+  "titleCn": "回归者的魔法应该很特别第二季",
+  "titleOrig": "A Returner's Magic Should be Special Season 2",
   "catCn": "动漫热度",
   "cat": "film_tv",
   "country": "多市场",
   "stars": "🔥🔥🔥",
-  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
+  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
   "buzzIndex": 88,
-  "summary": "AniList 人气动漫第6：The Iceblade Sorcerer Shall Rule the World II",
+  "summary": "AniList 人气动漫第6：A Returner's Magic Should be Special Season 2",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -6445,7 +6234,7 @@ window.EVENTS_REALTIME = [
     "name": "AniList 动漫榜",
     "region": "多市场",
     "credibility": 88,
-    "url": "https://anilist.co/anime/212503"
+    "url": "https://anilist.co/anime/172192"
    }
   ],
   "sourceBreadth": {
@@ -6468,18 +6257,18 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
+    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
     "source": "AniList 封面图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://anilist.co/anime/212503"
+  "primaryUrl": "https://anilist.co/anime/172192"
  },
  {
   "id": "rt-a53f3f775ee9",
-  "titleCn": "The Apothecary Diaries Season 3",
+  "titleCn": "药剂师日记第三季",
   "titleOrig": "The Apothecary Diaries Season 3",
   "catCn": "动漫热度",
   "cat": "film_tv",
@@ -6532,18 +6321,18 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://anilist.co/anime/195516"
  },
  {
-  "id": "rt-4972d7bda2f1",
-  "titleCn": "Black Clover Season 2",
-  "titleOrig": "Black Clover Season 2",
+  "id": "rt-0da4f7368ff0",
+  "titleCn": "过度装备",
+  "titleOrig": "Overgeared",
   "catCn": "动漫热度",
   "cat": "film_tv",
   "country": "多市场",
   "stars": "🔥🔥🔥",
-  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212888-NhyvqPt5aIuJ.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
   "buzzIndex": 84,
-  "summary": "AniList 人气动漫第8：Black Clover Season 2",
+  "summary": "AniList 人气动漫第8：Overgeared",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -6553,7 +6342,7 @@ window.EVENTS_REALTIME = [
     "name": "AniList 动漫榜",
     "region": "多市场",
     "credibility": 88,
-    "url": "https://anilist.co/anime/195604"
+    "url": "https://anilist.co/anime/212888"
    }
   ],
   "sourceBreadth": {
@@ -6576,136 +6365,28 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
+    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212888-NhyvqPt5aIuJ.jpg",
     "source": "AniList 封面图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://anilist.co/anime/195604"
- },
- {
-  "id": "rt-e8669958c059",
-  "titleCn": "Fool Night",
-  "titleOrig": "Fool Night",
-  "catCn": "动漫热度",
-  "cat": "film_tv",
-  "country": "多市场",
-  "stars": "🔥🔥🔥",
-  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
-  "coverType": "remote",
-  "credibilityScore": 88,
-  "buzzIndex": 82,
-  "summary": "AniList 人气动漫第9：Fool Night",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "anilist",
-    "name": "AniList 动漫榜",
-    "region": "多市场",
-    "credibility": 88,
-    "url": "https://anilist.co/anime/213457"
-   }
-  ],
-  "sourceBreadth": {
-   "local": false,
-   "global": true,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 7,
-  "imageSource": "AniList 封面图",
-  "hasMedia": true,
-  "media": [
-   {
-    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
-    "source": "AniList 封面图",
-    "caption": ""
-   }
-  ],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://anilist.co/anime/213457"
- },
- {
-  "id": "rt-16ee71449428",
-  "titleCn": "The World's Strongest Witch",
-  "titleOrig": "The World's Strongest Witch",
-  "catCn": "动漫热度",
-  "cat": "film_tv",
-  "country": "多市场",
-  "stars": "🔥🔥🔥",
-  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
-  "coverType": "remote",
-  "credibilityScore": 88,
-  "buzzIndex": 80,
-  "summary": "AniList 人气动漫第10：The World's Strongest Witch",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "anilist",
-    "name": "AniList 动漫榜",
-    "region": "多市场",
-    "credibility": 88,
-    "url": "https://anilist.co/anime/211778"
-   }
-  ],
-  "sourceBreadth": {
-   "local": false,
-   "global": true,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 7,
-  "imageSource": "AniList 封面图",
-  "hasMedia": true,
-  "media": [
-   {
-    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
-    "source": "AniList 封面图",
-    "caption": ""
-   }
-  ],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://anilist.co/anime/211778"
+  "primaryUrl": "https://anilist.co/anime/212888"
  },
  {
   "id": "rt-b20cff045695",
-  "titleCn": "Black Clover",
+  "titleCn": "黑色四叶草",
   "titleOrig": "Black Clover",
   "catCn": "动漫热度",
   "cat": "film_tv",
   "country": "多市场",
-  "stars": "🔥🔥",
+  "stars": "🔥🔥🔥",
   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx97940-fyh8o7gNbha0.png",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 78,
-  "summary": "AniList 人气动漫第11：Black Clover",
+  "buzzIndex": 82,
+  "summary": "AniList 人气动漫第9：Black Clover",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -6733,7 +6414,7 @@ window.EVENTS_REALTIME = [
   ],
   "printType": "文字款",
   "risk": "低",
-  "hotDays": 5,
+  "hotDays": 7,
   "imageSource": "AniList 封面图",
   "hasMedia": true,
   "media": [
@@ -6748,18 +6429,18 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://anilist.co/anime/97940"
  },
  {
-  "id": "rt-5024067eb71e",
-  "titleCn": "A Returner's Magic Should be Special Season 2",
-  "titleOrig": "A Returner's Magic Should be Special Season 2",
+  "id": "rt-48fc78773ada",
+  "titleCn": "冰刃魔法师将统治世界II",
+  "titleOrig": "The Iceblade Sorcerer Shall Rule the World II",
   "catCn": "动漫热度",
   "cat": "film_tv",
   "country": "多市场",
-  "stars": "🔥🔥",
-  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
+  "stars": "🔥🔥🔥",
+  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 76,
-  "summary": "AniList 人气动漫第12：A Returner's Magic Should be Special Season 2",
+  "buzzIndex": 80,
+  "summary": "AniList 人气动漫第10：The Iceblade Sorcerer Shall Rule the World II",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -6769,7 +6450,61 @@ window.EVENTS_REALTIME = [
     "name": "AniList 动漫榜",
     "region": "多市场",
     "credibility": 88,
-    "url": "https://anilist.co/anime/172192"
+    "url": "https://anilist.co/anime/212503"
+   }
+  ],
+  "sourceBreadth": {
+   "local": false,
+   "global": true,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 7,
+  "imageSource": "AniList 封面图",
+  "hasMedia": true,
+  "media": [
+   {
+    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
+    "source": "AniList 封面图",
+    "caption": ""
+   }
+  ],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://anilist.co/anime/212503"
+ },
+ {
+  "id": "rt-5940b393768b",
+  "titleCn": "恶魔纹章",
+  "titleOrig": "Devils' Crest",
+  "catCn": "动漫热度",
+  "cat": "film_tv",
+  "country": "多市场",
+  "stars": "🔥🔥",
+  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+  "coverType": "remote",
+  "credibilityScore": 88,
+  "buzzIndex": 78,
+  "summary": "AniList 人气动漫第11：Devils' Crest",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "anilist",
+    "name": "AniList 动漫榜",
+    "region": "多市场",
+    "credibility": 88,
+    "url": "https://anilist.co/anime/203275"
    }
   ],
   "sourceBreadth": {
@@ -6792,18 +6527,72 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
+    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
     "source": "AniList 封面图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://anilist.co/anime/172192"
+  "primaryUrl": "https://anilist.co/anime/203275"
+ },
+ {
+  "id": "rt-e8669958c059",
+  "titleCn": "愚人之夜",
+  "titleOrig": "Fool Night",
+  "catCn": "动漫热度",
+  "cat": "film_tv",
+  "country": "多市场",
+  "stars": "🔥🔥",
+  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
+  "coverType": "remote",
+  "credibilityScore": 88,
+  "buzzIndex": 76,
+  "summary": "AniList 人气动漫第12：Fool Night",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "anilist",
+    "name": "AniList 动漫榜",
+    "region": "多市场",
+    "credibility": 88,
+    "url": "https://anilist.co/anime/213457"
+   }
+  ],
+  "sourceBreadth": {
+   "local": false,
+   "global": true,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 5,
+  "imageSource": "AniList 封面图",
+  "hasMedia": true,
+  "media": [
+   {
+    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
+    "source": "AniList 封面图",
+    "caption": ""
+   }
+  ],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://anilist.co/anime/213457"
  },
  {
   "id": "rt-476be21ec39e",
-  "titleCn": "GROTESQQQUE",
+  "titleCn": "怪诞",
   "titleOrig": "GROTESQQQUE",
   "catCn": "动漫热度",
   "cat": "film_tv",
@@ -6856,62 +6645,8 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://anilist.co/anime/178972"
  },
  {
-  "id": "rt-e2d4bcc4253a",
-  "titleCn": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-  "titleOrig": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-  "catCn": "动漫热度",
-  "cat": "film_tv",
-  "country": "多市场",
-  "stars": "🔥🔥",
-  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207191-VgkIzfH92WoZ.jpg",
-  "coverType": "remote",
-  "credibilityScore": 88,
-  "buzzIndex": 72,
-  "summary": "AniList 人气动漫第14：Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "anilist",
-    "name": "AniList 动漫榜",
-    "region": "多市场",
-    "credibility": 88,
-    "url": "https://anilist.co/anime/207191"
-   }
-  ],
-  "sourceBreadth": {
-   "local": false,
-   "global": true,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 5,
-  "imageSource": "AniList 封面图",
-  "hasMedia": true,
-  "media": [
-   {
-    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207191-VgkIzfH92WoZ.jpg",
-    "source": "AniList 封面图",
-    "caption": ""
-   }
-  ],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://anilist.co/anime/207191"
- },
- {
   "id": "rt-c971c150c30b",
-  "titleCn": "Bleach",
+  "titleCn": "漂白",
   "titleOrig": "Bleach",
   "catCn": "动漫热度",
   "cat": "film_tv",
@@ -6920,8 +6655,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx269-d2GmRkJbMopq.png",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 70,
-  "summary": "AniList 人气动漫第15：Bleach",
+  "buzzIndex": 72,
+  "summary": "AniList 人气动漫第14：Bleach",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -6949,7 +6684,7 @@ window.EVENTS_REALTIME = [
   ],
   "printType": "文字款",
   "risk": "低",
-  "hotDays": 3,
+  "hotDays": 5,
   "imageSource": "AniList 封面图",
   "hasMedia": true,
   "media": [
@@ -6964,8 +6699,116 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://anilist.co/anime/269"
  },
  {
+  "id": "rt-e2d4bcc4253a",
+  "titleCn": "你好，我是女巫，我的暗恋对象要我制作爱情药水！",
+  "titleOrig": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+  "catCn": "动漫热度",
+  "cat": "film_tv",
+  "country": "多市场",
+  "stars": "🔥🔥",
+  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207191-VgkIzfH92WoZ.jpg",
+  "coverType": "remote",
+  "credibilityScore": 88,
+  "buzzIndex": 70,
+  "summary": "AniList 人气动漫第15：Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "anilist",
+    "name": "AniList 动漫榜",
+    "region": "多市场",
+    "credibility": 88,
+    "url": "https://anilist.co/anime/207191"
+   }
+  ],
+  "sourceBreadth": {
+   "local": false,
+   "global": true,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 3,
+  "imageSource": "AniList 封面图",
+  "hasMedia": true,
+  "media": [
+   {
+    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207191-VgkIzfH92WoZ.jpg",
+    "source": "AniList 封面图",
+    "caption": ""
+   }
+  ],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://anilist.co/anime/207191"
+ },
+ {
+  "id": "rt-0c76aeafe629",
+  "titleCn": "萤火虫婚礼",
+  "titleOrig": "Firefly Wedding",
+  "catCn": "动漫热度",
+  "cat": "film_tv",
+  "country": "多市场",
+  "stars": "🔥🔥",
+  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+  "coverType": "remote",
+  "credibilityScore": 88,
+  "buzzIndex": 68,
+  "summary": "AniList 人气动漫第16：Firefly Wedding",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "anilist",
+    "name": "AniList 动漫榜",
+    "region": "多市场",
+    "credibility": 88,
+    "url": "https://anilist.co/anime/205909"
+   }
+  ],
+  "sourceBreadth": {
+   "local": false,
+   "global": true,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 3,
+  "imageSource": "AniList 封面图",
+  "hasMedia": true,
+  "media": [
+   {
+    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+    "source": "AniList 封面图",
+    "caption": ""
+   }
+  ],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://anilist.co/anime/205909"
+ },
+ {
   "id": "rt-779ef0c90830",
-  "titleCn": "Even the Student Council Has Its Holes!",
+  "titleCn": "就连学生会也有漏洞！",
   "titleOrig": "Even the Student Council Has Its Holes!",
   "catCn": "动漫热度",
   "cat": "film_tv",
@@ -6974,8 +6817,8 @@ window.EVENTS_REALTIME = [
   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
   "coverType": "remote",
   "credibilityScore": 88,
-  "buzzIndex": 68,
-  "summary": "AniList 人气动漫第16：Even the Student Council Has Its Holes!",
+  "buzzIndex": 66,
+  "summary": "AniList 人气动漫第17：Even the Student Council Has Its Holes!",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -7018,72 +6861,18 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://anilist.co/anime/191656"
  },
  {
-  "id": "rt-57b852d3ce39",
-  "titleCn": "Naruto: Shippuden",
-  "titleOrig": "Naruto: Shippuden",
+  "id": "rt-16ee71449428",
+  "titleCn": "世界最强魔女",
+  "titleOrig": "The World's Strongest Witch",
   "catCn": "动漫热度",
   "cat": "film_tv",
   "country": "多市场",
   "stars": "🔥🔥",
-  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1735-kGfVm0YqCPcu.png",
-  "coverType": "remote",
-  "credibilityScore": 88,
-  "buzzIndex": 66,
-  "summary": "AniList 人气动漫第17：Naruto: Shippuden",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "anilist",
-    "name": "AniList 动漫榜",
-    "region": "多市场",
-    "credibility": 88,
-    "url": "https://anilist.co/anime/1735"
-   }
-  ],
-  "sourceBreadth": {
-   "local": false,
-   "global": true,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 3,
-  "imageSource": "AniList 封面图",
-  "hasMedia": true,
-  "media": [
-   {
-    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1735-kGfVm0YqCPcu.png",
-    "source": "AniList 封面图",
-    "caption": ""
-   }
-  ],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://anilist.co/anime/1735"
- },
- {
-  "id": "rt-aa9c18e14c75",
-  "titleCn": "The Ramparts of Ice",
-  "titleOrig": "The Ramparts of Ice",
-  "catCn": "动漫热度",
-  "cat": "film_tv",
-  "country": "多市场",
-  "stars": "🔥🔥",
-  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186497-uwPrNPphXvjP.jpg",
+  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
   "buzzIndex": 64,
-  "summary": "AniList 人气动漫第18：The Ramparts of Ice",
+  "summary": "AniList 人气动漫第18：The World's Strongest Witch",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -7093,7 +6882,7 @@ window.EVENTS_REALTIME = [
     "name": "AniList 动漫榜",
     "region": "多市场",
     "credibility": 88,
-    "url": "https://anilist.co/anime/186497"
+    "url": "https://anilist.co/anime/211778"
    }
   ],
   "sourceBreadth": {
@@ -7116,28 +6905,28 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186497-uwPrNPphXvjP.jpg",
+    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
     "source": "AniList 封面图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://anilist.co/anime/186497"
+  "primaryUrl": "https://anilist.co/anime/211778"
  },
  {
-  "id": "rt-22e1bc5eff75",
-  "titleCn": "So What's Wrong with Getting Reborn as a Goblin?",
-  "titleOrig": "So What's Wrong with Getting Reborn as a Goblin?",
+  "id": "rt-9911d5766745",
+  "titleCn": "钢之炼金术师：兄弟会",
+  "titleOrig": "Fullmetal Alchemist: Brotherhood",
   "catCn": "动漫热度",
   "cat": "film_tv",
   "country": "多市场",
   "stars": "🔥🔥",
-  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
+  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx5114-nSWCgQlmOMtj.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
   "buzzIndex": 62,
-  "summary": "AniList 人气动漫第19：So What's Wrong with Getting Reborn as a Goblin?",
+  "summary": "AniList 人气动漫第19：Fullmetal Alchemist: Brotherhood",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -7147,7 +6936,7 @@ window.EVENTS_REALTIME = [
     "name": "AniList 动漫榜",
     "region": "多市场",
     "credibility": 88,
-    "url": "https://anilist.co/anime/209219"
+    "url": "https://anilist.co/anime/5114"
    }
   ],
   "sourceBreadth": {
@@ -7170,28 +6959,28 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
+    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx5114-nSWCgQlmOMtj.jpg",
     "source": "AniList 封面图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://anilist.co/anime/209219"
+  "primaryUrl": "https://anilist.co/anime/5114"
  },
  {
-  "id": "rt-0c76aeafe629",
-  "titleCn": "Firefly Wedding",
-  "titleOrig": "Firefly Wedding",
+  "id": "rt-5295b17e188a",
+  "titleCn": "鸣人",
+  "titleOrig": "Naruto",
   "catCn": "动漫热度",
   "cat": "film_tv",
   "country": "多市场",
   "stars": "🔥🔥",
-  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+  "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20-dE6UHbFFg1A5.jpg",
   "coverType": "remote",
   "credibilityScore": 88,
   "buzzIndex": 60,
-  "summary": "AniList 人气动漫第20：Firefly Wedding",
+  "summary": "AniList 人气动漫第20：Naruto",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -7201,7 +6990,7 @@ window.EVENTS_REALTIME = [
     "name": "AniList 动漫榜",
     "region": "多市场",
     "credibility": 88,
-    "url": "https://anilist.co/anime/205909"
+    "url": "https://anilist.co/anime/20"
    }
   ],
   "sourceBreadth": {
@@ -7224,19 +7013,19 @@ window.EVENTS_REALTIME = [
   "hasMedia": true,
   "media": [
    {
-    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+    "url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20-dE6UHbFFg1A5.jpg",
     "source": "AniList 封面图",
     "caption": ""
    }
   ],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://anilist.co/anime/205909"
+  "primaryUrl": "https://anilist.co/anime/20"
  },
  {
-  "id": "rt-0d4bed593ded",
-  "titleCn": "We wish you a Merry Christmas 🎄🎁✨\n\nสุขสันต์วันคริสต์มาส !\nขอให้ทุกท่านมีความสุข พบเจอสิ่งดี ๆ ในปี 2027\n\n#ช่อง7HD - Facebook",
-  "titleOrig": "We wish you a Merry Christmas 🎄🎁✨\n\nสุขสันต์วันคริสต์มาส !\nขอให้ทุกท่านมีความสุข พบเจอสิ่งดี ๆ ในปี 2027\n\n#ช่อง7HD - Facebook",
+  "id": "rt-a112f04357e2",
+  "titleCn": "真实愿景。 。哥哥找到了自己的目标。\n\n✈️ 时差 Jet Laek 2 EP.9\n\n▶️ 仅在#TrueVisionsNOW 观看独家未剪辑版本。 \n📍每周一 |时间 晚上 9:30  \n\n📲 申请NOW ENT 套餐观看《Jet Laek 2》系列：https://truevisions.onelink.me/PsHV/9fksr5dx\n\n#Jetlag2 #Jetlag2EP9\n#TrueVisionsNOWOriginal - Facebook",
+  "titleOrig": "TrueVisions. . พี่ชายเจอเป้าหมายแล้วล่ะ\n\n✈️ Jet lag เจ๊ทแหลก 2 EP.9\n\n▶️ ดู Exclusive Uncut Version ได้ที่ #TrueVisionsNOW ที่เดียว \n📍ทุกวันจันทร์ | เวลา 21.30 น.  \n\n📲 สมัครแพ็กเกจ NOW ENT เพื่อรับรอชมซีรีส์ \"เจ๊ทแหลก 2\" : https://truevisions.onelink.me/PsHV/9fksr5dx\n\n#Jetlag2 #Jetlag2EP9\n#TrueVisionsNOWOriginal - Facebook",
   "catCn": "新闻热点",
   "cat": "news",
   "country": "泰国",
@@ -7245,7 +7034,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 88,
   "buzzIndex": 60,
-  "summary": "泰国新闻热点：We wish you a Merry Christmas 🎄🎁✨\n\nสุขสันต์วันคริสต์มาส !\nขอให้ทุกท่านมีความสุข พบเจอสิ่งดี ๆ ในปี 2027\n\n#ช่อง7HD - Facebook",
+  "summary": "泰国新闻热点：TrueVisions. . พี่ชายเจอเป้าหมายแล้วล่ะ\n\n✈️ Jet lag เจ๊ทแหลก 2 EP.9\n\n▶️ ดู Exclusive Uncut Version ได้ที่ #TrueVisionsNOW ที่เดียว \n📍ทุกวันจันทร์ | เวลา 21.30 น.  \n\n📲 สมัครแพ็กเกจ NOW ENT เพื่อรับรอชมซีรีส์ \"เจ๊ทแหลก 2\" : https://truevisions.onelink.me/PsHV/9fksr5dx\n\n#Jetlag2 #Jetlag2EP9\n#TrueVisionsNOWOriginal - Facebook",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -7255,7 +7044,7 @@ window.EVENTS_REALTIME = [
     "name": "Google 新闻",
     "region": "泰国",
     "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMi0gVBVV95cUxPUjlHdUI4NkdjZGZVdmlrMXM0V3JvazdnNGR2SHYwcE5EZ0h2d3JlWHNrbkxveVhpZ3F3WHRIYVZrTkhsNjFXODA4WDRxMXlTdDRHRTlRQXF1cHpqR0lLdXB0U05hTk1zelVSY05PaTk4UC1PREg0b2tkRjZfOXM3QXJ1dVhBd0R0cHBWY3V0WS0yWFZzSlNoUkRXdzVCckFaY0pPUnpNZ0lvNTRTZS1rUHk3SXdwT3VxaHp5azdOTmktbU00X3RmN19FdmQ2THYyOW9CLVFpb1dPTnBTbU1QQmtycGVrdEhPOUN6QmtyLUhNa1AySW1JUHNWREFHSFF5T3lqRmMtczUtYWtWMFFYeW1PVFVZdjVMNEV4Y2F5TndOX2c1aEZObGJPQnpER1pJOVVKTEtXb1Zua3E2bk8wUFVvWWM2YWV0VDlnbEF0SUpuYmJFblQyUHZHS21OdGowR2Uwb2lZMUhjdk9KNkVKQm1tMFZaNm00a0NKc1VCckFyaGpydTZjTGNrUFJjYUhiNUxEbkZuelBNcFFVSk83OFg0OUdWc0MyaURPa05aTXNMOVprUFVDZHpTRmhGajlQOXA4djQzZXYtOW5zR0xPQkdfR0NPWjFINEpRTFA2aVNRa1lqNERJX1NwUThxWnozZHJoQnJFb3o4WHh2cU40NG5hcm1Ndml0dXlWTW1mSnFGV3YwdFBaMGtvcC05Y1UxNWMtX3NmRWswdXFVaXJ0T0VRMDhlRDhGaXFuN1Y3cXhubEg1cU5MUWphb08tajRjdnZwYXpxa0RDa0YzdTlsRWROLXJrQWhqalUtOWRobjZ4cGlMdUgyWEJrVnhobmlzeG1IUVVGY1d0dzVSTEZzUTFwNE5sdmRyWjh2dDRPVG85VGhCWGY5YXlMS3ZPZ0REY3hiUTlsYjNCV2h3dUV3eDlLdWZNU2dyQ09HTDVEUmREUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxPVWVNc1E5TEg0bEFXRnViUjZYUG1PN05WTU9TQjJBVEFlUnJTalBTUUdybC1VN0o0U1U0bHVaUGdYT1I1aEFfRy12N1MtajcyRDdFZ1hobVU0aUs1M2QtYTJDTXN5dnVaVmQxRFgyeG0yU29CYm82aTRyTzdnTXNuN2RmYWFEc3dkenBjcFpMSldiRUxual85emw1azJhWmd1dlUydnVkU3NPNEZ3N3FyanpvcFkyWlBwc0N0VXZGLXdtUk1PUzUweUtDQ3Utb2c1TUFzUW9MN3F0VkpXT0RSM2ZrcGkyb1hSZHRVOTEzZUdnenR0SFV2aVJoaWdfTkJ2dUwxMXNoQnY0aGhNQXFnOFg1LWZOVE95VmtkQnZubXloSWFwTEx5MmVSQ2pBRUQ1QkJnUk1RWGxRQ09pNzlUZlo3cS1UVThyTTRxM2NLYzNma0N3ZURaZ3I1WE9hWllPZjRiTDZaWk5WR0tFNWk1ZmVGbUw5OUI1NEtIc3B3cnRBZjdoMGVfNFhjNkcyaGxmUXJxVnN6bWNjRVBDN24xRVBqZ0RGaVg4bXJNTnNKVGZFMWNfT2pZcnFQTmNMamJmLTdpUy1FMW1weERrenZ6NG0zak1aRDVEUzY4cVV6cHNNMWlZbXYtMUxwY1FVMlFMcE5FVWU0Z1FhVU1qdUJ6d21RWV93OGd1UGZEY1Jhb3pLejh4ZzlrMi1CWk44ekJLTk9TUjNWazMyU0tWRnU3ZHB2MFFVWk5wdGFscVE3a2N3a2NWZFlWT1NJX3lGZDBnVFRUSWRCSHc0Smx2OEFpQ3VCTHhYaWtXWDFTbHdDQUZOdW9NUGVnaQ?oc=5"
    }
   ],
   "sourceBreadth": {
@@ -7279,12 +7068,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMi0gVBVV95cUxPUjlHdUI4NkdjZGZVdmlrMXM0V3JvazdnNGR2SHYwcE5EZ0h2d3JlWHNrbkxveVhpZ3F3WHRIYVZrTkhsNjFXODA4WDRxMXlTdDRHRTlRQXF1cHpqR0lLdXB0U05hTk1zelVSY05PaTk4UC1PREg0b2tkRjZfOXM3QXJ1dVhBd0R0cHBWY3V0WS0yWFZzSlNoUkRXdzVCckFaY0pPUnpNZ0lvNTRTZS1rUHk3SXdwT3VxaHp5azdOTmktbU00X3RmN19FdmQ2THYyOW9CLVFpb1dPTnBTbU1QQmtycGVrdEhPOUN6QmtyLUhNa1AySW1JUHNWREFHSFF5T3lqRmMtczUtYWtWMFFYeW1PVFVZdjVMNEV4Y2F5TndOX2c1aEZObGJPQnpER1pJOVVKTEtXb1Zua3E2bk8wUFVvWWM2YWV0VDlnbEF0SUpuYmJFblQyUHZHS21OdGowR2Uwb2lZMUhjdk9KNkVKQm1tMFZaNm00a0NKc1VCckFyaGpydTZjTGNrUFJjYUhiNUxEbkZuelBNcFFVSk83OFg0OUdWc0MyaURPa05aTXNMOVprUFVDZHpTRmhGajlQOXA4djQzZXYtOW5zR0xPQkdfR0NPWjFINEpRTFA2aVNRa1lqNERJX1NwUThxWnozZHJoQnJFb3o4WHh2cU40NG5hcm1Ndml0dXlWTW1mSnFGV3YwdFBaMGtvcC05Y1UxNWMtX3NmRWswdXFVaXJ0T0VRMDhlRDhGaXFuN1Y3cXhubEg1cU5MUWphb08tajRjdnZwYXpxa0RDa0YzdTlsRWROLXJrQWhqalUtOWRobjZ4cGlMdUgyWEJrVnhobmlzeG1IUVVGY1d0dzVSTEZzUTFwNE5sdmRyWjh2dDRPVG85VGhCWGY5YXlMS3ZPZ0REY3hiUTlsYjNCV2h3dUV3eDlLdWZNU2dyQ09HTDVEUmREUQ?oc=5"
+  "primaryUrl": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxPVWVNc1E5TEg0bEFXRnViUjZYUG1PN05WTU9TQjJBVEFlUnJTalBTUUdybC1VN0o0U1U0bHVaUGdYT1I1aEFfRy12N1MtajcyRDdFZ1hobVU0aUs1M2QtYTJDTXN5dnVaVmQxRFgyeG0yU29CYm82aTRyTzdnTXNuN2RmYWFEc3dkenBjcFpMSldiRUxual85emw1azJhWmd1dlUydnVkU3NPNEZ3N3FyanpvcFkyWlBwc0N0VXZGLXdtUk1PUzUweUtDQ3Utb2c1TUFzUW9MN3F0VkpXT0RSM2ZrcGkyb1hSZHRVOTEzZUdnenR0SFV2aVJoaWdfTkJ2dUwxMXNoQnY0aGhNQXFnOFg1LWZOVE95VmtkQnZubXloSWFwTEx5MmVSQ2pBRUQ1QkJnUk1RWGxRQ09pNzlUZlo3cS1UVThyTTRxM2NLYzNma0N3ZURaZ3I1WE9hWllPZjRiTDZaWk5WR0tFNWk1ZmVGbUw5OUI1NEtIc3B3cnRBZjdoMGVfNFhjNkcyaGxmUXJxVnN6bWNjRVBDN24xRVBqZ0RGaVg4bXJNTnNKVGZFMWNfT2pZcnFQTmNMamJmLTdpUy1FMW1weERrenZ6NG0zak1aRDVEUzY4cVV6cHNNMWlZbXYtMUxwY1FVMlFMcE5FVWU0Z1FhVU1qdUJ6d21RWV93OGd1UGZEY1Jhb3pLejh4ZzlrMi1CWk44ekJLTk9TUjNWazMyU0tWRnU3ZHB2MFFVWk5wdGFscVE3a2N3a2NWZFlWT1NJX3lGZDBnVFRUSWRCSHc0Smx2OEFpQ3VCTHhYaWtXWDFTbHdDQUZOdW9NUGVnaQ?oc=5"
  },
  {
-  "id": "rt-a5ad29061cd4",
-  "titleCn": "“จูน ณัณณิริณ” ปล่อยซิงเกิลแรก “ไม่เคยอิจฉา (I’m so lucky)” - INN News",
-  "titleOrig": "“จูน ณัณณิริณ” ปล่อยซิงเกิลแรก “ไม่เคยอิจฉา (I’m so lucky)” - INN News",
+  "id": "rt-688846d20875",
+  "titleCn": "MV来了！ 《First One》推出新单曲《8/7》，浪漫情歌，1周有7天，我的心会走向你8天 - LINE TODAY",
+  "titleOrig": "MV มาแล้ว! “เฟิร์สวัน” ปล่อยซิงเกิลใหม่ “8/7” เพลงรักสุดโรแมนติก 1 สัปดาห์มี 7 วัน ใจให้เธอไป 8 วัน - LINE TODAY",
   "catCn": "新闻热点",
   "cat": "news",
   "country": "泰国",
@@ -7293,7 +7082,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 88,
   "buzzIndex": 60,
-  "summary": "泰国新闻热点：“จูน ณัณณิริณ” ปล่อยซิงเกิลแรก “ไม่เคยอิจฉา (I’m so lucky)” - INN News",
+  "summary": "泰国新闻热点：MV มาแล้ว! “เฟิร์สวัน” ปล่อยซิงเกิลใหม่ “8/7” เพลงรักสุดโรแมนติก 1 สัปดาห์มี 7 วัน ใจให้เธอไป 8 วัน - LINE TODAY",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -7303,7 +7092,7 @@ window.EVENTS_REALTIME = [
     "name": "Google 新闻",
     "region": "泰国",
     "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DV2VhcldrbTlvaThCbm0wMjhlbks3TFM1NVp1WjRfN3pycG1aVDRkSHdvZnhvdkFMR1pGUWhUZWs3TjlTRmxDbUtWRjExZ19QSXMtTGtVU2h0ZWM1RXhQSFB6RQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YRFd4ZmkyVEl2S3BuRENBU0xvcDMyLU5iejZucFdkRHI2b21KTVh1M0hXb3lENklEaEd5SzdTTU5tZkRBd2FBZEs0WVFxYTg5YTBza2RB?oc=5"
    }
   ],
   "sourceBreadth": {
@@ -7327,12 +7116,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DV2VhcldrbTlvaThCbm0wMjhlbks3TFM1NVp1WjRfN3pycG1aVDRkSHdvZnhvdkFMR1pGUWhUZWs3TjlTRmxDbUtWRjExZ19QSXMtTGtVU2h0ZWM1RXhQSFB6RQ?oc=5"
+  "primaryUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YRFd4ZmkyVEl2S3BuRENBU0xvcDMyLU5iejZucFdkRHI2b21KTVh1M0hXb3lENklEaEd5SzdTTU5tZkRBd2FBZEs0WVFxYTg5YTBza2RB?oc=5"
  },
  {
-  "id": "rt-012b978d7bd4",
-  "titleCn": "ที่สุดปรากฎการณ์ข้ามปี! เซ็นทรัลพัฒนา ทุ่ม 600 ล้านบาท ย้ำเบอร์หนึ่ง \"Entertainment Countdown\" รวมพลังคนไทยทั่วประเทศ ส่งต่อ Magic Moments สร้าง Impact ระดับโลก\n\nอ่านข่าวต่อ https://fm91bkk.com/newsarticle/83014 - Facebook",
-  "titleOrig": "ที่สุดปรากฎการณ์ข้ามปี! เซ็นทรัลพัฒนา ทุ่ม 600 ล้านบาท ย้ำเบอร์หนึ่ง \"Entertainment Countdown\" รวมพลังคนไทยทั่วประเทศ ส่งต่อ Magic Moments สร้าง Impact ระดับโลก\n\nอ่านข่าวต่อ https://fm91bkk.com/newsarticle/83014 - Facebook",
+  "id": "rt-475573c55bf2",
+  "titleCn": "专访：est Cola 主持人通过新活动“生而精彩！”展现了他们的精彩。 - 泰国薄荷杂志",
+  "titleOrig": "INTERVIEW: เหล่าพรีเซ็นเตอร์ est Cola ยกทัพมาเผยความ Awesome กับแคมเปญใหม่ \"Born to be awesome!\" - Mint Magazine Thailand",
   "catCn": "新闻热点",
   "cat": "news",
   "country": "泰国",
@@ -7341,7 +7130,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 88,
   "buzzIndex": 60,
-  "summary": "泰国新闻热点：ที่สุดปรากฎการณ์ข้ามปี! เซ็นทรัลพัฒนา ทุ่ม 600 ล้านบาท ย้ำเบอร์หนึ่ง \"Entertainment Countdown\" รวมพลังคนไทยทั่วประเทศ ส่งต่อ Magic Moments สร้าง Impact ระดับโลก\n\nอ่านข่าวต่อ https://fm91bkk.com/newsarticle/83014 - Facebook",
+  "summary": "泰国新闻热点：INTERVIEW: เหล่าพรีเซ็นเตอร์ est Cola ยกทัพมาเผยความ Awesome กับแคมเปญใหม่ \"Born to be awesome!\" - Mint Magazine Thailand",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -7351,7 +7140,7 @@ window.EVENTS_REALTIME = [
     "name": "Google 新闻",
     "region": "泰国",
     "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMi3AZBVV95cUxPcnZZTG1aamJfQTh4eEF0V2owMS1qRnQzNXY4OFE0bWhBR1FJUnZ2SGRHQzdqNmhBODVqSWppa0wwSFdheGZoVlZmUU1nZDZMRUZLazh4M09BT2ZBX0FRd3BGbVJ3Nkc0d3pMUG15S1FhVW45SVNibXNYNWExM1oweHpUTXNEVkRZNnRPamMxNHVZT3M4WEZfaEdnVWxucDNTeE1SNVNvSy1lUzhUaEpEd2NIbVJuV09SdFZBejlQSzJDMG1teG5LaDhfRHFkTVNleGhoeVhfdjBWeXItWFAzRUY5aVhHYzJDcGg5eDh5T2NPV3JVVXJfRDZfaTVkRlRtZVFTWllMOXJWR29tdVV3MW4yYmd4bVVQZTlQcnpxRC1vdk9JblZRR2lHV0RlQl8zV1ItdnVGcmVyM1lxZHV1QVNOR0FRV3ZGbkNHYkZ0UFdVMERfUXhLTmFUS0t2bVV3RTVqS19sVFp6alUxc2NBdkNIWVIxbEpId0dwTnptdURfQjJ6VzZEbklhM2tHUS1OVWhsV21xdWpHcUg0NTBqWXd3U1hWQnV3ZGJMS3YwSUtVUV9oZTRtaFlCOVhOQ05ZR0pycnNpaTQ0bDA2RUhvcEthQUVVRS1nLWMxaWl2a3A2SERPdGhIaGhPcTNVNXNGZlZYY3QwQlNnQndLV3JPcjFlUGFldWFVMEN4OWlOWDh2VmZCTkZVT1d1ZG9UbVhzdFBwRUJRVEhvTWxnZndqRWllbjd1TUF0WFp5V0haSlpJeTBLeUVlbFl2VGdkMzc3T2lubTg0b1lhMEpkS1N6VUV2eFNDRUhNV09tazJ5NzMzRFVJSllZOUtxTXJYdWNkeUlrdy1ITmF3SEYtNG50YmVDb0E3M1lRSXRYX25VTUJ0NTZDTXdhNDByN2F4ZG5qYVZhUE5kb01zMElPLXZFVTltZlVUMFVobjI3QWpwSE1IQng0YTlQY2FXYTM3YkU2NnUtb2szZDZVSUZEb2F3X0RVMV9fWGJIbVBCMzgyZDFTQzd2bi0wUXd1eFVMellGVVlDaVV3UzRNaVJ1VFY1N0dQcnZ4R1VYMGd4MWFQMjNfRHZidzJxdk5OVlA5eHhWYm44TmtLLXkyZ2xmYUI0LUxtZTB2WVVvZTliVg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU1owVzQxUlVQVDA1cWc0OUF5NHpnV1JaUWpjUUIzWjVocVFwTFdsX2R0Ui05TGpPWWx6MDBSOXJtb0tDTWdOTWJTbnV5RUZiM09tRjRFYzJ6UEdMR0ZYcTVTbUlWRWJwbGNWcXRKRjlNNVY0cUxNM2xkV2d4Nlo5U28wOW5vQ1E?oc=5"
    }
   ],
   "sourceBreadth": {
@@ -7375,12 +7164,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMi3AZBVV95cUxPcnZZTG1aamJfQTh4eEF0V2owMS1qRnQzNXY4OFE0bWhBR1FJUnZ2SGRHQzdqNmhBODVqSWppa0wwSFdheGZoVlZmUU1nZDZMRUZLazh4M09BT2ZBX0FRd3BGbVJ3Nkc0d3pMUG15S1FhVW45SVNibXNYNWExM1oweHpUTXNEVkRZNnRPamMxNHVZT3M4WEZfaEdnVWxucDNTeE1SNVNvSy1lUzhUaEpEd2NIbVJuV09SdFZBejlQSzJDMG1teG5LaDhfRHFkTVNleGhoeVhfdjBWeXItWFAzRUY5aVhHYzJDcGg5eDh5T2NPV3JVVXJfRDZfaTVkRlRtZVFTWllMOXJWR29tdVV3MW4yYmd4bVVQZTlQcnpxRC1vdk9JblZRR2lHV0RlQl8zV1ItdnVGcmVyM1lxZHV1QVNOR0FRV3ZGbkNHYkZ0UFdVMERfUXhLTmFUS0t2bVV3RTVqS19sVFp6alUxc2NBdkNIWVIxbEpId0dwTnptdURfQjJ6VzZEbklhM2tHUS1OVWhsV21xdWpHcUg0NTBqWXd3U1hWQnV3ZGJMS3YwSUtVUV9oZTRtaFlCOVhOQ05ZR0pycnNpaTQ0bDA2RUhvcEthQUVVRS1nLWMxaWl2a3A2SERPdGhIaGhPcTNVNXNGZlZYY3QwQlNnQndLV3JPcjFlUGFldWFVMEN4OWlOWDh2VmZCTkZVT1d1ZG9UbVhzdFBwRUJRVEhvTWxnZndqRWllbjd1TUF0WFp5V0haSlpJeTBLeUVlbFl2VGdkMzc3T2lubTg0b1lhMEpkS1N6VUV2eFNDRUhNV09tazJ5NzMzRFVJSllZOUtxTXJYdWNkeUlrdy1ITmF3SEYtNG50YmVDb0E3M1lRSXRYX25VTUJ0NTZDTXdhNDByN2F4ZG5qYVZhUE5kb01zMElPLXZFVTltZlVUMFVobjI3QWpwSE1IQng0YTlQY2FXYTM3YkU2NnUtb2szZDZVSUZEb2F3X0RVMV9fWGJIbVBCMzgyZDFTQzd2bi0wUXd1eFVMellGVVlDaVV3UzRNaVJ1VFY1N0dQcnZ4R1VYMGd4MWFQMjNfRHZidzJxdk5OVlA5eHhWYm44TmtLLXkyZ2xmYUI0LUxtZTB2WVVvZTliVg?oc=5"
+  "primaryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU1owVzQxUlVQVDA1cWc0OUF5NHpnV1JaUWpjUUIzWjVocVFwTFdsX2R0Ui05TGpPWWx6MDBSOXJtb0tDTWdOTWJTbnV5RUZiM09tRjRFYzJ6UEdMR0ZYcTVTbUlWRWJwbGNWcXRKRjlNNVY0cUxNM2xkV2d4Nlo5U28wOW5vQ1E?oc=5"
  },
  {
-  "id": "rt-830ddccc2622",
-  "titleCn": "รวมรูปภาพของ TS Online: Merry X'Mas [PR] รูปที่ 16 จาก 28 - Sanook",
-  "titleOrig": "รวมรูปภาพของ TS Online: Merry X'Mas [PR] รูปที่ 16 จาก 28 - Sanook",
+  "id": "rt-8c4a0aad089a",
+  "titleCn": "傻瓜恋爱，傻瓜爱上直升机银行系列。准备于 10 月 8 日播出 - thestandard.co",
+  "titleOrig": "Fool in Love คนโง่รักเข(ล)า ซีรีส์ของ คอปเตอร์-แบงค์ เตรียมออกอากาศ 8 ต.ค. นี้ - thestandard.co",
   "catCn": "新闻热点",
   "cat": "news",
   "country": "泰国",
@@ -7389,7 +7178,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 88,
   "buzzIndex": 60,
-  "summary": "泰国新闻热点：รวมรูปภาพของ TS Online: Merry X'Mas [PR] รูปที่ 16 จาก 28 - Sanook",
+  "summary": "泰国新闻热点：Fool in Love คนโง่รักเข(ล)า ซีรีส์ของ คอปเตอร์-แบงค์ เตรียมออกอากาศ 8 ต.ค. นี้ - thestandard.co",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -7399,7 +7188,7 @@ window.EVENTS_REALTIME = [
     "name": "Google 新闻",
     "region": "泰国",
     "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vd2VUdTN2Y0didEJIakZUNDdlRUpESkJJWWIySFdjdy1MTGtuS1Z0cmZEaHpsckN3ejdkRjFFSEpjVjhoeG5OSVFKOXFmUHlfcGJLLUw1WHVrQ2xHaktR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qcGtFWUU1RFFtbDM3bm1uRlZqY3hNd0VFYk5OUmdtUXZVY1F3dVRMMUlyOFpBSHBIaUNXWlBtSExFQURtSDloV2RkRmU3RFlzZTU5TnhnOWFqalJnaWU5RnhGOWZsQQ?oc=5"
    }
   ],
   "sourceBreadth": {
@@ -7423,11 +7212,11 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vd2VUdTN2Y0didEJIakZUNDdlRUpESkJJWWIySFdjdy1MTGtuS1Z0cmZEaHpsckN3ejdkRjFFSEpjVjhoeG5OSVFKOXFmUHlfcGJLLUw1WHVrQ2xHaktR?oc=5"
+  "primaryUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qcGtFWUU1RFFtbDM3bm1uRlZqY3hNd0VFYk5OUmdtUXZVY1F3dVRMMUlyOFpBSHBIaUNXWlBtSExFQURtSDloV2RkRmU3RFlzZTU5TnhnOWFqalJnaWU5RnhGOWZsQQ?oc=5"
  },
  {
   "id": "rt-359a85d4de62",
-  "titleCn": "Selangor Sultan, Tengku Permaisuri wish Christians a Merry Christmas - The Star",
+  "titleCn": "雪兰莪苏丹东姑Permaisuri祝基督徒圣诞快乐 - 星报",
   "titleOrig": "Selangor Sultan, Tengku Permaisuri wish Christians a Merry Christmas - The Star",
   "catCn": "新闻热点",
   "cat": "news",
@@ -7474,8 +7263,104 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc2lSc1BXX1o4c1lXMzgyc1pxc2ZrSUlnTEwtTkY2anplUlVGcjFkc3RqOF9uYmx1R2hOTlR6UkRvcXVaVmJHQTlfWVZXMi0xMm9MQWFHV1hIRXRsdE5fVWF1SkdrZ3Z5RGZ1NnhSZEdtclhkemxFQXZZUzlJZ1lYemVmSE5JdW5sZWNVLU5Td010S2pMdGxPT2wzUnd0Z0hoczhHY3dDTkQzTWdFYnJqUzRtWkNYY2FH?oc=5"
  },
  {
+  "id": "rt-5f8e67aec0ce",
+  "titleCn": "韩流明星被警方调查，正在接受无证医生治疗 - mStar",
+  "titleOrig": "Bintang K-Pop disiasat polis, jalani rawatan pengamal perubatan tak berlesen - mStar",
+  "catCn": "新闻热点",
+  "cat": "news",
+  "country": "马来西亚",
+  "stars": "🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 88,
+  "buzzIndex": 60,
+  "summary": "马来西亚新闻热点：Bintang K-Pop disiasat polis, jalani rawatan pengamal perubatan tak berlesen - mStar",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "gnews",
+    "name": "Google 新闻",
+    "region": "马来西亚",
+    "credibility": 88,
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT1VJTHVlTUdGNDdmM3Npa3BudUl1NE1kY1BVT3p0a3VibXpOY3djQnNZd2pQNzh6eVYzdnF5ajNHYW9hWmJWTjZ6NVNYMHVneFUzOTFTbmpNTGJ0NDJqbkZoTEhWLXpHRlZ5U2RHMkU3amM0RmVHU1Z3SVFmNVU3VTlpOGhBcU5kcTViRXFWSk5XcjUyT25ZblNiOWdsc2dhRTdtcV9pcWdzZzdRaXNFNFoxVnR6NFVhMEk1Z0xXTFlJY18xYWVQeFRVeE9udE1t?oc=5"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 2,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT1VJTHVlTUdGNDdmM3Npa3BudUl1NE1kY1BVT3p0a3VibXpOY3djQnNZd2pQNzh6eVYzdnF5ajNHYW9hWmJWTjZ6NVNYMHVneFUzOTFTbmpNTGJ0NDJqbkZoTEhWLXpHRlZ5U2RHMkU3amM0RmVHU1Z3SVFmNVU3VTlpOGhBcU5kcTViRXFWSk5XcjUyT25ZblNiOWdsc2dhRTdtcV9pcWdzZzdRaXNFNFoxVnR6NFVhMEk1Z0xXTFlJY18xYWVQeFRVeE9udE1t?oc=5"
+ },
+ {
+  "id": "rt-ded89d73aa76",
+  "titleCn": "雪兰莪苏丹东姑佩迈苏里祝基督徒圣诞快乐 - 马来西亚储备银行",
+  "titleOrig": "Selangor Sultan, Tengku Permaisuri wish Christians a Merry Christmas - The Malaysian Reserve",
+  "catCn": "新闻热点",
+  "cat": "news",
+  "country": "马来西亚",
+  "stars": "🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 88,
+  "buzzIndex": 60,
+  "summary": "马来西亚新闻热点：Selangor Sultan, Tengku Permaisuri wish Christians a Merry Christmas - The Malaysian Reserve",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "gnews",
+    "name": "Google 新闻",
+    "region": "马来西亚",
+    "credibility": 88,
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkJmX2FCX2F2WjZxNUs3X3J6eW1UeUFqOW9LZjZiXzNidzYxeWZDcUZqOE1sdjhWX3BGUk9DdWNtUGRJNXNXZXJKd2ZZNThSTnpzQlhYODJnemtrdktTa2hKYjBUUHVucUs5Um5MTDYySU9OaVctRFBFeHF1MmZjeEtja1BVbXhnbGpvUEh5dUZ3Y19vVVhEd21famo1NnJPLXRZVElVZ2ZacEJ5RE9FMw?oc=5"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 2,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkJmX2FCX2F2WjZxNUs3X3J6eW1UeUFqOW9LZjZiXzNidzYxeWZDcUZqOE1sdjhWX3BGUk9DdWNtUGRJNXNXZXJKd2ZZNThSTnpzQlhYODJnemtrdktTa2hKYjBUUHVucUs5Um5MTDYySU9OaVctRFBFeHF1MmZjeEtja1BVbXhnbGpvUEh5dUZ3Y19vVVhEd21famo1NnJPLXRZVElVZ2ZacEJ5RE9FMw?oc=5"
+ },
+ {
   "id": "rt-56ded05d7fd5",
-  "titleCn": "Bi Ka Lila Man amang seksual kanak-kanak dijel dua tahun, satu sebatan | Sinar Harian - Sinar Harian",
+  "titleCn": "比卡莉拉曼子性交被称为两年一射|每日射线 - 每日射线",
   "titleOrig": "Bi Ka Lila Man amang seksual kanak-kanak dijel dua tahun, satu sebatan | Sinar Harian - Sinar Harian",
   "catCn": "新闻热点",
   "cat": "news",
@@ -7522,9 +7407,9 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLUxXUzlMSzIzV25ObEFPU3Q1WmZPcldXNmcyN01rUmwyV3NLYS1aenJHSkx4MXZDclhGS0k1Sk9XWUJjZEVLYkZwNW45SmlWalBBVTgyWmRKUHkyOVJSZnItMXhGMWRWM1Nnb2pRRl95X1pPY01JczB4VUlDWlNyeGI3c3oxUzRlemNESlBiSmtpdkJBZXhHUG42ZjctanEtVS1ueU1JWjRzaVh6bEtSY0hwUTF2V01tcXllY21KdXZvTWRvVzdXTNIBXEFVX3lxTFB2MGRHaUhOZ3gzRnB2ZXNpZmxsM21WNjNaOUU1Qmt3ekZ4QS00ZEpteGJiNTlCajhkSlFxcTkyZzlSVzZiSVU1WjEyZEZFbVpPWUFXMXQ4R2NUX25i?oc=5"
  },
  {
-  "id": "rt-e112efd6d436",
-  "titleCn": "Malaysia’s election drums, political sums - Asia News Network",
-  "titleOrig": "Malaysia’s election drums, political sums - Asia News Network",
+  "id": "rt-1226fc196459",
+  "titleCn": "马来西亚圣诞老人用两个轮子传递欢乐 - 今日免费马来西亚",
+  "titleOrig": "The Malaysian Santa Claus who delivers joy on two wheels - Free Malaysia Today",
   "catCn": "新闻热点",
   "cat": "news",
   "country": "马来西亚",
@@ -7533,7 +7418,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 88,
   "buzzIndex": 60,
-  "summary": "马来西亚新闻热点：Malaysia’s election drums, political sums - Asia News Network",
+  "summary": "马来西亚新闻热点：The Malaysian Santa Claus who delivers joy on two wheels - Free Malaysia Today",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -7543,7 +7428,7 @@ window.EVENTS_REALTIME = [
     "name": "Google 新闻",
     "region": "马来西亚",
     "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yNGFKdVMtX01qeUFSNm45UmNTc1Mza2gybmlGUllZSWFNaFE2UTN5TS05OVBvbW03WERkYnQ5WWV4RzVJbUFacnN3OVUyRlN1MmhFM0lRZmJVYUJ1SkUyLW93dlJubkxteHNfOFF6RDN0aFE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYno3ZEZnU3VnTFdZVUhXeDdNV3UzNUUwOXRSUHpWRHh4Z2NuS09tbDNpYWdOVWt5UGFVNG1Jc3hPUkpsM0VVaVZjWGkyMWNTc3JRcmsxdkdGeGRveGVWZWEzOW9iSmVNdFR2Z0NOWkloUzh2UGVQVEhkZlZTR1JaSXIyOG9WaFJ6bEZ5bGl4b1JaSElsbExKb3hUeEJLWjJuTkJFNXJUVmpMX0ZfbndhLUE2WVVmNHlqd2c?oc=5"
    }
   ],
   "sourceBreadth": {
@@ -7567,11 +7452,59 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yNGFKdVMtX01qeUFSNm45UmNTc1Mza2gybmlGUllZSWFNaFE2UTN5TS05OVBvbW03WERkYnQ5WWV4RzVJbUFacnN3OVUyRlN1MmhFM0lRZmJVYUJ1SkUyLW93dlJubkxteHNfOFF6RDN0aFE?oc=5"
+  "primaryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYno3ZEZnU3VnTFdZVUhXeDdNV3UzNUUwOXRSUHpWRHh4Z2NuS09tbDNpYWdOVWt5UGFVNG1Jc3hPUkpsM0VVaVZjWGkyMWNTc3JRcmsxdkdGeGRveGVWZWEzOW9iSmVNdFR2Z0NOWkloUzh2UGVQVEhkZlZTR1JaSXIyOG9WaFJ6bEZ5bGl4b1JaSElsbExKb3hUeEJLWjJuTkJFNXJUVmpMX0ZfbndhLUE2WVVmNHlqd2c?oc=5"
+ },
+ {
+  "id": "rt-b66d630e9853",
+  "titleCn": "节日季特价：精选餐厅和蛋糕 - beritaharian.sg",
+  "titleOrig": "Sajian Istimewa Musim Perayaan: Pilihan Restoran &amp; Kek - beritaharian.sg",
+  "catCn": "新闻热点",
+  "cat": "news",
+  "country": "马来西亚",
+  "stars": "🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 88,
+  "buzzIndex": 60,
+  "summary": "马来西亚新闻热点：Sajian Istimewa Musim Perayaan: Pilihan Restoran &amp; Kek - beritaharian.sg",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "gnews",
+    "name": "Google 新闻",
+    "region": "马来西亚",
+    "credibility": 88,
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUTRhcGRib3VEcG01dG5KemQ2QTJjVjAyNUw4OTlnMDQ5eTVRTkZ0UVNBNll6UloyRjBYdXJrQVd6WEpuMmN3dURTSlpkWTNhN3RhMVJQR2pEMjQ1Y0E2ekpueUdWdWt5T1dPREtnZVVuMkVLdF9PaWJGUVJ0dUk2TThkUjBwOU01RUJlTFFKaFFFM1E?oc=5"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 2,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUTRhcGRib3VEcG01dG5KemQ2QTJjVjAyNUw4OTlnMDQ5eTVRTkZ0UVNBNll6UloyRjBYdXJrQVd6WEpuMmN3dURTSlpkWTNhN3RhMVJQR2pEMjQ1Y0E2ekpueUdWdWt5T1dPREtnZVVuMkVLdF9PaWJGUVJ0dUk2TThkUjBwOU01RUJlTFFKaFFFM1E?oc=5"
  },
  {
   "id": "rt-05a8cbbc2bcc",
-  "titleCn": "Jaehyun Boynextdoor pernah bekerja di tapak pembinaan, masih terkenang layanan manis rakan senior - mStar",
+  "titleCn": "Jaehyun Boynextdoor 曾在建筑工地工作，仍记得他的高级朋友 - mStar 的甜蜜待遇",
   "titleOrig": "Jaehyun Boynextdoor pernah bekerja di tapak pembinaan, masih terkenang layanan manis rakan senior - mStar",
   "catCn": "新闻热点",
   "cat": "news",
@@ -7618,152 +7551,8 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa2ZxdWIyaGgxMjFMOGpQbEw0cGU3TzF0b294dUFjQ0V6V3RuZHhCY1dQX1BlaHIyTEdXVEI4UEd2MUJxQmIxOE5abDhBa1pYa2N3TWprcEtHNEdXcFdQLUhqaVBtNV9fUThuc2VtaGphOWM1SU5VTHpGVDlzcjVkR2lqbUFzcFYyX2JoNlBzOUZpNjQzMnIyMW56OEthR28wcHVQWlNqbWE4OHBGdEQwVkxHQkZESUJoYmhRZ3d0RnMyWEdKbW0yRW1WVllxajBYNEhYX2ZNaW5HNGJmVWsxX0RTalJXVEhEVjRRLUhB?oc=5"
  },
  {
-  "id": "rt-481091512e42",
-  "titleCn": "Santa Claus 'tawan' Bukit Ansan di Seoul - Astro Awani",
-  "titleOrig": "Santa Claus 'tawan' Bukit Ansan di Seoul - Astro Awani",
-  "catCn": "新闻热点",
-  "cat": "news",
-  "country": "马来西亚",
-  "stars": "🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 88,
-  "buzzIndex": 60,
-  "summary": "马来西亚新闻热点：Santa Claus 'tawan' Bukit Ansan di Seoul - Astro Awani",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "gnews",
-    "name": "Google 新闻",
-    "region": "马来西亚",
-    "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmNUtUVWVNYUotOGJpV01fT3NmNGs1ZjFnMVFlX1hOLWhrWXZGLWtVa25HSVk4aVd4bUZVcm44aTRwYUNBQ2lweUVLZk1OVl9IWXZBanJYZDI2WVRubWVuMFhCenVYbTB5Qm1WMlgwQnlqSzdVaDVkVVgydw?oc=5"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 2,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmNUtUVWVNYUotOGJpV01fT3NmNGs1ZjFnMVFlX1hOLWhrWXZGLWtVa25HSVk4aVd4bUZVcm44aTRwYUNBQ2lweUVLZk1OVl9IWXZBanJYZDI2WVRubWVuMFhCenVYbTB5Qm1WMlgwQnlqSzdVaDVkVVgydw?oc=5"
- },
- {
-  "id": "rt-7f9f02061d00",
-  "titleCn": "Ramalan Handicap &amp; Odds Santa Clara vs Estrela da Amadora: Tuan Rumah -0.5 - 懂球帝",
-  "titleOrig": "Ramalan Handicap &amp; Odds Santa Clara vs Estrela da Amadora: Tuan Rumah -0.5 - 懂球帝",
-  "catCn": "新闻热点",
-  "cat": "news",
-  "country": "马来西亚",
-  "stars": "🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 88,
-  "buzzIndex": 60,
-  "summary": "马来西亚新闻热点：Ramalan Handicap &amp; Odds Santa Clara vs Estrela da Amadora: Tuan Rumah -0.5 - 懂球帝",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "gnews",
-    "name": "Google 新闻",
-    "region": "马来西亚",
-    "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XOFNoR09GdGhSSlNZNjNhX2hvY1NYa2FWM1FUQWVHVGVieHZoQ0ZBV1BXLUJZanpYdzA3Xzd3UlpGSTg2OG9NVXJvRGtMN00?oc=5"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 2,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XOFNoR09GdGhSSlNZNjNhX2hvY1NYa2FWM1FUQWVHVGVieHZoQ0ZBV1BXLUJZanpYdzA3Xzd3UlpGSTg2OG9NVXJvRGtMN00?oc=5"
- },
- {
-  "id": "rt-273dc2ce7125",
-  "titleCn": "Malaysia tolak tuntutan Filipina, status Sabah tidak boleh dipertikai - Berita Harian",
-  "titleOrig": "Malaysia tolak tuntutan Filipina, status Sabah tidak boleh dipertikai - Berita Harian",
-  "catCn": "新闻热点",
-  "cat": "news",
-  "country": "马来西亚",
-  "stars": "🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 88,
-  "buzzIndex": 60,
-  "summary": "马来西亚新闻热点：Malaysia tolak tuntutan Filipina, status Sabah tidak boleh dipertikai - Berita Harian",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "gnews",
-    "name": "Google 新闻",
-    "region": "马来西亚",
-    "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT1laNXZ2NDJ1TEJQYTRCd1JDUU10TU5rRm5PdG9LV0pGdXVxRmNZVmdPMHpndEFPcW8wdFBaN2FncTJjVWwwdGFyYjVYWGtkZHRUTlg4UlRDMUw0QXJZQVd5UmlfRTlTdXNCZm9QTV9kSDhzY1lScGp6UmlUUHMtRWVDeUdGUFk3cndnN2xlblI0Z0hQY21KRXYyalphY0h1SlBhN1VtREp2NGUzQkhqRzBVZ2JWTEF6ZUItM1JFZ1A1Ym16NFHSAcsBQVVfeXFMT3l2QTk1TDcwTUd2ZGlqWjFjbTFRUDc4Vko3VXh3QWNPZlNYUkVpZnQzZW9CZlZxNzl5N1o1ZlBhTmhxR09MUHhZVGx2NjlmRFFoWXdVcGNoNTdvamxHRDc5RzFKc2FIaEZyU1JRb3hKdFJ6UnB2UnlYVU5QRmF4WjhIM3hJdUtISWlZYXBVX3kwZ1A3SXJhNXdHZjhIWHZjVFRPNDFLOGs4TXkzV3k5UlJGUGw0ODNabmtFN2tlU1pIYVdnbG40d1Ewanc?oc=5"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 2,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT1laNXZ2NDJ1TEJQYTRCd1JDUU10TU5rRm5PdG9LV0pGdXVxRmNZVmdPMHpndEFPcW8wdFBaN2FncTJjVWwwdGFyYjVYWGtkZHRUTlg4UlRDMUw0QXJZQVd5UmlfRTlTdXNCZm9QTV9kSDhzY1lScGp6UmlUUHMtRWVDeUdGUFk3cndnN2xlblI0Z0hQY21KRXYyalphY0h1SlBhN1VtREp2NGUzQkhqRzBVZ2JWTEF6ZUItM1JFZ1A1Ym16NFHSAcsBQVVfeXFMT3l2QTk1TDcwTUd2ZGlqWjFjbTFRUDc4Vko3VXh3QWNPZlNYUkVpZnQzZW9CZlZxNzl5N1o1ZlBhTmhxR09MUHhZVGx2NjlmRFFoWXdVcGNoNTdvamxHRDc5RzFKc2FIaEZyU1JRb3hKdFJ6UnB2UnlYVU5QRmF4WjhIM3hJdUtISWlZYXBVX3kwZ1A3SXJhNXdHZjhIWHZjVFRPNDFLOGs4TXkzV3k5UlJGUGw0ODNabmtFN2tlU1pIYVdnbG40d1Ewanc?oc=5"
- },
- {
   "id": "rt-d84785edc2df",
-  "titleCn": "บันเทิง - Celebrity Gossip : 17 กันยายน 2566 - แนวหน้า",
+  "titleCn": "娱乐 - 名人八卦：2023 年 9 月 17 日 - Vanguard",
   "titleOrig": "บันเทิง - Celebrity Gossip : 17 กันยายน 2566 - แนวหน้า",
   "catCn": "明星八卦",
   "cat": "celebrity",
@@ -7811,7 +7600,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-079272823dbb",
-  "titleCn": "“มิวกี้” เจอเม้าท์ รวยจริงหรือสร้างภาพ พร้อมป่วยด้วยโรคที่ไม่มีใครอยากเป็น? | เด่วรู้กันบันเทิง - YouTube",
+  "titleCn": "“Mewkey”遇到了一些关于他是否真的富有或创造了形象的讨论。准备好患上一种没人愿意得的疾病了吗？ |让我们了解娱乐 - YouTube",
   "titleOrig": "“มิวกี้” เจอเม้าท์ รวยจริงหรือสร้างภาพ พร้อมป่วยด้วยโรคที่ไม่มีใครอยากเป็น? | เด่วรู้กันบันเทิง - YouTube",
   "catCn": "明星八卦",
   "cat": "celebrity",
@@ -7859,7 +7648,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-98e697c61b34",
-  "titleCn": "Loso oh so 'sorry' - posttoday",
+  "titleCn": "Loso 哦，所以“抱歉” - 今天发布",
   "titleOrig": "Loso oh so 'sorry' - posttoday",
   "catCn": "明星八卦",
   "cat": "celebrity",
@@ -7907,7 +7696,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-341860e66719",
-  "titleCn": "ENTERTAINMENT JOURNALISM: BEYOND GOSSIP, BRIDGING MALAYSIA'S CULTURAL NARRATIVE - HAWANA 2026",
+  "titleCn": "娱乐新闻：超越八卦，架起马来西亚文化叙事的桥梁 - HAWANA 2026",
   "titleOrig": "ENTERTAINMENT JOURNALISM: BEYOND GOSSIP, BRIDGING MALAYSIA'S CULTURAL NARRATIVE - HAWANA 2026",
   "catCn": "明星八卦",
   "cat": "celebrity",
@@ -7955,7 +7744,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-0dafe203f1e2",
-  "titleCn": "Tatler Malaysia - PressReader",
+  "titleCn": "Tatler 马来西亚 - PressReader",
   "titleOrig": "Tatler Malaysia - PressReader",
   "catCn": "明星八卦",
   "cat": "celebrity",
@@ -8003,7 +7792,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-360323ec8bb2",
-  "titleCn": "Dua Lipa confirms engagement to actor Callum Turner - Sinar Daily",
+  "titleCn": "杜阿·利帕 (Dua Lipa) 确认与演员卡勒姆·特纳 (Callum Turner) 订婚 - Sinar Daily",
   "titleOrig": "Dua Lipa confirms engagement to actor Callum Turner - Sinar Daily",
   "catCn": "明星八卦",
   "cat": "celebrity",
@@ -8050,56 +7839,8 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3ZWVVVLZzdaV1k4LV9qQ1NpT09XX1N2Q1RKRVJ1T1VSV2RTVjR5VmdtNlJ4R1U3WThzRGkzWVJPekVHdi1mRXhON0Z2YnNkcVY4Ykp4NkFqRVhBWFNXVDY1ZWx1T3FueklKUGIwTDVkVkI2ek53Rm54eklMZ2RvODZOVmd2aDJfNkpSVmdFZEVqakFKVWlSSzZycWpfZ3NNcV9tSzZXaF9WNjkyWU5JdGtYNFM?oc=5"
  },
  {
-  "id": "rt-078e37de9965",
-  "titleCn": "เกษตรสุข 26 ธ.ค.69 - www.ch7.com",
-  "titleOrig": "เกษตรสุข 26 ธ.ค.69 - www.ch7.com",
-  "catCn": "影视剧",
-  "cat": "film_tv",
-  "country": "泰国",
-  "stars": "🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 88,
-  "buzzIndex": 60,
-  "summary": "泰国影视剧：เกษตรสุข 26 ธ.ค.69 - www.ch7.com",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "gnews",
-    "name": "Google 新闻",
-    "region": "泰国",
-    "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54MUdCNG41elhrQWdNVjZGb2ZRc1hYVFdESVA0Y2M0WDFkWnBwR0JfdWw2ZkVnZEYxdEx0VVhObVVIdkxid3VqcnpDNU0?oc=5"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "文字款",
-  "risk": "低",
-  "hotDays": 2,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54MUdCNG41elhrQWdNVjZGb2ZRc1hYVFdESVA0Y2M0WDFkWnBwR0JfdWw2ZkVnZEYxdEx0VVhObVVIdkxid3VqcnpDNU0?oc=5"
- },
- {
   "id": "rt-bb7e3a9e596b",
-  "titleCn": "World Cinema 26-27 ธ.ค.69 - www.ch7.com",
+  "titleCn": "世界电影 26 年 12 月 26-27 日 - www.ch7.com",
   "titleOrig": "World Cinema 26-27 ธ.ค.69 - www.ch7.com",
   "catCn": "影视剧",
   "cat": "film_tv",
@@ -8146,9 +7887,9 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oTTQyVC1Wekh4RS1PSlVLSFllV1hqR1JKRDZ4bXU1WllTV2NNNl9KQWEyeXEtWlZzZURYMlFTc2ZrRkdJZ0psRGFYZnM?oc=5"
  },
  {
-  "id": "rt-22b528f205bb",
-  "titleCn": "World Cinema 24-25 ต.ค.69 - ch7.com",
-  "titleOrig": "World Cinema 24-25 ต.ค.69 - ch7.com",
+  "id": "rt-d015da3a50a1",
+  "titleCn": "世界电影 26 年 12 月 12-13 日 - www.ch7.com",
+  "titleOrig": "World Cinema 12-13 ธ.ค.69 - www.ch7.com",
   "catCn": "影视剧",
   "cat": "film_tv",
   "country": "泰国",
@@ -8157,7 +7898,55 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 88,
   "buzzIndex": 60,
-  "summary": "泰国影视剧：World Cinema 24-25 ต.ค.69 - ch7.com",
+  "summary": "泰国影视剧：World Cinema 12-13 ธ.ค.69 - www.ch7.com",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "gnews",
+    "name": "Google 新闻",
+    "region": "泰国",
+    "credibility": 88,
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XMUtFdzh4RzM2c2N2ck5sMmVEYzFzNmFxNWRuS1VHZExBLTRKa2NSN2o3Wm9wR3l6WWs4MVoyMXduWVAyZmpsdDdjY0Y?oc=5"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "文字款",
+  "risk": "低",
+  "hotDays": 2,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XMUtFdzh4RzM2c2N2ck5sMmVEYzFzNmFxNWRuS1VHZExBLTRKa2NSN2o3Wm9wR3l6WWs4MVoyMXduWVAyZmpsdDdjY0Y?oc=5"
+ },
+ {
+  "id": "rt-9496294d8aa5",
+  "titleCn": "世界电影 26 年 10 月 24-25 日 - www.ch7.com",
+  "titleOrig": "World Cinema 24-25 ต.ค.69 - www.ch7.com",
+  "catCn": "影视剧",
+  "cat": "film_tv",
+  "country": "泰国",
+  "stars": "🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 88,
+  "buzzIndex": 60,
+  "summary": "泰国影视剧：World Cinema 24-25 ต.ค.69 - www.ch7.com",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -8195,7 +7984,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-9465e7c9ca64",
-  "titleCn": "Following streaming success, Malaysian animated horror-comedy ‘Kisah Bawah Tanah’ gets movie adaptation - Malay Mail",
+  "titleCn": "继流媒体成功之后，马来西亚动画恐怖喜剧“Kisah Bawah Tanah”被改编成电影 - 马来邮报",
   "titleOrig": "Following streaming success, Malaysian animated horror-comedy ‘Kisah Bawah Tanah’ gets movie adaptation - Malay Mail",
   "catCn": "影视剧",
   "cat": "film_tv",
@@ -8243,7 +8032,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-d9073ba8c667",
-  "titleCn": "Astro Secures 19 National Winner Awards at the Asian Academy Creative Awards 2026 - Astro Malaysia",
+  "titleCn": "Astro 在 2026 年亚洲学院创意奖中荣获 19 项国家优胜奖 - Astro Malaysia",
   "titleOrig": "Astro Secures 19 National Winner Awards at the Asian Academy Creative Awards 2026 - Astro Malaysia",
   "catCn": "影视剧",
   "cat": "film_tv",
@@ -8291,7 +8080,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-5b530eaf5d5f",
-  "titleCn": "K-dramas and Korean films about assassins, from ‘A Shop for Killers’ to ‘Kill Boksoon’ - Tatler Asia",
+  "titleCn": "有关刺客的韩剧和韩国电影，从《杀手商店》到《杀死福顺》 - Tatler Asia",
   "titleOrig": "K-dramas and Korean films about assassins, from ‘A Shop for Killers’ to ‘Kill Boksoon’ - Tatler Asia",
   "catCn": "影视剧",
   "cat": "film_tv",
@@ -8339,7 +8128,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-f2d1924af340",
-  "titleCn": "วันนี้มีคอนเสิร์ต 'BIGBANG' ชาว V.I.P ไทย ไปคอน ราชมังฯ เช็กเส้นทาง - bangkokbiznews",
+  "titleCn": "今天有演唱会‘BIGBANG’泰国V.I.P们去Rajamangala演唱会，查路线 - bangkokbiznews",
   "titleOrig": "วันนี้มีคอนเสิร์ต 'BIGBANG' ชาว V.I.P ไทย ไปคอน ราชมังฯ เช็กเส้นทาง - bangkokbiznews",
   "catCn": "演唱会综艺",
   "cat": "concert_show",
@@ -8387,7 +8176,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-1b6375567eff",
-  "titleCn": "กรุงเทพเมืองคอนเสิร์ต รวมลิสต์คอนเสิร์ตที่น่าสนใจในช่วงครึ่งปีหลัง 2026 (Part1) - GQThailand",
+  "titleCn": "曼谷城市音乐会 包括2026年下半年有趣的音乐会清单（上） - GQThailand",
   "titleOrig": "กรุงเทพเมืองคอนเสิร์ต รวมลิสต์คอนเสิร์ตที่น่าสนใจในช่วงครึ่งปีหลัง 2026 (Part1) - GQThailand",
   "catCn": "演唱会综艺",
   "cat": "concert_show",
@@ -8435,7 +8224,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-1767569c476a",
-  "titleCn": "คอนเสิร์ตในกรุงเทพฯ ปี 2569 - Time Out Worldwide",
+  "titleCn": "2026 年曼谷音乐会 - Time Out Worldwide",
   "titleOrig": "คอนเสิร์ตในกรุงเทพฯ ปี 2569 - Time Out Worldwide",
   "catCn": "演唱会综艺",
   "cat": "concert_show",
@@ -8482,8 +8271,56 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wLVV1V0hVUmoxcTJvODRXeTFrUDZ5c3Z6M04xNkNrTC1DS2lJVnNTNWFqenJpMmVIWUtaRGRJR2NoWmozdDZEeDIyOE5mRFlhbHBhQ2FXazRnVi1sRnVyZGh5Yw?oc=5"
  },
  {
+  "id": "rt-db50c45d69f0",
+  "titleCn": "#SHOWBIZ：TAPAUfest 2026 回顾：Noh Salleh、Banda Neira 在 Hulu Langat 雨中闪耀 - NST Online",
+  "titleOrig": "#SHOWBIZ: TAPAUfest 2026 review: Noh Salleh, Banda Neira shine in Hulu Langat rain - NST Online",
+  "catCn": "演唱会综艺",
+  "cat": "concert_show",
+  "country": "马来西亚",
+  "stars": "🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 88,
+  "buzzIndex": 60,
+  "summary": "马来西亚演唱会综艺：#SHOWBIZ: TAPAUfest 2026 review: Noh Salleh, Banda Neira shine in Hulu Langat rain - NST Online",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "gnews",
+    "name": "Google 新闻",
+    "region": "马来西亚",
+    "credibility": 88,
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0o1S2xRNDlfMFFzQTl6bHdnVERIbVFFaGtTbXlBTDl2amVTdS16dk1nQ0NNamVoSTA5elBUenNUTXB1YjJLbVZJa21jRmNQaUFmYWYyUHplSTV5U3hNT0g0eUZoZmZ6U0pQMzhnSF9xNkhERTB3Tlh4SF9qQUdfQ3pCWnNkYmdvdUgyczBFSzh5REI3M2FEM2Ztc3hxWXRMODlzS0pQUjhLWGN4QUFYdDZ4ZzRJMnY1bXpR0gHAAUFVX3lxTE1ONUJKU3JmZ0YyVkFDSUx5eXpNUlRPYVlJMGRrUjdTcEN6VklRNUtJLVVZX3E0VWs5MTQtSVF6WHIwQWlCLVZsamp2OTlyTEVES0dCNjIxOUN6OG04TUVSTjhXQXpzR3VscHpqRVE1WjdtcWk2R0dZaHJSdlZnR3NZSG5xemZEN283YlZPbmd5LWpTZlhSRTZQU0hKWFpqLVVzNEdnaXlIZkk5X25Ec3hSZW15ZXBYRWhkQ1hiVEVnUQ?oc=5"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "",
+  "risk": "低",
+  "hotDays": 2,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0o1S2xRNDlfMFFzQTl6bHdnVERIbVFFaGtTbXlBTDl2amVTdS16dk1nQ0NNamVoSTA5elBUenNUTXB1YjJLbVZJa21jRmNQaUFmYWYyUHplSTV5U3hNT0g0eUZoZmZ6U0pQMzhnSF9xNkhERTB3Tlh4SF9qQUdfQ3pCWnNkYmdvdUgyczBFSzh5REI3M2FEM2Ztc3hxWXRMODlzS0pQUjhLWGN4QUFYdDZ4ZzRJMnY1bXpR0gHAAUFVX3lxTE1ONUJKU3JmZ0YyVkFDSUx5eXpNUlRPYVlJMGRrUjdTcEN6VklRNUtJLVVZX3E0VWs5MTQtSVF6WHIwQWlCLVZsamp2OTlyTEVES0dCNjIxOUN6OG04TUVSTjhXQXpzR3VscHpqRVE1WjdtcWk2R0dZaHJSdlZnR3NZSG5xemZEN283YlZPbmd5LWpTZlhSRTZQU0hKWFpqLVVzNEdnaXlIZkk5X25Ec3hSZW15ZXBYRWhkQ1hiVEVnUQ?oc=5"
+ },
+ {
   "id": "rt-6b457c19e4c4",
-  "titleCn": "TAPAUfest makes a splash at Chongkak with more than 2,000 festival-goers - scoop.my",
+  "titleCn": "TAPAUfest 在 Chongkak 引起轰动，吸引了超过 2,000 名节日观众 - scoop.my",
   "titleOrig": "TAPAUfest makes a splash at Chongkak with more than 2,000 festival-goers - scoop.my",
   "catCn": "演唱会综艺",
   "cat": "concert_show",
@@ -8531,7 +8368,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-f35b992efc91",
-  "titleCn": "BIGBANG 2026-2027 WORLD TOUR IN HONG KONG Concludes Successfully - Kosmo Online",
+  "titleCn": "BIGBANG 2026-2027世界巡回演唱会香港站圆满结束 - Kosmo Online",
   "titleOrig": "BIGBANG 2026-2027 WORLD TOUR IN HONG KONG Concludes Successfully - Kosmo Online",
   "catCn": "演唱会综艺",
   "cat": "concert_show",
@@ -8578,56 +8415,8 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMkVEeTV3ZUlHbFhmZmRuamZFa2FaUE9wVmQzQjI2T2o1aWlrZlZrY09QYTgyeWM3cW1RcjBIaHMtNUxWRWxZLUd4Zm1pMDZ2UUpaR3JjUDhFT0tsQXZJY2JRWm9fU3F4Vm0xbXF3UEw5TzhOa19ObU1VWXZYTC1STDBwZlR5TmVIcjBHSUN3dnY1MmFRYnJQdHdMajJPZHNBakhB?oc=5"
  },
  {
-  "id": "rt-351745cde9be",
-  "titleCn": "Melbourne - Ministry of Foreign Affairs Malaysia",
-  "titleOrig": "Melbourne - Ministry of Foreign Affairs Malaysia",
-  "catCn": "演唱会综艺",
-  "cat": "concert_show",
-  "country": "马来西亚",
-  "stars": "🔥",
-  "cover": "",
-  "coverType": "placeholder",
-  "credibilityScore": 88,
-  "buzzIndex": 60,
-  "summary": "马来西亚演唱会综艺：Melbourne - Ministry of Foreign Affairs Malaysia",
-  "tags": [],
-  "timeRel": "",
-  "timeAbs": "",
-  "sources": [
-   {
-    "type": "gnews",
-    "name": "Google 新闻",
-    "region": "马来西亚",
-    "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pQUtBWXd4Ukp3dHM3aXdUSGRpSWtEbFlYT0FpQ0wzUzFucEVub0d5TXMtSXpBLWo4cXpob3d1ZEFzMWpJbnhHdWk3eUJubWx0aHlEc2NvV0gySEhMdlUycTRIVTF3MWJWZjE5cEVkeUM3aEhZNmc?oc=5"
-   }
-  ],
-  "sourceBreadth": {
-   "local": true,
-   "global": false,
-   "social_only": false
-  },
-  "timeline": [
-   {
-    "date": "2026-12-25",
-    "desc": "实时榜单收录",
-    "verified": false,
-    "label": "收录"
-   }
-  ],
-  "printType": "",
-  "risk": "低",
-  "hotDays": 2,
-  "imageSource": "分类占位图（无自然配图）",
-  "hasMedia": false,
-  "media": [],
-  "fresh": true,
-  "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pQUtBWXd4Ukp3dHM3aXdUSGRpSWtEbFlYT0FpQ0wzUzFucEVub0d5TXMtSXpBLWo4cXpob3d1ZEFzMWpJbnhHdWk3eUJubWx0aHlEc2NvV0gySEhMdlUycTRIVTF3MWJWZjE5cEVkeUM3aEhZNmc?oc=5"
- },
- {
   "id": "rt-7c838137cfb2",
-  "titleCn": "‘67’ Beat Oil Prices in Thailand’s Google Rankings. Yes, Really - Time Out Worldwide",
+  "titleCn": "“67”在泰国谷歌排名中击败了油价。是的，真的 - Time Out Worldwide",
   "titleOrig": "‘67’ Beat Oil Prices in Thailand’s Google Rankings. Yes, Really - Time Out Worldwide",
   "catCn": "网络热梗",
   "cat": "meme",
@@ -8675,7 +8464,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-46d09f542ad8",
-  "titleCn": "จาก “แมวกุ้ยเฟย” “ผลไม้นอกใจ ถึง “ยุงสวดมนต์” เบื้องหลังจิตวิทยาที่อินเทอร์เน็ตเสพคอนเทนต์ไร้สาระมากขึ้น และแบรนดจะคว้าโอกาสนี้ได้อย่างไร - Marketing Oops!",
+  "titleCn": "从“贵妃猫”、“不忠果”到“求蚊子”，互联网上越来越多的无意义内容消费背后的心理。而品牌该如何抓住这个机遇呢？ - 营销哎呀！",
   "titleOrig": "จาก “แมวกุ้ยเฟย” “ผลไม้นอกใจ ถึง “ยุงสวดมนต์” เบื้องหลังจิตวิทยาที่อินเทอร์เน็ตเสพคอนเทนต์ไร้สาระมากขึ้น และแบรนดจะคว้าโอกาสนี้ได้อย่างไร - Marketing Oops!",
   "catCn": "网络热梗",
   "cat": "meme",
@@ -8723,7 +8512,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-5c60a193ce82",
-  "titleCn": "Sean Dyche admits his views ARE in line with viral 'Utter Woke Nonsense' meme - AllFootball",
+  "titleCn": "肖恩·戴奇承认他的观点与病毒式传播的“Utter Woke Nonsense”模因一致 - AllFootball",
   "titleOrig": "Sean Dyche admits his views ARE in line with viral 'Utter Woke Nonsense' meme - AllFootball",
   "catCn": "网络热梗",
   "cat": "meme",
@@ -8771,7 +8560,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-2be712e2395c",
-  "titleCn": "Internet Malaysia tahun ni memang tak pernah sunyi. 😭 Meme, trend, viral moments — semuanya ada! Jom tengok siapa yang berjaya masuk Malaysian Internet Hall of Fame 2026. Siapa pula yang korang rasa tertinggal? 👀 Jangan lupa untuk Like, Comment, - Instagram",
+  "titleCn": "今年马来西亚的互联网从未平静过。 😭 模因、趋势、病毒时刻——应有尽有！让我们看看谁进入了 2026 年马来西亚互联网名人堂。您认为谁被抛在后面？ 👀 别忘了点赞、评论 - Instagram",
   "titleOrig": "Internet Malaysia tahun ni memang tak pernah sunyi. 😭 Meme, trend, viral moments — semuanya ada! Jom tengok siapa yang berjaya masuk Malaysian Internet Hall of Fame 2026. Siapa pula yang korang rasa tertinggal? 👀 Jangan lupa untuk Like, Comment, - Instagram",
   "catCn": "网络热梗",
   "cat": "meme",
@@ -8819,7 +8608,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-a24f8e4da11f",
-  "titleCn": "Foto Zizan Razak Viral Jadi Meme Di Threads, Ini Respons Tuan Badan - “Dekat Tiga Jam Scrolll Tapi… - Gempak",
+  "titleCn": "Zizan Razak 的病毒照片成为话题中的模因，这是 Body 先生的回应 - “滚动了近三个小时，但是...... - Gempak",
   "titleOrig": "Foto Zizan Razak Viral Jadi Meme Di Threads, Ini Respons Tuan Badan - “Dekat Tiga Jam Scrolll Tapi… - Gempak",
   "catCn": "网络热梗",
   "cat": "meme",
@@ -8867,7 +8656,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-3a30eb565dd7",
-  "titleCn": "Zizan Razak Tegur Isu Meme Viral, Minta Netizen Berhibur Berpada-Pada &amp; Hormati Batas Agama - Remaja",
+  "titleCn": "齐赞·拉扎克 (Zizan Razak) 斥责病毒式迷因问题，要求网民彼此玩乐并尊重宗教界限 - 青少年",
   "titleOrig": "Zizan Razak Tegur Isu Meme Viral, Minta Netizen Berhibur Berpada-Pada &amp; Hormati Batas Agama - Remaja",
   "catCn": "网络热梗",
   "cat": "meme",
@@ -8914,9 +8703,9 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQZnJITjFIaU5mMER1clJ2NUFWYTZaVVc4NFdQTElUSW05dmU4ZWp3R193WVk5WFhmZ3BHQ3oxeDRGTG1EV1MyZFBEV0hENktXWE55TGxRY2JfbjZZVUE4LVhucEZndw?oc=5"
  },
  {
-  "id": "rt-8eb9f06acff1",
-  "titleCn": "Thai League. . ไฮไลต์ ระยอง เอฟซี พบ ศรีสะเกษ ยูไนเต็ด | บีวายดี ซีไลออน ซิกส์ลีกหนึ่ง 26/27 | 22-12-2569\n\n📺 ถ่ายทอดสดทาง AIS PLAY และ Monomax\n\n#ส่งท้ายปีไม่มีถอย #BYDSealion6League1 #Theedgeofgreatness #ทะยานไปข้างหน้าพร้อมท้าทุกเวที #Raisingthegame #Thaileague - Facebook",
-  "titleOrig": "Thai League. . ไฮไลต์ ระยอง เอฟซี พบ ศรีสะเกษ ยูไนเต็ด | บีวายดี ซีไลออน ซิกส์ลีกหนึ่ง 26/27 | 22-12-2569\n\n📺 ถ่ายทอดสดทาง AIS PLAY และ Monomax\n\n#ส่งท้ายปีไม่มีถอย #BYDSealion6League1 #Theedgeofgreatness #ทะยานไปข้างหน้าพร้อมท้าทุกเวที #Raisingthegame #Thaileague - Facebook",
+  "id": "rt-1bf566fa81bf",
+  "titleCn": "泰国联赛. 。拉西萨莱联 vs PT Prachuap FC 赛事集锦 |比亚迪海狮六甲联赛 26/27 | 2026年12月23日\n\n#年末无退路。 #BYDSealion6League1 #Theedgeofgreatness #翱翔前进，准备挑战每个阶段。 #Raisingthegame #Thaileague - Facebook",
+  "titleOrig": "Thai League. . ไฮไลต์ ราษีไศล ยูไนเต็ด พบ พีที ประจวบ เอฟซี | บีวายดี ซีไลออน ซิกส์ลีกหนึ่ง 26/27 | 23-12-2569\n\n#ส่งท้ายปีไม่มีถอย #BYDSealion6League1 #Theedgeofgreatness #ทะยานไปข้างหน้าพร้อมท้าทุกเวที #Raisingthegame #Thaileague - Facebook",
   "catCn": "体育",
   "cat": "sports",
   "country": "泰国",
@@ -8925,7 +8714,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 88,
   "buzzIndex": 60,
-  "summary": "泰国体育：Thai League. . ไฮไลต์ ระยอง เอฟซี พบ ศรีสะเกษ ยูไนเต็ด | บีวายดี ซีไลออน ซิกส์ลีกหนึ่ง 26/27 | 22-12-2569\n\n📺 ถ่ายทอดสดทาง AIS PLAY และ Monomax\n\n#ส่งท้ายปีไม่มีถอย #BYDSealion6League1 #Theedgeofgreatness #ทะยานไปข้างหน้าพร้อมท้าทุกเวที #Raisingthegame #Thaileague - Facebook",
+  "summary": "泰国体育：Thai League. . ไฮไลต์ ราษีไศล ยูไนเต็ด พบ พีที ประจวบ เอฟซี | บีวายดี ซีไลออน ซิกส์ลีกหนึ่ง 26/27 | 23-12-2569\n\n#ส่งท้ายปีไม่มีถอย #BYDSealion6League1 #Theedgeofgreatness #ทะยานไปข้างหน้าพร้อมท้าทุกเวที #Raisingthegame #Thaileague - Facebook",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -8935,7 +8724,7 @@ window.EVENTS_REALTIME = [
     "name": "Google 新闻",
     "region": "泰国",
     "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMi7wZBVV95cUxQdVZrakZjYTQ0Njg3WVFMMkJsUWF0M3BCVWFyMWZnOVpadm1qNEQxMFE1TEFNSDd4MjhJNmxYZV9OUGMyYl9hLXprRVdYWUZNdEZSVlR5cFk4YXlpNVBiMWNxYWtRRmZGWmVlaFl1Y0ZKcmZwLWZqSUF2aDQ0aHcxakMtZklqLXd1bHhoVlBoTG5mQWpjWjh3WGVtTElJOGNuczRuUmc1SnVodzFoM0xWbWNCUnhub0IwMmtwaEdkb3RGeGp3WHVoWll2R21SZHZORi1PZFRPcFZaVnZhemRrQm9hb1VnN25aUGRoeFlfTlgzMFQ0dGQ1cDZxVkp4Vmg0d3pRWmZQeEVkMHJUNnlwN0xYTDJKRHVTYzhJSzRiQnI5bU41Z1pPSFB0dmhKbG81QW5QdThmazdGX2dLRmVFbURWcV9yVXY0b2VSWVNiWmF6ZTJrM3VkZmJCQ2ZGbDdKc3lyMGp6bm9HR042LTRJbmVHQnV0c3JSM0dQN3V3cVhfNUl3a2UxN055LW1jS09wMVdxWlVrSnVQQ1NvbzdVSkk5OHQwdGM5N1JRR2FkVE5vRHZfRFYyZGFTdUVpbEhjUTJJUEx1UVZYM0FXaThkZHNMMWdhMEd6Rm9OM0pUU3BBRFRhSjJsS3pmMWVwOTZGQlpRT1VEa2ZPQXI1M1F0dmJhNWVoRnpNMDBORjNqb2ZhWnFBelVzaDJNLWZkaFFfbzlJZGVpTlZUdDJ3YTZtRmVFdW1rRjZHS0ZOY085Y0ZSTTZVWDRMSHFNbkhnOWYyeVBuM2htT2VPVUVmWXVfOWtOQnlkVjhkb0d3UVJQVkVWVEs5TmdLTHpGeXhtdjJwMWtfdjlVdVRoNUp4U2NaOUE3YzFNdUJkcDJiRWZPQ0otOVNMemhQZXZQS1U3MDQ2emcteERMZUJXZXh0bUs2NUFpSGpNLVRUcjRBVFhRVDBFRE5GcXVpLVJWZHFPOGx6cHlyQW1XMXU0NmgxVkQzYkJ0TFJxZjBCaGkxRHZDNS0zXzdJTWduMU00U2pqQXB1ekFmeXEtU2RHRW9rZW1vd1EyRnpnVnMzVHhBUlpFSGhBcU5uWDZ4YkZaOTVwaDVBS21TVXZvQUVOOVBIaEFjV1VMQU8ya1c4SWNUWDlTdmM3dW5xRHZfamdxQ1VWb2s?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimgdBVV95cUxQbWZkQXFNWV9NSFRvOHRFdHZuVWhVVXN1NzRfM3F0UVN2VE1FblQxUE40Skd1bVlrX1lkcWJua19fUWt0cGl3Q2EwOGdxSlN5N0RzVkZZWXlHVVExODNmZEdTcUJyWk8tVno4YnJwTmFrbmtJWmxaZFNySVV1NjdjOF9ienRZRDk5ZVlVVFdxR2hpdUdwYlNiWnB4ekJCTXpKbkZOMzllR1p0aDhkZUlENl9IWXVfOHlZQWp3Zm5OOFVLUFp6Y3A3V1pXOE5fNkxjY0dpVUJQWFNHRko4QW1QVXZCaEZMYTNRaDIyemJVQWh4V1lfZGVJbXE3Q1BQVHdZYmZKSzJHRVZseDI1QlJucXhxS25BY3ktN3NtUlg3MzNWYThndUZtSkdyQjJzcVlPdy1CemNYWkZ2UndoZU11TUhvcUNuX1UzdjFIWUZ1TFNlcjI1Wno2M2ozbEdueUp0ZVRkcGZMa0xNOHhZQUVZNW9GejRJYkEzczFmMUlIbkROVWhSWHUyWlVhODNIdnMweGtkcDFjUldMWExxam4za1BiNEo1cExJejNZM3ZQUmIwWTBWdlFRSGRHOXQyb3ZuNXdIckRicTJ6ajcyS19kRk9jSVY1azNKbU9vZks5eGtOaVM3Z3p6M253MFJqZTJKVjJHZzJTd293aG9hVTlReVVreFltbFhFX3loLVlhRDV3UXB5MEFVNWV1YTN0cUcwOGZBWmJFZlF5c1Bta1JzVmNsa1NnVFBmNHZfelZPbjJYV2lnM3VjdXpkT2R2ZG12S3RYNXRYeXFiYlp5NDk5dTFQdmQzcXU4UVNsRFA2amZsX2hsc21zZzF3U1kwb3ByWlFwZnFCc3RZMlpOQklOWGFkeEN3U1ZhakdUWkEyOUVqcjJ0VlJieG5Jd2RTRGVDSVgxWWxrWVZJRm9GS0RKZy02WDdMeHN3ZEktQWNJZWVTVGhiQ1gxaUZldC1sVDNlc1JQTWdZYldfcHppQmU2bmFGQVFwdHBXWGI5bUhGVWVZUXRmc0RYMVFhT3piQ3d2YVE2R0tyUEZFMGJULUVRdnU0WkxpeldOX2JUSDA0Z0t0S2tuay0teHpOcjlVZU9vWlpYUzRXVXpJaVE1dkM4SXAzVkd1Y1ItR3cxNlZaclZEdUV4QWNINXc3Ulgta0htcDJvSEY4MXdna2VNXzdBc1lfcVBMMm9FOUtIV3NuSVhVcjZkQnh1V2Rn?oc=5"
    }
   ],
   "sourceBreadth": {
@@ -8959,11 +8748,11 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMi7wZBVV95cUxQdVZrakZjYTQ0Njg3WVFMMkJsUWF0M3BCVWFyMWZnOVpadm1qNEQxMFE1TEFNSDd4MjhJNmxYZV9OUGMyYl9hLXprRVdYWUZNdEZSVlR5cFk4YXlpNVBiMWNxYWtRRmZGWmVlaFl1Y0ZKcmZwLWZqSUF2aDQ0aHcxakMtZklqLXd1bHhoVlBoTG5mQWpjWjh3WGVtTElJOGNuczRuUmc1SnVodzFoM0xWbWNCUnhub0IwMmtwaEdkb3RGeGp3WHVoWll2R21SZHZORi1PZFRPcFZaVnZhemRrQm9hb1VnN25aUGRoeFlfTlgzMFQ0dGQ1cDZxVkp4Vmg0d3pRWmZQeEVkMHJUNnlwN0xYTDJKRHVTYzhJSzRiQnI5bU41Z1pPSFB0dmhKbG81QW5QdThmazdGX2dLRmVFbURWcV9yVXY0b2VSWVNiWmF6ZTJrM3VkZmJCQ2ZGbDdKc3lyMGp6bm9HR042LTRJbmVHQnV0c3JSM0dQN3V3cVhfNUl3a2UxN055LW1jS09wMVdxWlVrSnVQQ1NvbzdVSkk5OHQwdGM5N1JRR2FkVE5vRHZfRFYyZGFTdUVpbEhjUTJJUEx1UVZYM0FXaThkZHNMMWdhMEd6Rm9OM0pUU3BBRFRhSjJsS3pmMWVwOTZGQlpRT1VEa2ZPQXI1M1F0dmJhNWVoRnpNMDBORjNqb2ZhWnFBelVzaDJNLWZkaFFfbzlJZGVpTlZUdDJ3YTZtRmVFdW1rRjZHS0ZOY085Y0ZSTTZVWDRMSHFNbkhnOWYyeVBuM2htT2VPVUVmWXVfOWtOQnlkVjhkb0d3UVJQVkVWVEs5TmdLTHpGeXhtdjJwMWtfdjlVdVRoNUp4U2NaOUE3YzFNdUJkcDJiRWZPQ0otOVNMemhQZXZQS1U3MDQ2emcteERMZUJXZXh0bUs2NUFpSGpNLVRUcjRBVFhRVDBFRE5GcXVpLVJWZHFPOGx6cHlyQW1XMXU0NmgxVkQzYkJ0TFJxZjBCaGkxRHZDNS0zXzdJTWduMU00U2pqQXB1ekFmeXEtU2RHRW9rZW1vd1EyRnpnVnMzVHhBUlpFSGhBcU5uWDZ4YkZaOTVwaDVBS21TVXZvQUVOOVBIaEFjV1VMQU8ya1c4SWNUWDlTdmM3dW5xRHZfamdxQ1VWb2s?oc=5"
+  "primaryUrl": "https://news.google.com/rss/articles/CBMimgdBVV95cUxQbWZkQXFNWV9NSFRvOHRFdHZuVWhVVXN1NzRfM3F0UVN2VE1FblQxUE40Skd1bVlrX1lkcWJua19fUWt0cGl3Q2EwOGdxSlN5N0RzVkZZWXlHVVExODNmZEdTcUJyWk8tVno4YnJwTmFrbmtJWmxaZFNySVV1NjdjOF9ienRZRDk5ZVlVVFdxR2hpdUdwYlNiWnB4ekJCTXpKbkZOMzllR1p0aDhkZUlENl9IWXVfOHlZQWp3Zm5OOFVLUFp6Y3A3V1pXOE5fNkxjY0dpVUJQWFNHRko4QW1QVXZCaEZMYTNRaDIyemJVQWh4V1lfZGVJbXE3Q1BQVHdZYmZKSzJHRVZseDI1QlJucXhxS25BY3ktN3NtUlg3MzNWYThndUZtSkdyQjJzcVlPdy1CemNYWkZ2UndoZU11TUhvcUNuX1UzdjFIWUZ1TFNlcjI1Wno2M2ozbEdueUp0ZVRkcGZMa0xNOHhZQUVZNW9GejRJYkEzczFmMUlIbkROVWhSWHUyWlVhODNIdnMweGtkcDFjUldMWExxam4za1BiNEo1cExJejNZM3ZQUmIwWTBWdlFRSGRHOXQyb3ZuNXdIckRicTJ6ajcyS19kRk9jSVY1azNKbU9vZks5eGtOaVM3Z3p6M253MFJqZTJKVjJHZzJTd293aG9hVTlReVVreFltbFhFX3loLVlhRDV3UXB5MEFVNWV1YTN0cUcwOGZBWmJFZlF5c1Bta1JzVmNsa1NnVFBmNHZfelZPbjJYV2lnM3VjdXpkT2R2ZG12S3RYNXRYeXFiYlp5NDk5dTFQdmQzcXU4UVNsRFA2amZsX2hsc21zZzF3U1kwb3ByWlFwZnFCc3RZMlpOQklOWGFkeEN3U1ZhakdUWkEyOUVqcjJ0VlJieG5Jd2RTRGVDSVgxWWxrWVZJRm9GS0RKZy02WDdMeHN3ZEktQWNJZWVTVGhiQ1gxaUZldC1sVDNlc1JQTWdZYldfcHppQmU2bmFGQVFwdHBXWGI5bUhGVWVZUXRmc0RYMVFhT3piQ3d2YVE2R0tyUEZFMGJULUVRdnU0WkxpeldOX2JUSDA0Z0t0S2tuay0teHpOcjlVZU9vWlpYUzRXVXpJaVE1dkM4SXAzVkd1Y1ItR3cxNlZaclZEdUV4QWNINXc3Ulgta0htcDJvSEY4MXdna2VNXzdBc1lfcVBMMm9FOUtIV3NuSVhVcjZkQnh1V2Rn?oc=5"
  },
  {
   "id": "rt-c4a331fb2cfd",
-  "titleCn": "1x1 Street Football: mini soccer PvP - Nintendo",
+  "titleCn": "1x1 街头足球：迷你足球 PvP - 任天堂",
   "titleOrig": "1x1 Street Football: mini soccer PvP - Nintendo",
   "catCn": "体育",
   "cat": "sports",
@@ -9010,9 +8799,9 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xa2p5dGpsTmx6RS1NTTVSVFpHTi1hSGI4OGRaeDdPbXJFbThXWVNjUWxVejAzaXVFRUFhVXVydlRvS1huOUhmNDF5V3FWdjRtZDItaEFoM3Y5TVN0MnYyUDNfdkdaSnQzN094UWhjQ0k?oc=5"
  },
  {
-  "id": "rt-b7c5a80fbd23",
-  "titleCn": "BURIRAM UNITED. . เฮคเตอร์ บิโดกลิโอ รับ ต้องปรับปรุงการเล่นในจังหวะสุดท้าย เพื่อยกระดับผลงานของทีมให้ดียิ่งขึ้น\n\nความเคลื่อนไหวหลังเกมการแข่งขันฟุตบอล บีวายดี ซีไลออน ซิกส์ ลีกหนึ่ง 2026/27 วันพุธที่ 23 ธันวาคม 2569 บุรีรัมย์ ยูไนเต็ด เสมอ อุทัยธานี เอฟซี 1-1\n\nเฮคเตอร์ บิโดกลิโอ หัวหน้าผู้ฝึกสอน บุรีรัมย์ ยูไนเต็ด กล่าวหลังเกมว่า “ในมุมมองของผม บุรีรัมย์ ยูไนเต็ด ทำผลงานได้ดีในเกมนี้ แนวทางของเรา คือ การเป็นฝ่ายควบคุมเกม ซึ่งนักเตะก็แสดงให้เห็นว่าเราสามารถทำได้ เราสร้างโอกาสได้หลายครั้ง แต่ไม่สามารถเปลี่ยนโอกาสเหล่านั้นให้เป็นประตูได้ สิ่งที่เราต้องปรับปรุง คือ การเล่นในจังหวะสุดท้าย อย่างไรก็ตาม ผมมีความสุขกับผลงานของนักเตะ พวกเขาต้องลงแข่งทุก 3 วัน แต่ทุกคนก็ยังวิ่งสู้กันอย่างเต็มที่ตั้งแต่เริ่มเกม”\n\nเฮคเตอร์ บิโดกลิโอ กล่าวถึงสิ่งที่ต้องนำไปปรับปรุงว่า “ทีมของเรากำลังพัฒนาขึ้นในทุกวัน ผมเห็นได้จากการฝึกซ้อมของนักเตะ ทุกคนมีทัศนคติที่ยอดเยี่ยม ฟุตบอลไทยลีก เป็นลีกที่มีการแข่งขันสูงมาก ผมจะทำหน้าที่ของตัวเองให้ดีที่สุด พัฒนาผลงานทีม และคว้าชัยชนะในเกมต่อไปให้ได้”\n\nสำหรับโปรแกรมนัดต่อ - Facebook",
-  "titleOrig": "BURIRAM UNITED. . เฮคเตอร์ บิโดกลิโอ รับ ต้องปรับปรุงการเล่นในจังหวะสุดท้าย เพื่อยกระดับผลงานของทีมให้ดียิ่งขึ้น\n\nความเคลื่อนไหวหลังเกมการแข่งขันฟุตบอล บีวายดี ซีไลออน ซิกส์ ลีกหนึ่ง 2026/27 วันพุธที่ 23 ธันวาคม 2569 บุรีรัมย์ ยูไนเต็ด เสมอ อุทัยธานี เอฟซี 1-1\n\nเฮคเตอร์ บิโดกลิโอ หัวหน้าผู้ฝึกสอน บุรีรัมย์ ยูไนเต็ด กล่าวหลังเกมว่า “ในมุมมองของผม บุรีรัมย์ ยูไนเต็ด ทำผลงานได้ดีในเกมนี้ แนวทางของเรา คือ การเป็นฝ่ายควบคุมเกม ซึ่งนักเตะก็แสดงให้เห็นว่าเราสามารถทำได้ เราสร้างโอกาสได้หลายครั้ง แต่ไม่สามารถเปลี่ยนโอกาสเหล่านั้นให้เป็นประตูได้ สิ่งที่เราต้องปรับปรุง คือ การเล่นในจังหวะสุดท้าย อย่างไรก็ตาม ผมมีความสุขกับผลงานของนักเตะ พวกเขาต้องลงแข่งทุก 3 วัน แต่ทุกคนก็ยังวิ่งสู้กันอย่างเต็มที่ตั้งแต่เริ่มเกม”\n\nเฮคเตอร์ บิโดกลิโอ กล่าวถึงสิ่งที่ต้องนำไปปรับปรุงว่า “ทีมของเรากำลังพัฒนาขึ้นในทุกวัน ผมเห็นได้จากการฝึกซ้อมของนักเตะ ทุกคนมีทัศนคติที่ยอดเยี่ยม ฟุตบอลไทยลีก เป็นลีกที่มีการแข่งขันสูงมาก ผมจะทำหน้าที่ของตัวเองให้ดีที่สุด พัฒนาผลงานทีม และคว้าชัยชนะในเกมต่อไปให้ได้”\n\nสำหรับโปรแกรมนัดต่อ - Facebook",
+  "id": "rt-87eea8a3361d",
+  "titleCn": "《足球经理 27》赛前编辑器 - 在 Windows 上免费下载并安装 - Microsoft",
+  "titleOrig": "Football Manager 27 Pre-Game Editor - ดาวน์โหลดและติดตั้งฟรีบน Windows - Microsoft",
   "catCn": "体育",
   "cat": "sports",
   "country": "泰国",
@@ -9021,7 +8810,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 88,
   "buzzIndex": 60,
-  "summary": "泰国体育：BURIRAM UNITED. . เฮคเตอร์ บิโดกลิโอ รับ ต้องปรับปรุงการเล่นในจังหวะสุดท้าย เพื่อยกระดับผลงานของทีมให้ดียิ่งขึ้น\n\nความเคลื่อนไหวหลังเกมการแข่งขันฟุตบอล บีวายดี ซีไลออน ซิกส์ ลีกหนึ่ง 2026/27 วันพุธที่ 23 ธันวาคม 2569 บุรีรัมย์ ยูไนเต็ด เสมอ อุทัยธานี เอฟซี 1-1\n\nเฮคเตอร์ บิโดกลิโอ หัวหน้าผู้ฝึกสอน บุรีรัมย์ ยูไนเต็ด กล่าวหลังเกมว่า “ในมุมมองของผม บุรีรัมย์ ยูไนเต็ด ทำผลงานได้ดีในเกมนี้ แนวทางของเรา คือ การเป็นฝ่ายควบคุมเกม ซึ่งนักเตะก็แสดงให้เห็นว่าเราสามารถทำได้ เราสร้างโอกาสได้หลายครั้ง แต่ไม่สามารถเปลี่ยนโอกาสเหล่านั้นให้เป็นประตูได้ สิ่งที่เราต้องปรับปรุง คือ การเล่นในจังหวะสุดท้าย อย่างไรก็ตาม ผมมีความสุขกับผลงานของนักเตะ พวกเขาต้องลงแข่งทุก 3 วัน แต่ทุกคนก็ยังวิ่งสู้กันอย่างเต็มที่ตั้งแต่เริ่มเกม”\n\nเฮคเตอร์ บิโดกลิโอ กล่าวถึงสิ่งที่ต้องนำไปปรับปรุงว่า “ทีมของเรากำลังพัฒนาขึ้นในทุกวัน ผมเห็นได้จากการฝึกซ้อมของนักเตะ ทุกคนมีทัศนคติที่ยอดเยี่ยม ฟุตบอลไทยลีก เป็นลีกที่มีการแข่งขันสูงมาก ผมจะทำหน้าที่ของตัวเองให้ดีที่สุด พัฒนาผลงานทีม และคว้าชัยชนะในเกมต่อไปให้ได้”\n\nสำหรับโปรแกรมนัดต่อ - Facebook",
+  "summary": "泰国体育：Football Manager 27 Pre-Game Editor - ดาวน์โหลดและติดตั้งฟรีบน Windows - Microsoft",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -9031,7 +8820,7 @@ window.EVENTS_REALTIME = [
     "name": "Google 新闻",
     "region": "泰国",
     "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMiighBVV95cUxPRXhpWm82enZNWGR0SjQzRDdveXdLQXMwX3pPYWdmdG5lYWFYay01YTNnWWJHZnVPR24ybnluTjI1Q1A3UVhoVmwzSW5zSmlpMzRHcGktaUR5U0RZcGhhcEhVZ3FYQm1XbnFmTXBveVhRNllwNFRTZUlGX2xkbnhJUWVsVXdqS1ZSa3BfTzhvRFZCQ0tkVDJqM1hQR010MzM1blFMRThYT29MUS1MWDZ6WWpmWU5MaG1RWm03b2hiQ0lwWlNWMUJPUXUwWFVEWllpTnJuRWp4X0N0cmpIaGFBS0pFWnlxa1JWcDZ1QUU2WGxWN1BpRUFVaHJZSXY0V19GQ0VmQVVIZktUVXAzSFpWNjJyNmNQTFMyUGc5R2dXaVE0Qjc1WEhHUTJXVU8wS2RFSXpwQUZWSnh3Z0h4R2JNOElmQi1nSHk4blZwQjVjckZRMVozcERvTC1sVGI5bmg1MURPUWdYNFNpNTRfOEZlMHBCZV9hRUk2aFMxSklqMWtWUHhpdW5DMDEzWjB2b2FMZkU3bF9nWGFJVlR0V3JGcGJCeklfR0dHUzluNzlpT0JSbThjTFBvSWRoZW5WbWlrV2NJbjdlU0VPc1lHZ1RwTkl3dmRlaVJtR3lXdUNRMXp1MklCSlJqUDdaZmVnRGI5djBMREN1MERaRTV2bGpKLXNFZVRBbTdycFlEX3Ixdm9NRXZhOEJCVzA4UEZxNGhDNHlxWXlPUkNfd3Q2WEU1U0xIN3pZenFzVG5vek9sbXFoNTdkTXhTWDRta3ZMcUVWVkNJU1EtVERROERvYU5ZWWJORk9kZFI4anpGQ1F4M09JLVhmQjJTWWotTWNiS1Fmd3VhSWpoUG5DRmd0dS1VSkNJT3oyZnh6UWc5c0x0RkJMVld3cFRJaUVXLVBqZTVzU1pmeHVwZW85VE1oUHpadjdPQ1lTUDd1WDRjaE1TV0VOVS1kdklybmpmQXhZM2VqQXJTZmx3bnJrSkRpQmxYN1VvOWY4enYyM25qSXJBU1RScHptWk1NSUZLWWY0TWlHZm1tcGJFOVJYclgwQWlXZk5rdVFTT3c5eHFrRzV3X1QzMElna0pNRmR2cWFSSENkdVpqemVUb3o1RmxmZ1otY1pyMHdZb1pOZU0wOXYxWTZXWXd3dG14ZUNEdExNaGxQeVJzbTVfRk5lT1YyZ1RHMk5XSzY3N0lVQ29ZdmdhWFpiZk5HTEczb2hmei1PeE83R1p5TUlaQnMyM200ZGRmcXd4czdoWngtbHZPQ0VWdzJzYm9RcjBLSS1XOG54cDZaSkpyTEVEdlVGVm1GR1hkUjgwb09wQkJ5Skcwd3Bzb29QZ3IwMGtDbl9xMEMtSHAwWGdBUHJtMWpqZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRFBZRzdIc2RkNEFrYkJlWXY1OU9YMzRrdEozNVNmaWF3THhEMkZRVE5iUkZRMDQtNnk3TzEtVnRaX2xoNlI0RnZmVWdFNllVWTVsZ0E4aGxrMV9EWEp0TjQzU1JTNnBpM1lZb3EzQ0hJVDMzRlJjSUZkeEpINHhVajl5TllwSTBCSUE?oc=5"
    }
   ],
   "sourceBreadth": {
@@ -9055,12 +8844,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMiighBVV95cUxPRXhpWm82enZNWGR0SjQzRDdveXdLQXMwX3pPYWdmdG5lYWFYay01YTNnWWJHZnVPR24ybnluTjI1Q1A3UVhoVmwzSW5zSmlpMzRHcGktaUR5U0RZcGhhcEhVZ3FYQm1XbnFmTXBveVhRNllwNFRTZUlGX2xkbnhJUWVsVXdqS1ZSa3BfTzhvRFZCQ0tkVDJqM1hQR010MzM1blFMRThYT29MUS1MWDZ6WWpmWU5MaG1RWm03b2hiQ0lwWlNWMUJPUXUwWFVEWllpTnJuRWp4X0N0cmpIaGFBS0pFWnlxa1JWcDZ1QUU2WGxWN1BpRUFVaHJZSXY0V19GQ0VmQVVIZktUVXAzSFpWNjJyNmNQTFMyUGc5R2dXaVE0Qjc1WEhHUTJXVU8wS2RFSXpwQUZWSnh3Z0h4R2JNOElmQi1nSHk4blZwQjVjckZRMVozcERvTC1sVGI5bmg1MURPUWdYNFNpNTRfOEZlMHBCZV9hRUk2aFMxSklqMWtWUHhpdW5DMDEzWjB2b2FMZkU3bF9nWGFJVlR0V3JGcGJCeklfR0dHUzluNzlpT0JSbThjTFBvSWRoZW5WbWlrV2NJbjdlU0VPc1lHZ1RwTkl3dmRlaVJtR3lXdUNRMXp1MklCSlJqUDdaZmVnRGI5djBMREN1MERaRTV2bGpKLXNFZVRBbTdycFlEX3Ixdm9NRXZhOEJCVzA4UEZxNGhDNHlxWXlPUkNfd3Q2WEU1U0xIN3pZenFzVG5vek9sbXFoNTdkTXhTWDRta3ZMcUVWVkNJU1EtVERROERvYU5ZWWJORk9kZFI4anpGQ1F4M09JLVhmQjJTWWotTWNiS1Fmd3VhSWpoUG5DRmd0dS1VSkNJT3oyZnh6UWc5c0x0RkJMVld3cFRJaUVXLVBqZTVzU1pmeHVwZW85VE1oUHpadjdPQ1lTUDd1WDRjaE1TV0VOVS1kdklybmpmQXhZM2VqQXJTZmx3bnJrSkRpQmxYN1VvOWY4enYyM25qSXJBU1RScHptWk1NSUZLWWY0TWlHZm1tcGJFOVJYclgwQWlXZk5rdVFTT3c5eHFrRzV3X1QzMElna0pNRmR2cWFSSENkdVpqemVUb3o1RmxmZ1otY1pyMHdZb1pOZU0wOXYxWTZXWXd3dG14ZUNEdExNaGxQeVJzbTVfRk5lT1YyZ1RHMk5XSzY3N0lVQ29ZdmdhWFpiZk5HTEczb2hmei1PeE83R1p5TUlaQnMyM200ZGRmcXd4czdoWngtbHZPQ0VWdzJzYm9RcjBLSS1XOG54cDZaSkpyTEVEdlVGVm1GR1hkUjgwb09wQkJ5Skcwd3Bzb29QZ3IwMGtDbl9xMEMtSHAwWGdBUHJtMWpqZw?oc=5"
+  "primaryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRFBZRzdIc2RkNEFrYkJlWXY1OU9YMzRrdEozNVNmaWF3THhEMkZRVE5iUkZRMDQtNnk3TzEtVnRaX2xoNlI0RnZmVWdFNllVWTVsZ0E4aGxrMV9EWEp0TjQzU1JTNnBpM1lZb3EzQ0hJVDMzRlJjSUZkeEpINHhVajl5TllwSTBCSUE?oc=5"
  },
  {
-  "id": "rt-3ba9cca353f5",
-  "titleCn": "Arsenal tarik balik Ethan Nwaneri dari Dortmund, hanya 5 penampilan sebagai pemain utama - 懂球帝",
-  "titleOrig": "Arsenal tarik balik Ethan Nwaneri dari Dortmund, hanya 5 penampilan sebagai pemain utama - 懂球帝",
+  "id": "rt-2c00c0a1774a",
+  "titleCn": "Hull City vs Liverpool: Tigers menang tiga perlawanan rumah terakhir - 懂球帝",
+  "titleOrig": "Hull City vs Liverpool: Tigers menang tiga perlawanan rumah terakhir - 懂球帝",
   "catCn": "体育",
   "cat": "sports",
   "country": "马来西亚",
@@ -9069,7 +8858,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 88,
   "buzzIndex": 60,
-  "summary": "马来西亚体育：Arsenal tarik balik Ethan Nwaneri dari Dortmund, hanya 5 penampilan sebagai pemain utama - 懂球帝",
+  "summary": "马来西亚体育：Hull City vs Liverpool: Tigers menang tiga perlawanan rumah terakhir - 懂球帝",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -9079,7 +8868,7 @@ window.EVENTS_REALTIME = [
     "name": "Google 新闻",
     "region": "马来西亚",
     "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tcmdhNTRGTWlMcnpoQVRTdUdSNkJmSG4zd1FHNWdfaFpnOC1KSVRwMlU2OHZJTktUOGdGc01OVW81S0NJeGJVQ2MxcEczWjQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoMXVQd0Jac0o2VnNaUkloeGNDMHZuZXdOWW5aZi16dG5RaGdmU0Y1b0E0WGVaU3BkLV92ZWtOSUhWelB0dTEyX3pfbWsxWmc?oc=5"
    }
   ],
   "sourceBreadth": {
@@ -9103,12 +8892,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tcmdhNTRGTWlMcnpoQVRTdUdSNkJmSG4zd1FHNWdfaFpnOC1KSVRwMlU2OHZJTktUOGdGc01OVW81S0NJeGJVQ2MxcEczWjQ?oc=5"
+  "primaryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoMXVQd0Jac0o2VnNaUkloeGNDMHZuZXdOWW5aZi16dG5RaGdmU0Y1b0E0WGVaU3BkLV92ZWtOSUhWelB0dTEyX3pfbWsxWmc?oc=5"
  },
  {
-  "id": "rt-57db1aed3890",
-  "titleCn": "Pratonton Anderlecht vs Sint-Truidense: Anderlecht tanpa kalah 7 perlawanan rumah - 懂球帝",
-  "titleOrig": "Pratonton Anderlecht vs Sint-Truidense: Anderlecht tanpa kalah 7 perlawanan rumah - 懂球帝",
+  "id": "rt-1e1e9de28c7b",
+  "titleCn": "观看古晋城 vs 金边皇冠 - TOD",
+  "titleOrig": "Watch Kuching City vs Phnom Penh Crown - TOD",
   "catCn": "体育",
   "cat": "sports",
   "country": "马来西亚",
@@ -9117,7 +8906,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 88,
   "buzzIndex": 60,
-  "summary": "马来西亚体育：Pratonton Anderlecht vs Sint-Truidense: Anderlecht tanpa kalah 7 perlawanan rumah - 懂球帝",
+  "summary": "马来西亚体育：Watch Kuching City vs Phnom Penh Crown - TOD",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -9127,7 +8916,7 @@ window.EVENTS_REALTIME = [
     "name": "Google 新闻",
     "region": "马来西亚",
     "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40Um1kZmg5WnYtTFFJWVZaWkdzNk4taUVRSHZyTXVGMkxRRXNuZThiRFVOclYtUzRCTENFUjRITXFuOGNvSk90T3drWGlLSm8?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVm1PZnhITlUyTWx3dlhlb1JYS0xqdkJkNWR4YTEwOEttNWttcExWX2x5SFdSN0pSTU5zY3ZDeFlBUlVKSV9nVGR3YUFPamJwSFlWQ2Rjc1Z5RFF5cHBMcTFJLWdCdmIzWGtOUEtlR3JUc0lPeWNBSFVtWlpJRlM1U29MdUdmS09HQ08wcVhGZlJ1eUhELXFwdWNqbS1MdEg1ZEFjeUlvdG51aThhZ3I3bkdwZVhldw?oc=5"
    }
   ],
   "sourceBreadth": {
@@ -9151,12 +8940,12 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40Um1kZmg5WnYtTFFJWVZaWkdzNk4taUVRSHZyTXVGMkxRRXNuZThiRFVOclYtUzRCTENFUjRITXFuOGNvSk90T3drWGlLSm8?oc=5"
+  "primaryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVm1PZnhITlUyTWx3dlhlb1JYS0xqdkJkNWR4YTEwOEttNWttcExWX2x5SFdSN0pSTU5zY3ZDeFlBUlVKSV9nVGR3YUFPamJwSFlWQ2Rjc1Z5RFF5cHBMcTFJLWdCdmIzWGtOUEtlR3JUc0lPeWNBSFVtWlpJRlM1U29MdUdmS09HQ08wcVhGZlJ1eUhELXFwdWNqbS1MdEg1ZEFjeUlvdG51aThhZ3I3bkdwZVhldw?oc=5"
  },
  {
-  "id": "rt-44f11c36c72b",
-  "titleCn": "Ramalan Handicap &amp; Odds Coventry City vs Chelsea: Chelsea Pilihan di -0.75 - 懂球帝",
-  "titleOrig": "Ramalan Handicap &amp; Odds Coventry City vs Chelsea: Chelsea Pilihan di -0.75 - 懂球帝",
+  "id": "rt-20dbe4610f3d",
+  "titleCn": "Wirtz catat 5 gol 4 assist dalam 12 perlawanan sejak November - 懂球帝",
+  "titleOrig": "Wirtz catat 5 gol 4 assist dalam 12 perlawanan sejak November - 懂球帝",
   "catCn": "体育",
   "cat": "sports",
   "country": "马来西亚",
@@ -9165,7 +8954,7 @@ window.EVENTS_REALTIME = [
   "coverType": "placeholder",
   "credibilityScore": 88,
   "buzzIndex": 60,
-  "summary": "马来西亚体育：Ramalan Handicap &amp; Odds Coventry City vs Chelsea: Chelsea Pilihan di -0.75 - 懂球帝",
+  "summary": "马来西亚体育：Wirtz catat 5 gol 4 assist dalam 12 perlawanan sejak November - 懂球帝",
   "tags": [],
   "timeRel": "",
   "timeAbs": "",
@@ -9175,7 +8964,7 @@ window.EVENTS_REALTIME = [
     "name": "Google 新闻",
     "region": "马来西亚",
     "credibility": 88,
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xOUdMLXRGay1Yb3IxenVOS2hiQW04UkZqTTlXLVI2UEpna0hCLWhNVlB2anMyNGRxME5xc0ZTemZZeF92VjJGU1lWY3FZVTQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ncmVXVy1EY1FfSUJIWmE3Y1draEZzQzBQWmpYUVlDM2tjdDBwT1JOMk4zMWtUYUhXcTVsNVhxc2ZnVFhNOF9Xd2UxMVh5WXc?oc=5"
    }
   ],
   "sourceBreadth": {
@@ -9199,11 +8988,11 @@ window.EVENTS_REALTIME = [
   "media": [],
   "fresh": true,
   "batch": "realtime-2026-12-25",
-  "primaryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xOUdMLXRGay1Yb3IxenVOS2hiQW04UkZqTTlXLVI2UEpna0hCLWhNVlB2anMyNGRxME5xc0ZTemZZeF92VjJGU1lWY3FZVTQ?oc=5"
+  "primaryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ncmVXVy1EY1FfSUJIWmE3Y1draEZzQzBQWmpYUVlDM2tjdDBwT1JOMk4zMWtUYUhXcTVsNVhxc2ZnVFhNOF9Xd2UxMVh5WXc?oc=5"
  },
  {
   "id": "rt-f229975e0749",
-  "titleCn": "Thai Health Promotion Foundation (ThaiHealth) shares the inspiring journeys of two fathers who overcame past mistakes to become community leaders. - TNN",
+  "titleCn": "泰国健康促进基金会 (ThaiHealth) 分享了两位父亲克服过去的错误成为社区领袖的鼓舞人心的旅程。 - TNN",
   "titleOrig": "Thai Health Promotion Foundation (ThaiHealth) shares the inspiring journeys of two fathers who overcame past mistakes to become community leaders. - TNN",
   "catCn": "社会民生",
   "cat": "society",
@@ -9251,7 +9040,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-d6658e1476ce",
-  "titleCn": "Thammasat Launches ‘New Gen Executive’ Program to Bolster Elderly Community Care - มหาวิทยาลัยธรรมศาสตร์",
+  "titleCn": "法政大学推出“新一代行政人员”计划以加强老年人社区护理 - 法政大学",
   "titleOrig": "Thammasat Launches ‘New Gen Executive’ Program to Bolster Elderly Community Care - มหาวิทยาลัยธรรมศาสตร์",
   "catCn": "社会民生",
   "cat": "society",
@@ -9299,7 +9088,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-a659acf6de81",
-  "titleCn": "ไมโครซอฟท์ – ESCAP – CCDKM – มสธ. – depa ร่วมจัดอบรม “AI for Social Impact” เสริมทักษะเอไอให้ภาคประชาสังคม พร้อมต่อยอดสู่การทำงานยุคดิจิทัลอย่างยั่งยืน - Source Asia - Microsoft Source",
+  "titleCn": "微软-亚太经社会-CCDKM-STOU-depa联合举办“AI for Social Impact”培训，以增强民间社会的AI技能。准备在数字时代拓展可持续工作 - Source Asia - Microsoft Source",
   "titleOrig": "ไมโครซอฟท์ – ESCAP – CCDKM – มสธ. – depa ร่วมจัดอบรม “AI for Social Impact” เสริมทักษะเอไอให้ภาคประชาสังคม พร้อมต่อยอดสู่การทำงานยุคดิจิทัลอย่างยั่งยืน - Source Asia - Microsoft Source",
   "catCn": "社会民生",
   "cat": "society",
@@ -9347,7 +9136,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-11567cb12d1d",
-  "titleCn": "Agape Centre Brings Together Five Organisations, Strengthening Community Support - Unit Komunikasi Awam Sarawak (UKAS)",
+  "titleCn": "Agape中心汇聚五个组织，加强社区支持 - 砂拉越公共传播单位（UKAS）",
   "titleOrig": "Agape Centre Brings Together Five Organisations, Strengthening Community Support - Unit Komunikasi Awam Sarawak (UKAS)",
   "catCn": "社会民生",
   "cat": "society",
@@ -9395,7 +9184,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-4710396e166b",
-  "titleCn": "Malaysia Day calls for mature, resilient society – Wan Junaidi - NST Online",
+  "titleCn": "马来西亚日呼吁成熟、有弹性的社会 – 万朱乃迪 - NST Online",
   "titleOrig": "Malaysia Day calls for mature, resilient society – Wan Junaidi - NST Online",
   "catCn": "社会民生",
   "cat": "society",
@@ -9443,7 +9232,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-5fc451f4df05",
-  "titleCn": "From scarcity to overload: How social media rewired Malaysia - Sinar Daily",
+  "titleCn": "从稀缺到超载：社交媒体如何重塑马来西亚 - Sinar Daily",
   "titleOrig": "From scarcity to overload: How social media rewired Malaysia - Sinar Daily",
   "catCn": "社会民生",
   "cat": "society",
@@ -9491,7 +9280,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-2623915fe72e",
-  "titleCn": "Analysis of the No-Confidence Debate: Grade A Opposition Issues to Overthrow the Government? - TNN",
+  "titleCn": "不信任辩论分析：A级反对派提出推翻政府？ - TNN",
   "titleOrig": "Analysis of the No-Confidence Debate: Grade A Opposition Issues to Overthrow the Government? - TNN",
   "catCn": "政党选举",
   "cat": "politics",
@@ -9538,8 +9327,56 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTQUlsUDVtY01qSV9VTkJDUFp6VExyRHhUQzNpZ1VGcnAxSmQ1dWlYdXYxSkRGNEFJVHVuS2lmOGtvUVZXQ2JkN2VQRW93QTJTbXphdi1waUl5enFla2tpRg?oc=5"
  },
  {
+  "id": "rt-87fd51ee2cd7",
+  "titleCn": "选举委员会做出了新的调整，100%通过仪表板报告结果，邀请有机会在线计票。沙缴补选 - Matichon Online",
+  "titleOrig": "กกต. ปรับใหม่ รายงานผลผ่านแดชบอร์ด 100% ชวนลุ้นนับคะแนนออนไลน์ เลือกตั้งซ่อมสระแก้ว - Matichon Online",
+  "catCn": "政党选举",
+  "cat": "politics",
+  "country": "泰国",
+  "stars": "🔥",
+  "cover": "",
+  "coverType": "placeholder",
+  "credibilityScore": 88,
+  "buzzIndex": 60,
+  "summary": "泰国政党选举：กกต. ปรับใหม่ รายงานผลผ่านแดชบอร์ด 100% ชวนลุ้นนับคะแนนออนไลน์ เลือกตั้งซ่อมสระแก้ว - Matichon Online",
+  "tags": [],
+  "timeRel": "",
+  "timeAbs": "",
+  "sources": [
+   {
+    "type": "gnews",
+    "name": "Google 新闻",
+    "region": "泰国",
+    "credibility": 88,
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZbzJ5eWQ5bUw5UGFSZDJ1bTEySDc2V1NzR2c1N1NERWRPU2wyWmJBb1JySnlnWFpoYlZ1UTRqanZ2ZzhlRTZqb1pFeXE5RWF4d0tyN0JDWVZyREZs?oc=5"
+   }
+  ],
+  "sourceBreadth": {
+   "local": true,
+   "global": false,
+   "social_only": false
+  },
+  "timeline": [
+   {
+    "date": "2026-12-25",
+    "desc": "实时榜单收录",
+    "verified": false,
+    "label": "收录"
+   }
+  ],
+  "printType": "",
+  "risk": "低",
+  "hotDays": 2,
+  "imageSource": "分类占位图（无自然配图）",
+  "hasMedia": false,
+  "media": [],
+  "fresh": true,
+  "batch": "realtime-2026-12-25",
+  "primaryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZbzJ5eWQ5bUw5UGFSZDJ1bTEySDc2V1NzR2c1N1NERWRPU2wyWmJBb1JySnlnWFpoYlZ1UTRqanZ2ZzhlRTZqb1pFeXE5RWF4d0tyN0JDWVZyREZs?oc=5"
+ },
+ {
   "id": "rt-12da157c1749",
-  "titleCn": "เข้าร่วมพิธีถวายผ้าพระกฐินพระราชทาน ประจำปีพุทธศักราช 2569 ครั้งที่ 22 ณ วัดยานนาวา กรุงเทพมหานคร - ข่าว/กิจกรรม - Center for Promoting Citizen Participation No. 1 - สำนักงานคณะกรรมการการเลือกตั้ง",
+  "titleCn": "参加2026年第22次在曼谷延纳瓦寺举行的皇家卡西娜袈裟供养仪式 - 新闻/活动 - 第一公民参与促进中心 - 选举委员会办公室",
   "titleOrig": "เข้าร่วมพิธีถวายผ้าพระกฐินพระราชทาน ประจำปีพุทธศักราช 2569 ครั้งที่ 22 ณ วัดยานนาวา กรุงเทพมหานคร - ข่าว/กิจกรรม - Center for Promoting Citizen Participation No. 1 - สำนักงานคณะกรรมการการเลือกตั้ง",
   "catCn": "政党选举",
   "cat": "politics",
@@ -9587,7 +9424,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-ded199aa7fc7",
-  "titleCn": "Umno’s GE16 prospects may hinge on electoral alliances, not Cabinet positions - Sinar Daily",
+  "titleCn": "巫统第16届大选的前景可能取决于选举联盟，而不是内阁立场 - 《金光日报》",
   "titleOrig": "Umno’s GE16 prospects may hinge on electoral alliances, not Cabinet positions - Sinar Daily",
   "catCn": "政党选举",
   "cat": "politics",
@@ -9635,7 +9472,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-88df541b0eba",
-  "titleCn": "State civil servants, including village heads, must not campaign for political parties - Aliran",
+  "titleCn": "国家公务员，包括村长，不得为政党竞选——阿里兰",
   "titleOrig": "State civil servants, including village heads, must not campaign for political parties - Aliran",
   "catCn": "政党选举",
   "cat": "politics",
@@ -9683,7 +9520,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-e2265654b0ab",
-  "titleCn": "Melaka state election: BN-PN alliance creates a political breakthrough - Sin Chew Daily",
+  "titleCn": "马六甲州选举：国盟与国盟联盟创造政治突破 - 星洲日报",
   "titleOrig": "Melaka state election: BN-PN alliance creates a political breakthrough - Sin Chew Daily",
   "catCn": "政党选举",
   "cat": "politics",
@@ -9731,7 +9568,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-abe8d81b6815",
-  "titleCn": "นโยบาย Redirecting Traffic TikTok Shop ที่ร้านค้าต้องรู้ - Marketing Oops!",
+  "titleCn": "店铺必须了解的TikTok店铺重定向流量政策 - 营销哎呀！",
   "titleOrig": "นโยบาย Redirecting Traffic TikTok Shop ที่ร้านค้าต้องรู้ - Marketing Oops!",
   "catCn": "电商政策",
   "cat": "ecommerce",
@@ -9779,7 +9616,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-2c1f3b136b9f",
-  "titleCn": "5 เหตุผลที่ TikTok Shop จะกลายเป็น Marketplace เจ้าใหญ่ของโลก - Techsauce",
+  "titleCn": "TikTok Shop 将成为全球最大市场的 5 个原因 - Techsauce",
   "titleOrig": "5 เหตุผลที่ TikTok Shop จะกลายเป็น Marketplace เจ้าใหญ่ของโลก - Techsauce",
   "catCn": "电商政策",
   "cat": "ecommerce",
@@ -9827,7 +9664,7 @@ window.EVENTS_REALTIME = [
  },
  {
   "id": "rt-f302d6da512f",
-  "titleCn": "Wee: Turn policy promises into tangible business gains - The Sun Malaysia",
+  "titleCn": "黄黄：将政策承诺转化为切实的商业收益 - The Sun Malaysia",
   "titleOrig": "Wee: Turn policy promises into tangible business gains - The Sun Malaysia",
   "catCn": "电商政策",
   "cat": "ecommerce",
@@ -9874,5 +9711,5 @@ window.EVENTS_REALTIME = [
   "primaryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLV84Q2FNU2VET3lmNlRRRGxtNk1NWTBMcTlINDJwVlVrYUEzaEc2R29wQmRiN04xUXV2YWJIZDdlYU5lLU43V0hESWFJQTRvNVRPMXRUX1FsOG9sUEc5NVhiMGp6T05rVVVxMGR2dmcxUVRVQXFaUnA3bXhnNTBHMk9oZw?oc=5"
  }
 ];
-window.REALTIME_UPDATED = "2026-12-25T14:51:11";
+window.REALTIME_UPDATED = "2026-12-25T22:29:20";
 window.REALTIME_CARRIED = false;
